@@ -23,6 +23,7 @@ use c975L\ShopBundle\Entity\Product;
 use c975L\ShopBundle\Entity\ProductItem;
 use c975L\ShopBundle\Management\ProductExportProvider;
 use c975L\ShopBundle\Service\ProductSocialContentSource;
+use c975L\ShopBundle\Service\ProductTrash;
 use c975L\ShopBundle\Service\ProductUpdater;
 use c975L\ShopBundle\Service\ShopBlockCacheInvalidator;
 use c975L\ShopBundle\Service\ShopTranslator;
@@ -67,13 +68,10 @@ class ProductCrudControllerTest extends TestCase
             $this->createStub(ContentExporter::class),
             $contentLocaleScreen ?? $this->createStub(ContentLocaleScreen::class),
             $this->createStub(CsrfTokenManagerInterface::class),
-            $this->createStub(FavoriteRepository::class),
             $this->createStub(ProductExportProvider::class),
             $this->createStub(ProductUpdater::class),
-            $this->createStub(RatingRepository::class),
-            $redirectRepository ?? $this->createStub(RedirectRepository::class),
+            new ProductTrash($this->createStub(FavoriteRepository::class), $this->createStub(RatingRepository::class), $redirectRepository ?? $this->createStub(RedirectRepository::class), $this->createStub(ReviewRepository::class)),
             $requestStack ?? $this->createStub(RequestStack::class),
-            $this->createStub(ReviewRepository::class),
             $shopTranslator ?? $this->createStub(ShopTranslator::class),
             $this->createStub(TableExporter::class),
             $this->createStub(TranslatorInterface::class),
@@ -237,18 +235,13 @@ class ProductCrudControllerTest extends TestCase
         return $entityManager;
     }
 
-    private function invoke(ProductCrudController $controller, string $method, array $arguments): void
-    {
-        new \ReflectionMethod(ProductCrudController::class, $method)->invokeArgs($controller, $arguments);
-    }
-
     public function testDeletingAProductForGoodLeavesA410AtItsUrl(): void
     {
         $persisted = [];
         $removed = [];
-        $controller = $this->createController($this->redirectRepository());
+        $trash = new ProductTrash($this->createStub(FavoriteRepository::class), $this->createStub(RatingRepository::class), $this->redirectRepository(), $this->createStub(ReviewRepository::class));
 
-        $this->invoke($controller, 'writeGoneRedirect', [$this->recordingEntityManager($persisted, $removed), new Product()->setSlug('affiche')]);
+        new \ReflectionMethod(ProductTrash::class, 'writeGoneRedirect')->invokeArgs($trash, [$this->recordingEntityManager($persisted, $removed), new Product()->setSlug('affiche')]);
 
         $this->assertCount(1, $persisted);
         $this->assertSame('/shop/products/affiche', $persisted[0]->getFromPath());
@@ -262,9 +255,9 @@ class ProductCrudControllerTest extends TestCase
         $persisted = [];
         $removed = [];
         $dangling = new Redirect()->setFromPath('/affiche')->setToUrl('/shop/products/affiche');
-        $controller = $this->createController($this->redirectRepository([], ['/shop/products/affiche' => [$dangling]]));
+        $trash = new ProductTrash($this->createStub(FavoriteRepository::class), $this->createStub(RatingRepository::class), $this->redirectRepository([], ['/shop/products/affiche' => [$dangling]]), $this->createStub(ReviewRepository::class));
 
-        $this->invoke($controller, 'writeGoneRedirect', [$this->recordingEntityManager($persisted, $removed), new Product()->setSlug('affiche')]);
+        new \ReflectionMethod(ProductTrash::class, 'writeGoneRedirect')->invokeArgs($trash, [$this->recordingEntityManager($persisted, $removed), new Product()->setSlug('affiche')]);
 
         $this->assertTrue($dangling->isGone());
         $this->assertNull($dangling->getToUrl());
@@ -391,9 +384,9 @@ class ProductCrudControllerTest extends TestCase
         $persisted = [];
         $removed = [];
         $existing = new Redirect()->setFromPath('/shop/products/affiche')->setToUrl('/shop/products/poster');
-        $controller = $this->createController($this->redirectRepository(['/shop/products/affiche' => $existing]));
+        $trash = new ProductTrash($this->createStub(FavoriteRepository::class), $this->createStub(RatingRepository::class), $this->redirectRepository(['/shop/products/affiche' => $existing]), $this->createStub(ReviewRepository::class));
 
-        $this->invoke($controller, 'writeGoneRedirect', [$this->recordingEntityManager($persisted, $removed), new Product()->setSlug('affiche')]);
+        new \ReflectionMethod(ProductTrash::class, 'writeGoneRedirect')->invokeArgs($trash, [$this->recordingEntityManager($persisted, $removed), new Product()->setSlug('affiche')]);
 
         $this->assertSame([], $persisted);
         $this->assertFalse($existing->isGone());

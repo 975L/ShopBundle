@@ -11,10 +11,8 @@
 namespace c975L\ShopBundle\Controller\Management;
 
 use c975L\ConfigBundle\Controller\Management\Trait\TrashBatchDeleteTrait;
-use c975L\ConfigBundle\Entity\Redirect;
 use c975L\ConfigBundle\Management\ContentLocaleScreen;
 use c975L\ConfigBundle\Management\EasyAdminActionHelper;
-use c975L\ConfigBundle\Repository\RedirectRepository;
 use c975L\ConfigBundle\Service\ConfigServiceInterface;
 use c975L\ConfigBundle\Service\Export\ContentExporter;
 use c975L\ConfigBundle\Service\Export\ExportFormat;
@@ -29,15 +27,13 @@ use c975L\ShopBundle\Management\ProductImportProvider;
 use c975L\ShopBundle\Management\ShopBlockOwnerResolver;
 use c975L\ShopBundle\Repository\ProductRepository;
 use c975L\ShopBundle\Service\ProductSocialContentSource;
+use c975L\ShopBundle\Service\ProductTrash;
 use c975L\ShopBundle\Service\ProductUpdater;
 use c975L\ShopBundle\Service\ShopBlockCacheInvalidator;
 use c975L\ShopBundle\Service\ShopTranslator;
 use c975L\UiBundle\Contract\SocialContentStatusProviderInterface;
 use c975L\UiBundle\Controller\Management\Trait\SocialStatusCrudTrait;
 use c975L\UiBundle\Form\BlockType;
-use c975L\UiBundle\Repository\FavoriteRepository;
-use c975L\UiBundle\Repository\RatingRepository;
-use c975L\UiBundle\Repository\ReviewRepository;
 use c975L\UiBundle\Service\BlockMoveRowAttrBuilder;
 use Doctrine\DBAL\Connection;
 use Doctrine\ORM\EntityManagerInterface;
@@ -109,13 +105,10 @@ class ProductCrudController extends AbstractCrudController
         private readonly ContentExporter $contentExporter,
         private readonly ContentLocaleScreen $contentLocaleScreen,
         private readonly CsrfTokenManagerInterface $csrfTokenManager,
-        private readonly FavoriteRepository $favoriteRepository,
         private readonly ProductExportProvider $productExportProvider,
         private readonly ProductUpdater $productUpdater,
-        private readonly RatingRepository $ratingRepository,
-        private readonly RedirectRepository $redirectRepository,
+        private readonly ProductTrash $productTrash,
         private readonly RequestStack $requestStack,
-        private readonly ReviewRepository $reviewRepository,
         private readonly ShopTranslator $shopTranslator,
         private readonly TableExporter $tableExporter,
         private readonly TranslatorInterface $translator,
@@ -613,7 +606,7 @@ class ProductCrudController extends AbstractCrudController
         // From the bin, at the admin role like its row button - TrashBatchDeleteTrait checked it before the first row and says once what went, this holds EasyAdmin's single delete to the same bar
         if ($entityInstance->isDeleted()) {
             $this->denyAccessUnlessGranted((string) $this->configService->get('site-role-admin'));
-            $this->removeForGood($entityManager, $entityInstance);
+            $this->productTrash->purge($entityManager, $entityInstance);
 
             return;
         }
@@ -671,43 +664,11 @@ class ProductCrudController extends AbstractCrudController
             throw $this->createNotFoundException();
         }
 
-        $this->removeForGood($entityManager, $product);
+        $this->productTrash->purge($entityManager, $product);
 
         $this->addFlash('success', $this->translator->trans('flash.product_deleted_permanently', [], 'shop'));
 
         return $this->redirect($this->trashIndexUrl());
-    }
-
-    // What removing a product for good takes, whether from its row button or from the batch action of the bin: its url left answering 410, and what hangs off it without a relation dropped with it
-    private function removeForGood(EntityManagerInterface $entityManager, Product $product): void
-    {
-        $this->writeGoneRedirect($entityManager, $product);
-
-        // The customers' votes, which hang off "shop_product" + id rather than off a relation (see c975L\UiBundle\Entity\Rating) and so are cascaded by nothing. Dropped here and not when the product is trashed: one that can still be restored must find its ratings where it left them
-        $this->ratingRepository->deleteForOwner('shop_product', (int) $product->getId());
-
-        // The wishlists it was put aside on, held the same way and cascaded by nothing either (see c975L\UiBundle\Entity\Favorite). Dropped here and not on the trash for the same reason: a restored product must find itself on the lists it was on
-        $this->favoriteRepository->deleteForOwner('shop_product', (int) $product->getId());
-
-        // What the customers wrote about it, held the same way again (see c975L\UiBundle\Entity\Review) - a sheet nobody can reach any more must not keep its reviews reachable
-        $this->reviewRepository->deleteForOwner('shop_product', (int) $product->getId());
-
-        $entityManager->remove($product);
-        $entityManager->flush();
-    }
-
-    // The 410 the recycle bin served only lasts as long as the product can be restored, and the url would fall back to a plain 404 once the row is gone - a "gone" Redirect keeps answering 410 for good, which a search engine acts on far faster. Redirects pointing at that url are turned into "gone" rows too rather than left dangling, and a path an admin already covered deliberately is left alone, a target saying more than a dead end
-    private function writeGoneRedirect(EntityManagerInterface $entityManager, Product $product): void
-    {
-        $fromPath = ProductUpdater::PRODUCT_PATH . $product->getSlug();
-
-        foreach ($this->redirectRepository->findByToUrl($fromPath) as $redirect) {
-            $redirect->setGone(true)->setToUrl(null);
-        }
-
-        if (null === $this->redirectRepository->findOneByFromPath($fromPath)) {
-            $entityManager->persist(new Redirect()->setFromPath($fromPath)->setGone(true));
-        }
     }
 
     public function configureCrud(Crud $crud): Crud

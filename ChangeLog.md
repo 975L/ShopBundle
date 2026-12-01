@@ -1,5 +1,14 @@
 # Changelog
 
+## v2.31.0
+
+MCP tools for items, prices, visibility, the bin and the shop page
+
+- Added `Service\ProductTrash`, the permanent deletion of a product shared by its screen and the MCP tools (30/11/2026)
+- Added `shop_items`, `shop_item_save`, `shop_item_delete`, `shop_details_edit`, `shop_visibility`, `shop_trashed`, `shop_trash`, `shop_restore`, `shop_purge`, `shop_settings` and `shop_settings_edit` (`Mcp\ShopAdminTools`) (30/11/2026)
+- `ShopBlockOwnerResolver` tells the MCP block tools the role and the block picker context of its screens (`BlockOwnerScreenInterface`) (30/11/2026)
+- Requires `c975l/core-bundle` ^1.108 for `McpGuard` and `BlockOwnerScreenInterface` (30/11/2026)
+
 ## v2.30.0
 
 A catalog product follows its release day

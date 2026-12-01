@@ -1035,7 +1035,7 @@ own, and each parcours one for its title, so the back-office films say a text wr
 
 ## MCP tools
 
-The catalog brings its tools to the site's MCP endpoint, `/api/mcp`, which c975l/core-bundle serves and opens (see its README, "Opening the site to AI agents"): `Mcp\ShopMcpProvider`, under the `shop` key of the agent tokens, for an account holding `site-role-admin` as on the back office, the categories' tools joined from `Mcp\ShopCategoryTools`, both checked through `Mcp\ShopMcpAccess`. An edit of a product or category already visible shows on the site at once, as a save on the back office does: the cached fragments are dropped by `ShopCacheInvalidationListener`.
+The catalog brings its tools to the site's MCP endpoint, `/api/mcp`, which c975l/core-bundle serves and opens (see its README, "Opening the site to AI agents"): `Mcp\ShopMcpProvider`, under the `shop` key of the agent tokens, for an account holding `site-role-admin` as on the back office, the categories' tools joined from `Mcp\ShopCategoryTools` and the items, sheet, visibility, recycle bin and settings from `Mcp\ShopAdminTools`, all checked through `Mcp\ShopMcpAccess`. An edit of a product or category already visible shows on the site at once, as a save on the back office does: the cached fragments are dropped by `ShopCacheInvalidationListener`.
 
 | Tool | Does |
 | --- | --- |
@@ -1047,6 +1047,16 @@ The catalog brings its tools to the site's MCP endpoint, `/api/mcp`, which c975l
 | `shop_category_get` | A `category`: name, slug, description, listed or not, and its products with their id, title and hidden state, read only |
 | `shop_category_create` | A category added with its `name` and optional `description`, its slug made unique; holding no product, it is listed nowhere (selector, sitemap, categories block) until a product on sale is filed under it with `shop_edit` |
 | `shop_category_edit` | Only the `name`, `description` or `slug` given of a `category` changed, one at least, checked by the entity's constraints, a new slug redirecting the old url (`ProductUpdater::updateCategory()`, shared with `ProductCategoryCrudController`); its order and blocks stay on the back office |
+| `shop_items` | The items a `product` is sold through, with their prices in cents, VAT, stock, weight, references and hidden flag |
+| `shop_item_save` | An item added to a `product` (its title and price required) or only the `fields` given of one changed: title, description, price, priceBefore, currency, vat, sku, gtin, limitedQuantity, giftCardValue, itemCondition, weight, position, service, hidden; the entity's constraints run before the flush |
+| `shop_item_delete` | An `item` of a `product` deleted |
+| `shop_details_edit` | Only the `brand`, `language`, `age`, `availableAt`, `giftCardText`, `giftCardScratch` or `related` products given of a `product` changed |
+| `shop_visibility` | A `product` shown or `hidden`, one with no item on sale kept hidden |
+| `shop_trashed` | The products in the recycle bin |
+| `shop_trash` | A `product` put in the recycle bin, its page answering 410 until restored |
+| `shop_restore` | A `product` of the bin brought back hidden |
+| `shop_purge` | A `product` of the bin removed for good through `Service\ProductTrash`, shared with the product screen: its url answering 410, its ratings, wishlists and reviews dropped |
+| `shop_settings`, `shop_settings_edit` | The intro of the shop page, read and written |
 
 ---
 

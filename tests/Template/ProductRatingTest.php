@@ -16,7 +16,7 @@ use PHPUnit\Framework\TestCase;
 class ProductRatingTest extends TestCase
 {
     private const string SHEET = 'templates/product/display.html.twig';
-    private const string CRUD = 'src/Controller/Management/ProductCrudController.php';
+    private const string TRASH = 'src/Service/ProductTrash.php';
 
     // The thing rated is named the way Rating stores it, and the id is the product's own
     public function testTheSheetNamesTheProductItRates(): void
@@ -65,12 +65,12 @@ class ProductRatingTest extends TestCase
     // The votes, the wishlists and the reviews are dropped where the product is removed for good - the one method the row button and the batch action of the bin share - and nowhere else: one sitting in the trash can still be restored, and it must find all three where it left them
     public function testTheRatingsAreDroppedOnThePermanentDeletionAlone(): void
     {
-        $crud = $this->read(self::CRUD);
+        $crud = $this->read(self::TRASH);
 
         // Three times and no more: the ratings, the favourites and the reviews, all three hanging off "shop_product" + id and cascaded by nothing
         $this->assertSame(3, substr_count($crud, "deleteForOwner('shop_product'"));
 
-        $permanent = substr($crud, strpos($crud, 'private function removeForGood('));
+        $permanent = substr($crud, strpos($crud, 'public function purge('));
         $body = substr($permanent, 0, strpos($permanent, 'private function', 1));
 
         $this->assertSame(3, substr_count($body, "deleteForOwner('shop_product'"));

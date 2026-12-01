@@ -14,10 +14,11 @@ use c975L\ShopBundle\Repository\ProductCategoryRepository;
 use c975L\ShopBundle\Repository\ProductRepository;
 use c975L\ShopBundle\Repository\ShopSettingsRepository;
 use c975L\UiBundle\Contract\BlockOwnerResolverInterface;
+use c975L\UiBundle\Contract\BlockOwnerScreenInterface;
 use c975L\UiBundle\Contract\HasBlocksInterface;
 
 // Lets BlockMoveController relocate a Block of this bundle without depending on the classes themselves - the three places the shop is composed in the back-office: a product sheet, a category page and the shop's index
-class ShopBlockOwnerResolver implements BlockOwnerResolverInterface
+class ShopBlockOwnerResolver implements BlockOwnerResolverInterface, BlockOwnerScreenInterface
 {
     // Shared with each CRUD's own blockMoveRowAttr() call, so the owner-type strings only ever exist in one place
     public const TYPE_PRODUCT = 'product';
@@ -45,5 +46,17 @@ class ShopBlockOwnerResolver implements BlockOwnerResolverInterface
             self::TYPE_SHOP => $this->shopSettingsRepository->findSingle(),
             default => null,
         };
+    }
+
+    // The shop's screens are the administrator's
+    public function getBlockRoleKey(string $ownerType): string
+    {
+        return 'site-role-admin';
+    }
+
+    // The context their screens build the block picker with
+    public function getBlockContext(string $ownerType, HasBlocksInterface $owner): ?string
+    {
+        return self::TYPE_PRODUCT === $ownerType ? 'shop_product' : null;
     }
 }

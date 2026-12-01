@@ -14,12 +14,14 @@ use c975L\ConfigBundle\Service\ConfigServiceInterface;
 use c975L\ShopBundle\Entity\Product;
 use c975L\ShopBundle\Entity\ProductCategory;
 use c975L\ShopBundle\Entity\ProductItem;
+use c975L\ShopBundle\Mcp\ShopAdminTools;
 use c975L\ShopBundle\Mcp\ShopCategoryTools;
 use c975L\ShopBundle\Mcp\ShopMcpAccess;
 use c975L\ShopBundle\Mcp\ShopMcpProvider;
 use c975L\ShopBundle\Repository\ProductCategoryRepository;
 use c975L\ShopBundle\Repository\ProductRepository;
 use c975L\ShopBundle\Service\ProductStateServiceInterface;
+use c975L\ShopBundle\Service\ProductTrash;
 use c975L\ShopBundle\Service\ProductUpdater;
 use Doctrine\ORM\EntityManagerInterface;
 use Mcp\Server\Exception\ToolCallException;
@@ -39,8 +41,35 @@ class ShopMcpProviderTest extends TestCase
         $tools = iterator_to_array($this->provider()->getMcpTools(), false);
 
         $this->assertSame('shop', $this->provider()->getMcpKey());
-        $this->assertSame(['shop_list', 'shop_get', 'shop_create', 'shop_edit', 'shop_category_list', 'shop_category_get', 'shop_category_create', 'shop_category_edit'], array_map(static fn ($tool): string => $tool->name, $tools));
-        $this->assertSame([false, false, true, true, false, false, true, true], array_map(static fn ($tool): bool => $tool->writes, $tools));
+        $this->assertSame(['shop_list', 'shop_get', 'shop_create', 'shop_edit', 'shop_category_list', 'shop_category_get', 'shop_category_create', 'shop_category_edit', 'shop_items', 'shop_item_save', 'shop_item_delete', 'shop_details_edit', 'shop_visibility', 'shop_trashed', 'shop_trash', 'shop_restore', 'shop_purge', 'shop_settings', 'shop_settings_edit'], array_map(static fn ($tool): string => $tool->name, $tools));
+        $this->assertSame([false, false, true, true, false, false, true, true, false, true, true, true, true, false, true, true, true, false, true], array_map(static fn ($tool): bool => $tool->writes, $tools));
+        $this->assertSame(['shop_item_delete', 'shop_trash', 'shop_purge'], array_values(array_map(static fn ($tool): string => $tool->name, array_filter($tools, static fn ($tool): bool => $tool->destroys))));
+    }
+
+    // An account not managing the catalog is refused every tool, before it reads or writes anything
+    public function testEveryToolRefusedWithoutTheRole(): void
+    {
+        foreach ($this->provider(granted: false)->getMcpTools() as $tool) {
+            $arguments = [];
+            foreach (new \ReflectionFunction($tool->handler)->getParameters() as $parameter) {
+                if ($parameter->isOptional()) {
+                    break;
+                }
+                $type = $parameter->getType();
+                $arguments[] = match ($type instanceof \ReflectionNamedType ? $type->getName() : 'string') {
+                    'int' => 1,
+                    'bool' => true,
+                    'array' => [],
+                    default => 'item-1',
+                };
+            }
+            try {
+                ($tool->handler)(...$arguments);
+                $this->fail(sprintf('%s was not refused.', $tool->name));
+            } catch (ToolCallException $exception) {
+                $this->assertStringContainsString('may not', $exception->getMessage(), $tool->name);
+            }
+        }
     }
 
     // The agent is told an edit of what is already visible goes live at once, in the instructions and on both edit tools
@@ -240,6 +269,6 @@ class ShopMcpProviderTest extends TestCase
         $updater ??= $this->createStub(ProductUpdater::class);
         $access = new ShopMcpAccess($config, $security, $entityManager, new AsciiSlugger(), $validator);
 
-        return new ShopMcpProvider($repository, $state, $categories, $entityManager, $updater, $access, new ShopCategoryTools($categories, $repository, $entityManager, $updater, $access));
+        return new ShopMcpProvider($repository, $state, $categories, $entityManager, $updater, $access, new ShopCategoryTools($categories, $repository, $entityManager, $updater, $access), new ShopAdminTools($access, $this->createStub(ProductTrash::class), $entityManager));
     }
 }

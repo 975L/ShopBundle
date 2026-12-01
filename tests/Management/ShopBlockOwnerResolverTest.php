@@ -79,4 +79,14 @@ class ShopBlockOwnerResolverTest extends TestCase
     {
         $this->assertNull($this->createResolver()->find(ShopBlockOwnerResolver::TYPE_SHOP, 1));
     }
+
+    // The role and the block picker's context its screens use, for the MCP block tools
+    public function testScreen(): void
+    {
+        $resolver = $this->createResolver();
+
+        $this->assertSame('site-role-admin', $resolver->getBlockRoleKey('item'));
+        $this->assertSame('shop_product', $resolver->getBlockContext(ShopBlockOwnerResolver::TYPE_PRODUCT, new Product()));
+        $this->assertNull($resolver->getBlockContext(ShopBlockOwnerResolver::TYPE_CATEGORY, new ProductCategory()));
+    }
 }

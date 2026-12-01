@@ -1,5 +1,15 @@
 [
     {
+        "date": "2026-11-30",
+        "description": [
+            {
+                "en": "Shop: an AI agent connected to the site with an administrator's token now prices products through their items, sets their stock, shows and hides them, uses the recycle bin and writes the shop page's intro.",
+                "fr": "Boutique : un agent IA connecté au site avec le jeton d'un administrateur fixe désormais le prix des produits par leurs déclinaisons, règle leur stock, les montre et les cache, utilise la corbeille et écrit l'intro de la page boutique.",
+                "es": "Tienda: un agente de IA conectado al sitio con el token de un administrador fija ahora el precio de los productos mediante sus variantes, ajusta su stock, los muestra y oculta, usa la papelera y escribe la introducción de la página de la tienda."
+            }
+        ]
+    },
+    {
         "date": "2026-11-26",
         "description": [
             {

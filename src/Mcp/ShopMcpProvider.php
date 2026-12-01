@@ -36,6 +36,7 @@ class ShopMcpProvider implements McpToolProviderInterface
         private readonly ProductUpdater $productUpdater,
         private readonly ShopMcpAccess $access,
         private readonly ShopCategoryTools $categoryTools,
+        private readonly ShopAdminTools $adminTools,
     ) {
     }
 
@@ -48,7 +49,7 @@ class ShopMcpProvider implements McpToolProviderInterface
     // How the shop's tools go together
     public function getMcpInstructions(): string
     {
-        return 'Products are the catalog of the shop, each sold through its items. A product added by an agent is hidden and has no item: a human prices it and puts it online from the back office. Categories group the products: a category added by an agent holds none and is listed nowhere until a product on sale is filed under it. An edit of a product or category already visible shows on the site at once.';
+        return 'Products are the catalog of the shop, each sold through its items. Every tool asks the administrator\'s role, as the shop\'s screens do. A product added by an agent is hidden and has no item: its items, with their prices in cents and stock, are saved by shop_item_save, then shop_visibility shows it. A product deleted goes to the recycle bin, answering 410 until restored, and shop_purge removes it for good. Pictures and files are uploaded on the back office. Categories group the products: a category added by an agent holds none and is listed nowhere until a product on sale is filed under it. An edit of a product or category already visible shows on the site at once.';
     }
 
     // The tools of the shop, the writing ones flagged
@@ -59,6 +60,7 @@ class ShopMcpProvider implements McpToolProviderInterface
         yield new McpTool('shop_create', 'Add a hidden product', 'Adds a product, hidden and without any item, with its title and description.', $this->create(...), true);
         yield new McpTool('shop_edit', 'Write a product', 'Changes only the title, description, slug or categories given of a product, as the back office does: checked by its rules, a new slug redirecting the old address, the category ids given replacing its own, read with shop_get first. An edit of a product already visible shows on the site at once.', $this->edit(...), true);
         yield from $this->categoryTools->getMcpTools();
+        yield from $this->adminTools->getMcpTools();
     }
 
     // The products whose title holds the words, every one without them, the trash and the templates left aside
