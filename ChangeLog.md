@@ -1,5 +1,12 @@
 # Changelog
 
+## v2.31.1
+
+Security policy, CI actions pinned by SHA
+
+- Added `SECURITY.md`, vulnerabilities reported privately through GitHub (03/12/2026)
+- CI actions pinned by SHA, kept up to date by Dependabot (03/12/2026)
+
 ## v2.31.0
 
 MCP tools for items, prices, visibility, the bin and the shop page
