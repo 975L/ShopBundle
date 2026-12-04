@@ -4,6 +4,7 @@
 [![Packagist Version](https://img.shields.io/packagist/v/c975l/shop-bundle)](https://packagist.org/packages/c975l/shop-bundle)
 [![PHP Version](https://img.shields.io/packagist/php-v/c975l/shop-bundle)](https://packagist.org/packages/c975l/shop-bundle)
 [![Codacy Grade](https://app.codacy.com/project/badge/Grade/12a75ecfc03748c5a72a631010794932)](https://app.codacy.com/gh/975L/ShopBundle/dashboard)
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/975L/ShopBundle/badge)](https://scorecard.dev/viewer/?uri=github.com/975L/ShopBundle)
 
 <p align="center"><img src=".github/images/ShopBundle.svg" alt="ShopBundle"></p>
 
