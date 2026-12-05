@@ -452,6 +452,14 @@ A context only filters a blocks collection that declares one - SiteBundle's `Pag
 declaring none still offers every pickable kind, those two included; dropped there they render nothing, having no
 product to read.
 
+### Sections other bundles add to a sheet
+
+A bundle or the site adds a section of its own to some products and not others through UiBundle's
+`PageSectionProviderInterface`, page `shop_product`, the subject being the `Product`. The sheet draws them at three
+slots: `after: 'description'` in the column beside the gallery, `after: 'reviews'` across the sheet before the
+recommendations, and anything else (no `after`, or a slot the sheet does not name) after the recommendations. The
+calls sit outside every cached fragment; the fragment receives `subject`, `section` and the section's variables.
+
 ### Block showcase
 
 `ShopShowcaseProvider` renders the nine kinds for a block showcase page (see UiBundle's `GalleryShowcaseRegistry`).

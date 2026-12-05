@@ -1,5 +1,12 @@
 # Changelog
 
+## v2.32.0
+
+Sections other bundles add to a product drawn on its sheet
+
+- Added slots on the product sheet drawing the sections UiBundle's page section providers add to a product (05/12/2026)
+- Rector and PHPStan no longer pinned, the CI installing Rector in its latest release again (05/12/2026)
+
 ## v2.31.5
 
 Quality tools updated

@@ -21,7 +21,7 @@
     ],
     "require": {
         "php": ">=8.4",
-        "c975l/core-bundle": "^1.108",
+        "c975l/core-bundle": "^1.112",
         "c975l/payment-bundle": "^6.27",
         "doctrine/orm": "^3.7",
         "easycorp/easyadmin-bundle": "^5.10",
@@ -40,10 +40,9 @@
         "vich/uploader-bundle": "^3.0"
     },
     "require-dev": {
-        "phpstan/phpstan": "2.4.0",
+        "phpstan/phpstan": "^2.2",
         "phpstan/phpstan-deprecation-rules": "^2.0",
-        "phpunit/phpunit": "^13.2",
-        "rector/rector": "2.9.3"
+        "phpunit/phpunit": "^13.2"
     },
     "minimum-stability": "dev",
     "prefer-stable": true,

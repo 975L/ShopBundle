@@ -86,6 +86,8 @@
                             <twig:c975LShop:Product:Description description="{{ product.description }}"/>
                         </div>
                     {% endcache %}
+                    {# What a provider adds to this product right after its description (see UiBundle's PageSectionProviderInterface, page "shop_product") #}
+                    {{ ui_page_sections('shop_product', product, 'description') }}
 
                     {# What the sheet says around its items - composed in the back-office, nothing to add here when the product has no block. The whole run as one entry, emptied by UiBundle's OwnedBlocksCacheListener when a block is added, removed or moved #}
                     {{ render_owned_blocks(product) }}
@@ -110,6 +112,8 @@
 
             {# What buyers wrote about this product, before the recommendations: those send the reader to something else, where the reviews still speak of the sheet being read. Nothing at all until the site turns "ui-enable-reviews" on: the function answers an empty string and the section is not drawn. Held in the very cache the sheet's blocks are held in, tagged to be cleared as soon as a review is published - nothing in it belongs to a visitor (see ReviewRuntime::section()) #}
             {{ ui_reviews_section('shop_product', product.id) }}
+            {# What a provider adds after the reviews, across the whole sheet #}
+            {{ ui_page_sections('shop_product', product, 'reviews') }}
 
             {# Computed inside the fragment, so a hit scores nothing - the affinities are emptied with the products #}
             {% if 'shop_recommendations' not in sheetKinds %}
@@ -117,6 +121,8 @@
                     <twig:c975LShop:Product:Recommendations recommendations="{{ shop_similar_products(product) }}" />
                 {% endcache %}
             {% endif %}
+            {# Last of the provider calls: what comes after nothing, or after a slot this sheet does not name #}
+            {{ ui_page_sections('shop_product', product) }}
 
             <twig:c975LPayment:Basket:ContinueShoppingButton/>
             <twig:c975LPayment:Basket:Message/>
