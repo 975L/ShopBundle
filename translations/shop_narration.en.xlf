@@ -234,6 +234,10 @@
                 <source>narration.guided_step_shop_product_related_products</source>
                 <target>Pick, if you wish, the products to offer alongside this one. Sales will suggest others later on.</target>
             </trans-unit>
+            <trans-unit id="0oIJGUF">
+                <source>narration.guided_step_shop_product_report</source>
+                <target>Choose whether visitors may report a problem on this page. Left on the general setting, the product follows the shop's report settings.</target>
+            </trans-unit>
             <trans-unit id="mWlPKHR">
                 <source>narration.guided_step_shop_product_save</source>
                 <target>Save: the sheet is online the moment it is saved not hidden.</target>

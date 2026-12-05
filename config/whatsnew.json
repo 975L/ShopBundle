@@ -1,5 +1,15 @@
 [
     {
+        "date": "2026-12-05",
+        "description": [
+            {
+                "en": "Shop: visitors can report a problem on a product page, through a discreet link under the reviews. It is off by default: turn products on in Report settings, or product by product on the product form.",
+                "fr": "Boutique : les visiteurs peuvent signaler un problème sur la page d'un produit, par un lien discret sous les avis. C'est désactivé par défaut : activez les produits dans Réglages des signalements, ou produit par produit sur sa fiche.",
+                "es": "Tienda: los visitantes pueden avisar de un problema en la página de un producto, mediante un enlace discreto bajo las opiniones. Está desactivado por defecto: active los productos en Ajustes de los avisos, o producto por producto en su ficha."
+            }
+        ]
+    },
+    {
         "date": "2026-11-30",
         "description": [
             {

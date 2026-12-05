@@ -14,6 +14,7 @@ use c975L\ConfigBundle\Service\ConfigServiceInterface;
 use c975L\ShopBundle\Controller\Management\ShopShortcutController;
 use c975L\ShopBundle\Management\MenuProvider;
 use c975L\ShopBundle\Management\ShopGuidedProjectProvider;
+use c975L\UiBundle\Field\ReportStateField;
 use EasyCorp\Bundle\EasyAdminBundle\Attribute\AdminRoute;
 use EasyCorp\Bundle\EasyAdminBundle\Config\Action;
 use EasyCorp\Bundle\EasyAdminBundle\Router\AdminUrlGeneratorInterface;
@@ -246,7 +247,8 @@ class ShopGuidedProjectProviderTest extends TestCase
         $source = (string) file_get_contents(\dirname(__DIR__, 2) . '/src/Controller/Management/' . $entity . 'CrudController.php');
         preg_match_all("/Field::new\\('(\\w+)'/", $source, $matches);
 
-        return $matches[1];
+        // UiBundle's report field names its property itself, whatever kind of thing it is given
+        return str_contains($source, 'ReportStateField::new(') ? [...$matches[1], ReportStateField::PROPERTY] : $matches[1];
     }
 
     // The collection holding the prices is numbered by EasyAdmin, so the projects point at the attribute ProductCrudController sets on it instead of at an id that moves with the entries

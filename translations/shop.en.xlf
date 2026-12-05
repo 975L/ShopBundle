@@ -294,6 +294,10 @@
                 <source>description.guided_step_shop_product_related_products</source>
                 <target>Optional: the products offered alongside this one, picked by hand until sales suggest some on their own.</target>
             </trans-unit>
+            <trans-unit id=".f2bl.0">
+                <source>description.guided_step_shop_product_report</source>
+                <target>Visitors may report a problem on the product's page when reports are open. Left on the general setting, the product follows the Report settings, closed for products until you open them.</target>
+            </trans-unit>
             <trans-unit id="rBwfZj2">
                 <source>description.guided_step_shop_product_save</source>
                 <target>The sheet is online the moment it is saved not hidden.</target>
@@ -1009,6 +1013,10 @@
             <trans-unit id="Xu75FUa">
                 <source>label.guided_step_shop_product_related_products</source>
                 <target>Link other products to it</target>
+            </trans-unit>
+            <trans-unit id="hoMM4Xh">
+                <source>label.guided_step_shop_product_report</source>
+                <target>Open or close reports</target>
             </trans-unit>
             <trans-unit id="7ozDsTN">
                 <source>label.guided_step_shop_product_save</source>

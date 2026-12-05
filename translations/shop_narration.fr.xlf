@@ -234,6 +234,10 @@
                 <source>narration.guided_step_shop_product_related_products</source>
                 <target>Choisissez, si vous le souhaitez, les produits à proposer avec celui-ci. Les ventes en suggéreront d'autres plus tard.</target>
             </trans-unit>
+            <trans-unit id="0oIJGUF">
+                <source>narration.guided_step_shop_product_report</source>
+                <target>Choisissez si les visiteurs peuvent signaler un problème sur cette page. Laissé sur le réglage général, le produit suit les réglages des signalements de la boutique.</target>
+            </trans-unit>
             <trans-unit id="mWlPKHR">
                 <source>narration.guided_step_shop_product_save</source>
                 <target>Enregistrez : la fiche est en ligne dès qu'elle est enregistrée non masquée.</target>

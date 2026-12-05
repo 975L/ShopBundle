@@ -284,6 +284,12 @@ class ShopGuidedProjectProvider implements GuidedProjectProviderInterface
                 'highlight' => '#Product_availableAt',
             ],
             [
+                'label' => 'label.guided_step_shop_product_report',
+                'description' => 'description.guided_step_shop_product_report',
+                'narration' => 'narration.guided_step_shop_product_report',
+                'highlight' => '#Product_reportState',
+            ],
+            [
                 'label' => 'label.guided_step_shop_product_related_products',
                 'description' => 'description.guided_step_shop_product_related_products',
                 'narration' => 'narration.guided_step_shop_product_related_products',

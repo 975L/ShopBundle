@@ -1,5 +1,12 @@
 # Changelog
 
+## v2.33.0
+
+Visitors report a problem on a product sheet
+
+- Added `ProductReportTargetProvider` and the "report a problem" fold on the product sheet, closed by default and set per product on its form (05/12/2026)
+- `c975l/core-bundle` ^1.112.1 required (05/12/2026)
+
 ## v2.32.0
 
 Sections other bundles add to a product drawn on its sheet

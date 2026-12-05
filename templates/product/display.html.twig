@@ -112,6 +112,8 @@
 
             {# What buyers wrote about this product, before the recommendations: those send the reader to something else, where the reviews still speak of the sheet being read. Nothing at all until the site turns "ui-enable-reviews" on: the function answers an empty string and the section is not drawn. Held in the very cache the sheet's blocks are held in, tagged to be cleared as soon as a review is published - nothing in it belongs to a visitor (see ReviewRuntime::section()) #}
             {{ ui_reviews_section('shop_product', product.id) }}
+            {# The discreet "report a problem" fold, drawn live and only where the site, the products and this one are open to reports (see UiBundle's ReportPolicy) #}
+            {{ ui_report('shop_product', product.id) }}
             {# What a provider adds after the reviews, across the whole sheet #}
             {{ ui_page_sections('shop_product', product, 'reviews') }}
 

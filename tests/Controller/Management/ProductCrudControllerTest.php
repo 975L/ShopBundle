@@ -28,6 +28,7 @@ use c975L\ShopBundle\Service\ProductUpdater;
 use c975L\ShopBundle\Service\ShopBlockCacheInvalidator;
 use c975L\ShopBundle\Service\ShopTranslator;
 use c975L\UiBundle\Contract\SocialContentStatusProviderInterface;
+use c975L\UiBundle\Field\ReportStateField;
 use c975L\UiBundle\Repository\FavoriteRepository;
 use c975L\UiBundle\Repository\RatingRepository;
 use c975L\UiBundle\Repository\ReviewRepository;
@@ -412,6 +413,16 @@ class ProductCrudControllerTest extends TestCase
                 $this->assertStringContainsString('<source>label.product_social' . $suffix . '</source>', $catalogue, $locale);
             }
         }
+    }
+
+    // The sheet's own report level sits on its form, under the name the reports and the reviews file products by
+    public function testTheFormCarriesTheProductsReportLevel(): void
+    {
+        $controller = $this->createController(requestStack: new RequestStack([new Request()]));
+        $reportFields = array_values(array_filter(iterator_to_array($controller->configureFields(Crud::PAGE_NEW), false), static fn (FieldInterface $field): bool => ReportStateField::PROPERTY === $field->getAsDto()->getProperty()));
+
+        $this->assertCount(1, $reportFields);
+        $this->assertSame('shop_product', $reportFields[0]->getAsDto()->getFormTypeOption('report_type'));
     }
 
     // Only the products the shop lists are asked about: a hidden or a scheduled one is left without a badge

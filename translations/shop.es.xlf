@@ -294,6 +294,10 @@
                 <source>description.guided_step_shop_product_related_products</source>
                 <target>Opcional: los productos propuestos con este, elegidos a mano mientras las ventas no sugieran otros por sí mismas.</target>
             </trans-unit>
+            <trans-unit id=".f2bl.0">
+                <source>description.guided_step_shop_product_report</source>
+                <target>Los visitantes pueden avisar de un problema en la página del producto si los avisos están abiertos. Dejado en el ajuste general, el producto sigue los Ajustes de los avisos, cerrados para los productos hasta que los abra.</target>
+            </trans-unit>
             <trans-unit id="rBwfZj2">
                 <source>description.guided_step_shop_product_save</source>
                 <target>La ficha está en línea en cuanto se guarda sin ocultar.</target>
@@ -1009,6 +1013,10 @@
             <trans-unit id="Xu75FUa">
                 <source>label.guided_step_shop_product_related_products</source>
                 <target>Asociarle otros productos</target>
+            </trans-unit>
+            <trans-unit id="hoMM4Xh">
+                <source>label.guided_step_shop_product_report</source>
+                <target>Abrir o cerrar los avisos</target>
             </trans-unit>
             <trans-unit id="7ozDsTN">
                 <source>label.guided_step_shop_product_save</source>

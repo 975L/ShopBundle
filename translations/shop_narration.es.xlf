@@ -234,6 +234,10 @@
                 <source>narration.guided_step_shop_product_related_products</source>
                 <target>Elija, si lo desea, los productos que se propondrán con este. Las ventas sugerirán otros más adelante.</target>
             </trans-unit>
+            <trans-unit id="0oIJGUF">
+                <source>narration.guided_step_shop_product_report</source>
+                <target>Elija si los visitantes pueden avisar de un problema en esta página. Dejado en el ajuste general, el producto sigue los ajustes de los avisos de la tienda.</target>
+            </trans-unit>
             <trans-unit id="mWlPKHR">
                 <source>narration.guided_step_shop_product_save</source>
                 <target>Guarde: la ficha está en línea en cuanto se guarda sin ocultar.</target>

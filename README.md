@@ -25,7 +25,7 @@
 - A product catalog with categories, pictures and downloadable files, managed from the back office
 - Shop pages composed from blocks in the back office, with no template to write
 - Listing sorted by novelty or price and filtered by price, format and availability, mobile first
-- Wish list, customer ratings and back-in-stock alerts, each behind one setting
+- Wish list, customer ratings, back-in-stock alerts and problem reports, each behind one setting
 - Gift cards sold as an ordinary item
 - Structured data, sitemap and a Google Merchant Center feed built from the product sheets
 - A catalog translated product by product, and products exported or imported as a zip
@@ -893,6 +893,13 @@ vote sent to its own uncached route so the sheet stays cacheable. See its **Visi
 
 Removing a product for good drops its ratings (`ProductCrudController::deletePermanently()`) — never on the way
 to the recycle bin, one that can still be restored having to find them where it left them.
+
+**Reporting a problem.** Under the reviews, the sheet draws UiBundle's discreet *Report a problem* fold
+(`ui_report('shop_product', product.id)`), outside every cached fragment. `Service\ProductReportTargetProvider`
+offers the products as `shop_product`, **closed by default**: an administrator opens them on the **Report settings**
+screen, or product by product with the report field of the product form (`ReportStateField`). A product a visitor
+may not see — hidden, trashed or not out yet — is never resolved, the rule being the wishlist's
+(`ProductRepository::findAvailableByIds()`). See UiBundle's **Visitor reports** section.
 
 ---
 

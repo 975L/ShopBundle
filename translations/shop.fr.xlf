@@ -294,6 +294,10 @@
                 <source>description.guided_step_shop_product_related_products</source>
                 <target>Facultatif : les produits proposés avec celui-ci, choisis à la main tant que les ventes n'en suggèrent pas d'elles-mêmes.</target>
             </trans-unit>
+            <trans-unit id=".f2bl.0">
+                <source>description.guided_step_shop_product_report</source>
+                <target>Les visiteurs peuvent signaler un problème sur la page du produit, si les signalements sont ouverts. Laissé sur le réglage général, le produit suit les Réglages des signalements, fermés pour les produits tant que vous ne les ouvrez pas.</target>
+            </trans-unit>
             <trans-unit id="rBwfZj2">
                 <source>description.guided_step_shop_product_save</source>
                 <target>La fiche est en ligne dès qu'elle est enregistrée non masquée.</target>
@@ -1009,6 +1013,10 @@
             <trans-unit id="Xu75FUa">
                 <source>label.guided_step_shop_product_related_products</source>
                 <target>Lui associer d'autres produits</target>
+            </trans-unit>
+            <trans-unit id="hoMM4Xh">
+                <source>label.guided_step_shop_product_report</source>
+                <target>Ouvrir ou fermer les signalements</target>
             </trans-unit>
             <trans-unit id="7ozDsTN">
                 <source>label.guided_step_shop_product_save</source>

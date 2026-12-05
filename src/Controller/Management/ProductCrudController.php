@@ -30,9 +30,11 @@ use c975L\ShopBundle\Service\ProductSocialContentSource;
 use c975L\ShopBundle\Service\ProductTrash;
 use c975L\ShopBundle\Service\ProductUpdater;
 use c975L\ShopBundle\Service\ShopBlockCacheInvalidator;
+use c975L\ShopBundle\Service\ShopFavoriteItemProvider;
 use c975L\ShopBundle\Service\ShopTranslator;
 use c975L\UiBundle\Contract\SocialContentStatusProviderInterface;
 use c975L\UiBundle\Controller\Management\Trait\SocialStatusCrudTrait;
+use c975L\UiBundle\Field\ReportStateField;
 use c975L\UiBundle\Form\BlockType;
 use c975L\UiBundle\Service\BlockMoveRowAttrBuilder;
 use Doctrine\DBAL\Connection;
@@ -205,6 +207,8 @@ class ProductCrudController extends AbstractCrudController
                 ->hideOnIndex(),
             DateField::new('availableAt')
                 ->setLabel(t('label.available_at', [], 'shop')),
+            // Whether visitors may report a problem on this sheet, as the shop's setting or otherwise (see UiBundle's ReportPolicy)
+            ReportStateField::new(ShopFavoriteItemProvider::OWNER_TYPE),
 
             ...$this->socialStatusFields(),
 
