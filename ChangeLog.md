@@ -1,5 +1,11 @@
 # Changelog
 
+## v2.33.1
+
+EasyAdmin 5.11 required
+
+- `easycorp/easyadmin-bundle` ^5.11 required (12/12/2026)
+
 ## v2.33.0
 
 Visitors report a problem on a product sheet
