@@ -1,5 +1,11 @@
 # Changelog
 
+## v2.33.2
+
+Product index reading the categories with each product
+
+- Product index reading the categories with each product (17/12/2026)
+
 ## v2.33.1
 
 EasyAdmin 5.11 required

@@ -35,10 +35,17 @@ use c975L\UiBundle\Repository\ReviewRepository;
 use c975L\UiBundle\Service\BlockMoveRowAttrBuilder;
 use Doctrine\DBAL\Connection;
 use Doctrine\ORM\EntityManagerInterface;
+use Doctrine\ORM\Mapping\ClassMetadata;
 use Doctrine\ORM\Query;
+use Doctrine\ORM\QueryBuilder;
+use EasyCorp\Bundle\EasyAdminBundle\Collection\FieldCollection;
+use EasyCorp\Bundle\EasyAdminBundle\Collection\FilterCollection;
 use EasyCorp\Bundle\EasyAdminBundle\Config\Crud;
 use EasyCorp\Bundle\EasyAdminBundle\Contracts\Field\FieldInterface;
+use EasyCorp\Bundle\EasyAdminBundle\Contracts\Orm\EntityRepositoryInterface;
 use EasyCorp\Bundle\EasyAdminBundle\Contracts\Provider\AdminContextProviderInterface;
+use EasyCorp\Bundle\EasyAdminBundle\Dto\EntityDto;
+use EasyCorp\Bundle\EasyAdminBundle\Dto\SearchDto;
 use EasyCorp\Bundle\EasyAdminBundle\Router\AdminUrlGeneratorInterface;
 use PHPUnit\Framework\TestCase;
 use Symfony\Component\DependencyInjection\Container;
@@ -315,6 +322,12 @@ class ProductCrudControllerTest extends TestCase
     }
 
     // The settings the controller reads, the admin role among them - a role left null would not even build the screen
+    // The entity the catalogue's index is built for, typed as the untyped controller receives it
+    private function productEntityDto(): EntityDto
+    {
+        return new EntityDto(Product::class, new ClassMetadata(Product::class));
+    }
+
     private function configService(): ConfigServiceInterface
     {
         $configService = $this->createStub(ConfigServiceInterface::class);
@@ -392,6 +405,25 @@ class ProductCrudControllerTest extends TestCase
         $this->assertSame([], $persisted);
         $this->assertFalse($existing->isGone());
         $this->assertSame('/shop/products/poster', $existing->getToUrl());
+    }
+
+    // The catalogue reads each product's categories with it, rather than one query per row as the column draws them
+    public function testTheIndexReadsTheCategoriesWithTheProducts(): void
+    {
+        $queryBuilder = $this->createMock(QueryBuilder::class);
+        $queryBuilder->expects($this->once())->method('leftJoin')->with('entity.categories', 'indexCategories')->willReturnSelf();
+        $queryBuilder->expects($this->once())->method('addSelect')->with('indexCategories')->willReturnSelf();
+        $queryBuilder->method('andWhere')->willReturnSelf();
+        $queryBuilder->method('setParameter')->willReturnSelf();
+        $queryBuilder->method('getRootAliases')->willReturn(['entity']);
+        $repository = $this->createStub(EntityRepositoryInterface::class);
+        $repository->method('createQueryBuilder')->willReturn($queryBuilder);
+        $controller = $this->createController(requestStack: new RequestStack([new Request()]));
+        $container = new Container();
+        $container->set(EntityRepositoryInterface::class, $repository);
+        $controller->setContainer($container);
+
+        $this->assertSame($queryBuilder, $controller->createIndexQueryBuilder(new SearchDto(new Request(), null, null, [], [], null), $this->productEntityDto(), new FieldCollection([]), new FilterCollection([])));
     }
 
     // The shared social column (see UiBundle's SocialStatusCrudTrait), asked about under the type SocialBundle files the products under, its keys shipped in every locale of this bundle's domain

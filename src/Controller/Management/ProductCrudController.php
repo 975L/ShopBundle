@@ -570,7 +570,7 @@ class ProductCrudController extends AbstractCrudController
         return $this->indexUrl(['trash' => 1]);
     }
 
-    // The catalogue, the templates or the recycle bin - never mixed, the recycle bin holding both kinds
+    // The catalogue, the templates or the recycle bin - never mixed, the recycle bin holding both kinds - each product read with the categories its row shows, rather than one query per row
     #[\Override]
     public function createIndexQueryBuilder(
         SearchDto $searchDto,
@@ -579,6 +579,8 @@ class ProductCrudController extends AbstractCrudController
         FilterCollection $filters,
     ): QueryBuilder {
         $queryBuilder = parent::createIndexQueryBuilder($searchDto, $entityDto, $fields, $filters)
+            ->leftJoin('entity.categories', 'indexCategories')
+            ->addSelect('indexCategories')
             ->andWhere('entity.isDeleted = :isDeleted')
             ->setParameter('isDeleted', $this->isTrash())
         ;
