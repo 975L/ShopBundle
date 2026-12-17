@@ -1,5 +1,11 @@
 # Changelog
 
+## v2.34.0
+
+Item of an image or a file read only when asked for
+
+- [BC-Break] `ProductItemMedia::$productItem` and `ProductItemFile::$productItem` replaced by lazy `productItems` collections, `getProductItem()` and `setProductItem()` unchanged (17/12/2026)
+
 ## v2.33.2
 
 Product index reading the categories with each product

@@ -12,6 +12,8 @@ namespace c975L\ShopBundle\Entity;
 
 use c975L\UiBundle\Contract\VichImageResizableInterface;
 use c975L\UiBundle\Contract\VichMediaNamableInterface;
+use Doctrine\Common\Collections\ArrayCollection;
+use Doctrine\Common\Collections\Collection;
 use Doctrine\ORM\Mapping as ORM;
 use Symfony\Component\HttpFoundation\File\File;
 use Vich\UploaderBundle\Mapping\Attribute as Vich;
@@ -23,17 +25,30 @@ class ProductItemMedia extends Media implements VichImageResizableInterface, Vic
     #[Vich\UploadableField(mapping: 'block_media', fileNameProperty: 'name', size: 'size')]
     protected ?File $file = null;
 
-    #[ORM\OneToOne(mappedBy: 'media', cascade: ['persist', 'remove'])]
-    private ?ProductItem $productItem = null;
+    // The item this media belongs to: a collection holding one at most, the unique column of ProductItem::$media seeing to it, because an inverse one-to-one cannot be lazy and would cost a query for every media hydrated - read through getProductItem()
+    /** @var Collection<int, ProductItem> */
+    #[ORM\OneToMany(targetEntity: ProductItem::class, mappedBy: 'media', cascade: ['persist', 'remove'])]
+    private Collection $productItems;
 
+    public function __construct()
+    {
+        $this->productItems = new ArrayCollection();
+    }
+
+    // The one row the collection holds, read only when asked for
     public function getProductItem(): ?ProductItem
     {
-        return $this->productItem;
+        $owner = $this->productItems->first();
+
+        return $owner instanceof ProductItem ? $owner : null;
     }
 
     public function setProductItem(?ProductItem $productItem): static
     {
-        $this->productItem = $productItem;
+        $this->productItems->clear();
+        if (null !== $productItem) {
+            $this->productItems->add($productItem);
+        }
 
         return $this;
     }

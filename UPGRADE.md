@@ -2,6 +2,10 @@
 
 This document describes breaking changes and how to upgrade between major versions.
 
+### v2.34
+
+**Item of an image or a file** (same SQL columns, no migration): the inverse sides are now the lazy collections `ProductItemMedia::$productItems` and `ProductItemFile::$productItems`, read only when asked for. `getProductItem()` and `setProductItem()` keep their signature. A DQL query joining `m.productItem` joins `m.productItems` instead.
+
 ### v2.25
 
 **Entity dates are immutable** (same SQL columns, no migration): their getters return `\DateTimeImmutable`.

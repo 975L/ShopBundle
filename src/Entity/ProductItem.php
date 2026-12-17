@@ -110,12 +110,14 @@ class ProductItem implements \Stringable
     #[Assert\PositiveOrZero]
     private ?int $weight = null;
 
-    #[ORM\OneToOne(inversedBy: 'productItem', cascade: ['persist', 'remove'])]
-    #[ORM\JoinColumn(nullable: true)]
+    // Unique: a file belongs to one item only, its inverse side being a lazy collection (see ProductItemFile::$productItems)
+    #[ORM\ManyToOne(inversedBy: 'productItems', cascade: ['persist', 'remove'])]
+    #[ORM\JoinColumn(nullable: true, unique: true)]
     private ?ProductItemFile $file = null;
 
-    #[ORM\OneToOne(inversedBy: 'productItem', cascade: ['persist', 'remove'])]
-    #[ORM\JoinColumn(nullable: true)]
+    // Unique: a media belongs to one item only, its inverse side being a lazy collection (see ProductItemMedia::$productItems)
+    #[ORM\ManyToOne(inversedBy: 'productItems', cascade: ['persist', 'remove'])]
+    #[ORM\JoinColumn(nullable: true, unique: true)]
     private ?ProductItemMedia $media = null;
 
     #[ORM\ManyToOne(targetEntity: Product::class, inversedBy: 'items')]
