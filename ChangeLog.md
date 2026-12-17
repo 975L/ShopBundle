@@ -1,5 +1,11 @@
 # Changelog
 
+## v2.34.1
+
+Item set aside by the catalog shown again once sold again
+
+- An item the catalog set aside is shown again when the catalog sells it again, one the editor hid staying hidden (`ProductItem::$withdrawn`, new column) (17/12/2026)
+
 ## v2.34.0
 
 Item of an image or a file read only when asked for

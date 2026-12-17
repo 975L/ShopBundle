@@ -95,6 +95,10 @@ class ProductItem implements \Stringable
     #[ORM\Column(type: Types::BOOLEAN, options: ['default' => false])]
     private bool $hidden = false;
 
+    // Whether the catalog hid the item when it stopped selling it, so that it shows the item again once it sells it again - an item the editor hid stays hidden
+    #[ORM\Column(type: Types::BOOLEAN, options: ['default' => false])]
+    private bool $withdrawn = false;
+
     // What a card bought through this item is worth, in cents, null on everything that is not a gift card - stated here rather than read off the price, a 50 € card being free to sell for 45
     #[ORM\Column(nullable: true)]
     #[Assert\PositiveOrZero]
@@ -351,9 +355,25 @@ class ProductItem implements \Stringable
         return $this->hidden;
     }
 
+    // Showing or hiding the item by hand makes its visibility the editor's again, so that the catalog no longer shows it on its own
     public function setHidden(bool $hidden): static
     {
+        if ($hidden !== $this->hidden) {
+            $this->withdrawn = false;
+        }
         $this->hidden = $hidden;
+
+        return $this;
+    }
+
+    public function isWithdrawn(): bool
+    {
+        return $this->withdrawn;
+    }
+
+    public function setWithdrawn(bool $withdrawn): static
+    {
+        $this->withdrawn = $withdrawn;
 
         return $this;
     }

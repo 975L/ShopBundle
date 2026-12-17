@@ -70,10 +70,10 @@ class ProductCatalogWriter implements ProductCatalogWriterInterface
             $keys[] = $catalogItem->key;
         }
 
-        // An item the catalog no longer sells is set aside, never deleted: the orders and downloads already made point at it
+        // An item the catalog no longer sells is set aside, never deleted: the orders and downloads already made point at it. One the editor hid already stays theirs
         foreach ($product->getItems() as $item) {
-            if (null !== $item->getCatalogKey() && !\in_array($item->getCatalogKey(), $keys, true)) {
-                $item->setHidden(true);
+            if (null !== $item->getCatalogKey() && !$item->isHidden() && !\in_array($item->getCatalogKey(), $keys, true)) {
+                $item->setHidden(true)->setWithdrawn(true);
             }
         }
 
@@ -153,7 +153,7 @@ class ProductCatalogWriter implements ProductCatalogWriterInterface
         return $product;
     }
 
-    // The item written under the catalog's key, created when missing, moved here when another product holds it: its title, its text and its price follow the catalog's, its file is copied in again only when it changed - in size, or since it was copied. Its visibility stays the editor's
+    // The item written under the catalog's key, created when missing, moved here when another product holds it: its title, its text and its price follow the catalog's, its file is copied in again only when it changed - in size, or since it was copied. Its visibility stays the editor's, unless the catalog itself had set it aside
     private function writeItem(Product $product, CatalogProductItem $catalogItem): ProductItem
     {
         // The key is unique over the whole table, so it is looked for there: a product key the catalog changed brings its items along rather than writing them twice. addItem() only, as removeItem() would delete the row (orphanRemoval)
@@ -179,6 +179,11 @@ class ProductCatalogWriter implements ProductCatalogWriterInterface
             $this->entityManager->persist($item);
 
             return $item;
+        }
+
+        // An item the catalog had set aside is shown again now that it sells it again, one the editor hid staying hidden
+        if ($item->isWithdrawn()) {
+            $item->setHidden(false);
         }
 
         $this->updateItem($item, $catalogItem);

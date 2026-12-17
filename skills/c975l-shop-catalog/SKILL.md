@@ -19,7 +19,7 @@ description: "Use this skill when working with the shop's catalog in a Symfony a
 | Entity | Holds | Never holds |
 | --- | --- | --- |
 | `Product` | title, slug, description, `brand`, `language`, `age`, `availableAt`, position, `hidden`, `isDeleted`, medias, categories, blocks, `relatedProducts`, `giftCardText`, `giftCardScratch`, `catalogKey` | a price |
-| `ProductItem` | price and `priceBefore` (**cents**), vat (0 to 100), `sku`, `gtin`, `limitedQuantity`, `orderedQuantity`, `service`, `itemCondition`, `weight` (**grams**), `hidden`, `giftCardValue`, `catalogKey`, one media, one file | its own page, a recycle bin |
+| `ProductItem` | price and `priceBefore` (**cents**), vat (0 to 100), `sku`, `gtin`, `limitedQuantity`, `orderedQuantity`, `service`, `itemCondition`, `weight` (**grams**), `hidden`, `withdrawn`, `giftCardValue`, `catalogKey`, one media, one file | its own page, a recycle bin |
 | `ProductCategory` | name, slug, description, products (`ManyToMany`) | a price |
 
 `Product` implements `HasBlocksInterface` — its sheet is composed in the back office, see
@@ -55,7 +55,7 @@ sitemap is the failure mode this split exists to prevent.
 Urls are kept in order through ConfigBundle's `Redirect`: renaming a product writes a 301 from `/shop/products/<old>`,
 deleting it for good writes a `gone` row answering 410 there permanently.
 
-`ProductItem` carries **one** flag of its own, `hidden`: an item set aside keeps its file, its picture and
+`ProductItem` carries **one** flag of its own, `hidden` (with `withdrawn` beside it, telling the catalog's setting aside from the editor's): an item set aside keeps its file, its picture and
 its stock but leaves everything the public reads. Read it through **`Product::getVisibleItems()`** — the sheet, the
 `shop_product_items` block, `ProductStateService`, `ProductSnippetBuilder`, `ProductJsonLdExtension` and
 `ProductRecommendationService` all do, and `ProductBasketItemProvider::validateAddition()` refuses one. `getItems()`
@@ -261,7 +261,7 @@ its products here under a `catalogKey`, unique over each table. The product is c
 shop's from then on; its `language` and `availableAt` follow the catalog's when given, its items follow the catalog's title, price, `gtin` (when given) and file (the slug kept), and its description in each language it gives one, the editor's kept for the others, the file copied in through a
 `ReplacingFile` only when its size or date changed. An item is looked up by its key over the whole table and
 moved to the product written, so a product key that changed does not write it twice. A dropped item is
-hidden, never deleted, and a hidden one is never shown again by the writer. The catalog's other languages
+hidden and marked `withdrawn`, never deleted, and shown again once the catalog sells it again; one the editor hid is never shown again by the writer. The catalog's other languages
 are stored through `ShopTranslator`, one it leaves out keeping the editor's translation. `itemsWithFile()`
 (reading each item's text back in every language) and `setKeys()` serve a one-shot import, `setKeys()` leaving a key another row already carries where it is.
 

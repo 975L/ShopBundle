@@ -163,6 +163,33 @@ class ProductCatalogWriterTest extends TestCase
         $this->assertTrue($item->isHidden());
     }
 
+    // An item the catalog had set aside is shown again once the catalog sells it again
+    public function testAnItemTheCatalogSetAsideIsShownAgain(): void
+    {
+        $item = new ProductItem()->setCatalogKey('book-12-digital-epub')->setTitle('EPUB')->setHidden(true)->setWithdrawn(true)->setFile(new ProductItemFile()->setName('medias/loup.epub'));
+        $product = new Product()->setCatalogKey('book-12')->addItem($item);
+
+        $persisted = [];
+        $this->writer($product, $persisted)->write($this->catalogProduct());
+
+        $this->assertFalse($item->isHidden());
+        $this->assertFalse($item->isWithdrawn());
+    }
+
+    // An item the editor hid is not taken for one the catalog set aside when the catalog drops it
+    public function testAnItemTheEditorHidIsNotMarkedWithdrawn(): void
+    {
+        $kept = new ProductItem()->setCatalogKey('book-12-digital-epub')->setTitle('EPUB')->setFile(new ProductItemFile()->setName('medias/loup.epub'));
+        $hidden = new ProductItem()->setCatalogKey('book-12-digital-pdf')->setTitle('PDF')->setHidden(true);
+        $product = new Product()->setCatalogKey('book-12')->addItem($kept)->addItem($hidden);
+
+        $persisted = [];
+        $this->writer($product, $persisted)->write($this->catalogProduct());
+
+        $this->assertTrue($hidden->isHidden());
+        $this->assertFalse($hidden->isWithdrawn());
+    }
+
     // An item already written takes the catalog's title and text again - an EPUB now read aloud says so - its slug kept for the links given out
     public function testAnExistingItemFollowsTheCatalogsTitleAndText(): void
     {
@@ -295,6 +322,7 @@ class ProductCatalogWriterTest extends TestCase
         // The same content: no copy
         $this->assertNull($kept->getFile()->getFile());
         $this->assertTrue($dropped->isHidden());
+        $this->assertTrue($dropped->isWithdrawn());
         $this->assertFalse($ownItem->isHidden());
     }
 
