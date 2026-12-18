@@ -1,5 +1,11 @@
 # Changelog
 
+## v2.34.3
+
+Product back-office fields and actions split into smaller methods
+
+- Product back-office fields and actions built by smaller private methods, unchanged on screen (18/12/2026)
+
 ## v2.34.2
 
 Catalog's product shown by its release day

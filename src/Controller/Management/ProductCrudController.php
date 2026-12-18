@@ -157,6 +157,26 @@ class ProductCrudController extends AbstractCrudController
 
         $entity = $this->adminContextProvider->getContext()?->getEntity()?->getInstance();
 
+        return [
+            ...$this->mainFields($entity),
+            ...$this->giftCardFields(),
+            ...$this->collectionFields($entity),
+
+            // Dates
+            DateTimeField::new('creation')
+                ->setLabel(t('label.creation', [], 'shop'))
+                ->hideOnIndex()
+                ->setFormTypeOption('disabled', 'disabled'),
+            DateTimeField::new('modification')
+                ->setLabel(t('label.modification', [], 'shop'))
+                ->hideOnIndex()
+                ->setFormTypeOption('disabled', 'disabled'),
+        ];
+    }
+
+    // The "hidden" switch, taken off where it would say nothing
+    private function hiddenField(mixed $entity): BooleanField
+    {
         // Trashed products and templates are hidden by definition (see Product::setIsDeleted() and Product::setTemplate()), so the column would hold "yes" for every row of those views - taken off rather than left there saying nothing, and off a template's form, where it would change nothing
         $hiddenField = BooleanField::new('hidden')
             ->setLabel(t('label.hidden', [], 'shop'))
@@ -168,12 +188,18 @@ class ProductCrudController extends AbstractCrudController
             $hiddenField->hideOnForm();
         }
 
+        return $hiddenField;
+    }
+
+    // What the product says of itself, from its title to the products sold with it
+    private function mainFields(mixed $entity): array
+    {
         return [
             IdField::new('id')
                 ->setFormTypeOption('disabled', 'disabled'),
             TextField::new('title')
                 ->setLabel(t('label.title', [], 'shop')),
-            $hiddenField,
+            $this->hiddenField($entity),
             SlugField::new('slug')
                 ->setLabel(t('label.slug', [], 'shop'))
                 ->setTargetFieldName('title')
@@ -225,8 +251,13 @@ class ProductCrudController extends AbstractCrudController
                         ->andWhere('entity.template = false')
                         ->orderBy('entity.title', \SortDirection::Ascending)
                 ),
+        ];
+    }
 
-            // The card this product sells, if it sells one: what is printed on it beside the amount its items carry (see ProductItem::$giftCardValue). Left alone on an ordinary product, whose sheet the fieldset simply says nothing about
+    // The card this product sells, if it sells one: what is printed on it beside the amount its items carry (see ProductItem::$giftCardValue). Left alone on an ordinary product, whose sheet the fieldset simply says nothing about
+    private function giftCardFields(): array
+    {
+        return [
             FormField::addFieldset(t('label.gift_card_design', [], 'shop'))
                 ->setHelp(t('label.gift_card_design_help', [], 'shop'))
                 ->hideOnIndex(),
@@ -239,7 +270,13 @@ class ProductCrudController extends AbstractCrudController
                 ->setLabel(t('label.gift_card_scratch', [], 'shop'))
                 ->setHelp(t('label.gift_card_scratch_help', [], 'shop'))
                 ->hideOnIndex(),
+        ];
+    }
 
+    // The media, the items and the blocks of the product, each in its own fieldset
+    private function collectionFields(mixed $entity): array
+    {
+        return [
             // Media management
             FormField::addFieldset(t('label.media', [], 'shop'))
                 ->hideOnIndex(),
@@ -276,16 +313,6 @@ class ProductCrudController extends AbstractCrudController
                 // The context the two sheet-only kinds declare (see config/services.yaml): it adds them to the picker here, and keeps them out of every other blocks collection of the site, where they would have no product to read
                 ->setFormTypeOption('entry_options.context', 'shop_product')
                 ->setFormTypeOption('row_attr', $this->blockMoveRowAttrBuilder->build(ShopBlockOwnerResolver::TYPE_PRODUCT, $entity instanceof Product ? $entity->getId() : null)),
-
-            // Dates
-            DateTimeField::new('creation')
-                ->setLabel(t('label.creation', [], 'shop'))
-                ->hideOnIndex()
-                ->setFormTypeOption('disabled', 'disabled'),
-            DateTimeField::new('modification')
-                ->setLabel(t('label.modification', [], 'shop'))
-                ->hideOnIndex()
-                ->setFormTypeOption('disabled', 'disabled'),
         ];
     }
 
@@ -293,68 +320,89 @@ class ProductCrudController extends AbstractCrudController
     {
         $role = $this->configService->get('site-role-admin');
 
-        // The catalogue leaves the site as a flat table dump (see ConfigBundle's TableExporter), the same way the baskets and the payments do: a product's categories and blocks live in their own link tables, which c975l:config:export-tables carries when a whole catalogue has to be replayed elsewhere
-        $exportGroup = ActionGroup::new('export', t('label.export', [], 'shop'), 'fa fa-download')
-            ->createAsGlobalActionGroup()
-            ->addAction(Action::new('exportSql', 'SQL')->linkToCrudAction('exportSql'))
-            ->addAction(Action::new('exportCsv', 'CSV')->linkToCrudAction('exportCsv'))
-            ->addAction(Action::new('exportJson', 'JSON')->linkToCrudAction('exportJson'))
-        ;
-
-        // Same "export selection" as SiteBundle's PageCrudController::exportSelection() - the archive that carries a product whole (its pictures, its items and their files, its blocks and its categories) and can be uploaded back elsewhere, where the group above dumps the raw table
+        // Same "export selection" as SiteBundle's PageCrudController::exportSelection() - the archive that carries a product whole (its pictures, its items and their files, its blocks and its categories) and can be uploaded back elsewhere, where the export group dumps the raw table
         $actions->add(Crud::PAGE_INDEX, Action::new('exportSelection', t('action.export_selection', [], 'shop'), 'fa fa-file-export')
             ->createAsBatchAction()
             ->linkToCrudAction('exportSelection'));
         $actions->setPermission('exportSelection', $role);
 
-        // Opens the public page of the product on the site, in a new tab - hidden while the product has no slug yet, which would point at a dead url
-        $viewOnSiteAction = Action::new('viewOnSite', t('action.view_on_site', [], 'shop'), 'fa fa-external-link-alt')
-            ->linkToUrl(fn (Product $product): string => $this->generateUrl('product_display', ['slug' => $product->getSlug()]))
-            ->setHtmlAttributes(['target' => '_blank'])
-            ->displayIf(static fn (Product $product): bool => !$product->isHidden() && !$product->isDeleted() && '' !== (string) $product->getSlug())
-        ;
+        // A template is made from a product (see the "createTemplate" action), never from an empty form, which would come back as a product
+        if ($this->isTemplates()) {
+            $actions->remove(Crud::PAGE_INDEX, Action::NEW);
+        }
 
-        // Copies the product with its pictures, its items and its blocks, then opens the copy - what a catalogue of near-identical sheets is written with, rather than by retyping each one. A template is copied as a template
-        $duplicateAction = Action::new('duplicate', t('action.duplicate', [], 'shop'), 'fa fa-copy')
-            ->linkToUrl(fn (Product $product): string => $this->tokenizedUrl('duplicate', $product, self::DUPLICATE_CSRF_TOKEN, query: ['template' => (int) $product->isTemplate()]))
-            ->displayIf(static fn (Product $product): bool => !$product->isDeleted())
-            ->askConfirmation(self::titledConfirmation('confirm.duplicate'))
-        ;
+        $this->addProductActions($actions);
+        $this->labelProductActions($actions);
+        $this->restrictProductActions($actions, $role);
 
-        // The same copy, made a template: the product stays as it is, and the texts of its items are kept for the next ones
-        $createTemplateAction = Action::new('createTemplate', t('action.create_template', [], 'shop'), 'fa fa-clone')
-            ->linkToUrl(fn (Product $product): string => $this->tokenizedUrl('duplicate', $product, self::DUPLICATE_CSRF_TOKEN, query: ['template' => 1]))
-            ->displayIf(static fn (Product $product): bool => !$product->isDeleted() && !$product->isTemplate())
-            ->askConfirmation(t('confirm.create_template', [], 'shop'))
-        ;
+        // The batch "Delete" runs deleteEntity() below, which trashes from the catalogue and removes for good from the bin - worded for each, EasyAdmin's own "Delete" saying neither. The bin posts its batch with "trash=1", which deleteEntity() and TrashBatchDeleteTrait decide on
+        return EasyAdminActionHelper::trashBatchDelete($actions, $this->isTrash(), $this->adminUrlGenerator);
+    }
 
-        // The other way round: a product copied from a template, hidden until it is named and priced
-        $createProductAction = Action::new('createProduct', t('action.create_product', [], 'shop'), 'fa fa-file-circle-plus')
-            ->linkToUrl(fn (Product $product): string => $this->tokenizedUrl('duplicate', $product, self::DUPLICATE_CSRF_TOKEN, query: ['template' => 0]))
-            ->displayIf(static fn (Product $product): bool => !$product->isDeleted() && $product->isTemplate())
-            ->askConfirmation(t('confirm.create_product', [], 'shop'))
+    // The catalogue leaves the site as a flat table dump (see ConfigBundle's TableExporter), the same way the baskets and the payments do: a product's categories and blocks live in their own link tables, which c975l:config:export-tables carries when a whole catalogue has to be replayed elsewhere
+    private function exportGroup(): ActionGroup
+    {
+        return ActionGroup::new('export', t('label.export', [], 'shop'), 'fa fa-download')
+            ->createAsGlobalActionGroup()
+            ->addAction(Action::new('exportSql', 'SQL')->linkToCrudAction('exportSql'))
+            ->addAction(Action::new('exportCsv', 'CSV')->linkToCrudAction('exportCsv'))
+            ->addAction(Action::new('exportJson', 'JSON')->linkToCrudAction('exportJson'))
         ;
+    }
 
-        // Opens the sheet of a product that is not online yet, in a new tab - the same page the visitor will read, minus the block cache and with a banner saying so
-        $previewAction = Action::new('preview', t('action.preview', [], 'shop'), 'fa fa-eye')
-            ->linkToUrl(fn (Product $product): string => $this->generateUrl('product_preview', ['slug' => $product->getSlug()]))
-            ->setHtmlAttributes(['target' => '_blank'])
-            ->displayIf(static fn (Product $product): bool => $product->isHidden() && !$product->isDeleted() && '' !== (string) $product->getSlug())
-        ;
+    // The actions shared by the list and the sheet: the public page, its preview and the three copies
+    private function sheetActions(): array
+    {
+        return [
+            // Opens the public page of the product on the site, in a new tab - hidden while the product has no slug yet, which would point at a dead url
+            Action::new('viewOnSite', t('action.view_on_site', [], 'shop'), 'fa fa-external-link-alt')
+                ->linkToUrl(fn (Product $product): string => $this->generateUrl('product_display', ['slug' => $product->getSlug()]))
+                ->setHtmlAttributes(['target' => '_blank'])
+                ->displayIf(static fn (Product $product): bool => !$product->isHidden() && !$product->isDeleted() && '' !== (string) $product->getSlug()),
+            // Opens the sheet of a product that is not online yet, in a new tab - the same page the visitor will read, minus the block cache and with a banner saying so
+            Action::new('preview', t('action.preview', [], 'shop'), 'fa fa-eye')
+                ->linkToUrl(fn (Product $product): string => $this->generateUrl('product_preview', ['slug' => $product->getSlug()]))
+                ->setHtmlAttributes(['target' => '_blank'])
+                ->displayIf(static fn (Product $product): bool => $product->isHidden() && !$product->isDeleted() && '' !== (string) $product->getSlug()),
+            // Copies the product with its pictures, its items and its blocks, then opens the copy - what a catalogue of near-identical sheets is written with, rather than by retyping each one. A template is copied as a template
+            Action::new('duplicate', t('action.duplicate', [], 'shop'), 'fa fa-copy')
+                ->linkToUrl(fn (Product $product): string => $this->tokenizedUrl('duplicate', $product, self::DUPLICATE_CSRF_TOKEN, query: ['template' => (int) $product->isTemplate()]))
+                ->displayIf(static fn (Product $product): bool => !$product->isDeleted())
+                ->askConfirmation(self::titledConfirmation('confirm.duplicate')),
+            // The same copy, made a template: the product stays as it is, and the texts of its items are kept for the next ones
+            Action::new('createTemplate', t('action.create_template', [], 'shop'), 'fa fa-clone')
+                ->linkToUrl(fn (Product $product): string => $this->tokenizedUrl('duplicate', $product, self::DUPLICATE_CSRF_TOKEN, query: ['template' => 1]))
+                ->displayIf(static fn (Product $product): bool => !$product->isDeleted() && !$product->isTemplate())
+                ->askConfirmation(t('confirm.create_template', [], 'shop')),
+            // The other way round: a product copied from a template, hidden until it is named and priced
+            Action::new('createProduct', t('action.create_product', [], 'shop'), 'fa fa-file-circle-plus')
+                ->linkToUrl(fn (Product $product): string => $this->tokenizedUrl('duplicate', $product, self::DUPLICATE_CSRF_TOKEN, query: ['template' => 0]))
+                ->displayIf(static fn (Product $product): bool => !$product->isDeleted() && $product->isTemplate())
+                ->askConfirmation(t('confirm.create_product', [], 'shop')),
+        ];
+    }
 
-        // Takes a product back out of the recycle bin, with everything it still holds - it comes back hidden, its own switch having been turned on when it was trashed
-        $restoreAction = Action::new('restore', t('action.restore', [], 'shop'), 'fa fa-trash-restore')
-            ->linkToUrl(fn (Product $product): string => $this->tokenizedUrl('restore', $product, self::RESTORE_CSRF_TOKEN, true))
-            ->displayIf(static fn (Product $product): bool => $product->isDeleted())
-        ;
+    // The actions of the recycle bin: a product taken back out, or removed for good
+    private function binActions(): array
+    {
+        return [
+            // Takes a product back out of the recycle bin, with everything it still holds - it comes back hidden, its own switch having been turned on when it was trashed
+            Action::new('restore', t('action.restore', [], 'shop'), 'fa fa-trash-restore')
+                ->linkToUrl(fn (Product $product): string => $this->tokenizedUrl('restore', $product, self::RESTORE_CSRF_TOKEN, true))
+                ->displayIf(static fn (Product $product): bool => $product->isDeleted()),
+            // Removes the product for good, its pictures and its files with it - only reachable from the recycle bin
+            Action::new('deletePermanently', t('action.delete_permanently', [], 'config'), 'fa fa-trash')
+                ->linkToUrl(fn (Product $product): string => $this->tokenizedUrl('deletePermanently', $product, self::DELETE_PERMANENTLY_CSRF_TOKEN, true))
+                ->displayIf(static fn (Product $product): bool => $product->isDeleted())
+                ->askConfirmation(self::titledConfirmation('confirm.delete_permanently'))
+                ->asDangerAction(),
+        ];
+    }
 
-        // Removes the product for good, its pictures and its files with it - only reachable from the recycle bin
-        $deletePermanentlyAction = Action::new('deletePermanently', t('action.delete_permanently', [], 'config'), 'fa fa-trash')
-            ->linkToUrl(fn (Product $product): string => $this->tokenizedUrl('deletePermanently', $product, self::DELETE_PERMANENTLY_CSRF_TOKEN, true))
-            ->displayIf(static fn (Product $product): bool => $product->isDeleted())
-            ->askConfirmation(self::titledConfirmation('confirm.delete_permanently'))
-            ->asDangerAction()
-        ;
+    // Puts the product actions on the list and on the sheet, in the order they are shown
+    private function addProductActions(Actions $actions): void
+    {
+        $sheetActions = $this->sheetActions();
 
         // Opens the first language screen straight from the list, the way SiteBundle's pages are translated - the tabs above a sheet already opened are the only other way in, and a translation screen nobody finds translates nothing
         $translateAction = $this->contentLocaleScreen
@@ -362,66 +410,52 @@ class ProductCrudController extends AbstractCrudController
             ->displayIf(fn (Product $product): bool => !$product->isDeleted() && $this->shopTranslator->isActive())
         ;
 
-        // A template is made from a product (see $createTemplateAction), never from an empty form, which would come back as a product
-        if ($this->isTemplates()) {
-            $actions->remove(Crud::PAGE_INDEX, Action::NEW);
+        $actions
+            ->add(Crud::PAGE_INDEX, $this->exportGroup())
+            ->add(Crud::PAGE_INDEX, $this->trashAction())
+            ->add(Crud::PAGE_INDEX, $this->templatesAction())
+        ;
+
+        // The row actions of the list, then the same sheet actions on the edit page
+        foreach ([...$sheetActions, $translateAction, ...$this->binActions()] as $action) {
+            $actions->add(Crud::PAGE_INDEX, $action);
+        }
+
+        foreach ($sheetActions as $action) {
+            $actions->add(Crud::PAGE_EDIT, $action);
+        }
+
+        // A product is sent to the recycle bin from its own sheet too, rather than only from the row button of the list - this version of EasyAdmin puts no delete button on the edit page
+        $actions->add(Crud::PAGE_EDIT, Action::DELETE);
+    }
+
+    // The row actions of the list shown as icons, their label kept as a tooltip, and "Delete" worded as the trash it is
+    private function labelProductActions(Actions $actions): void
+    {
+        $actions->update(Crud::PAGE_INDEX, Action::EDIT, fn (Action $action) => EasyAdminActionHelper::toIconOnly(
+            $this->templatesEditLink($action)->displayIf(static fn (Product $product): bool => !$product->isDeleted()),
+            $this->translator->trans('action.edit', [], 'EasyAdminBundle'),
+        ));
+
+        // The other row actions, each with the label its tooltip keeps
+        $labels = [
+            'viewOnSite' => ['action.view_on_site', 'shop'],
+            'preview' => ['action.preview', 'shop'],
+            'duplicate' => ['action.duplicate', 'shop'],
+            'createTemplate' => ['action.create_template', 'shop'],
+            'createProduct' => ['action.create_product', 'shop'],
+            'translate' => ['action.translate', 'shop'],
+            'restore' => ['action.restore', 'shop'],
+            'deletePermanently' => ['action.delete_permanently', 'config'],
+        ];
+        foreach ($labels as $name => [$key, $domain]) {
+            $actions->update(Crud::PAGE_INDEX, $name, fn (Action $action) => EasyAdminActionHelper::toIconOnly(
+                $action,
+                $this->translator->trans($key, [], $domain),
+            ));
         }
 
         $actions
-            ->add(Crud::PAGE_INDEX, $exportGroup)
-            ->add(Crud::PAGE_INDEX, $this->trashAction())
-            ->add(Crud::PAGE_INDEX, $this->templatesAction())
-            ->add(Crud::PAGE_INDEX, $viewOnSiteAction)
-            ->add(Crud::PAGE_INDEX, $previewAction)
-            ->add(Crud::PAGE_INDEX, $duplicateAction)
-            ->add(Crud::PAGE_INDEX, $createTemplateAction)
-            ->add(Crud::PAGE_INDEX, $createProductAction)
-            ->add(Crud::PAGE_INDEX, $translateAction)
-            ->add(Crud::PAGE_INDEX, $restoreAction)
-            ->add(Crud::PAGE_INDEX, $deletePermanentlyAction)
-            ->add(Crud::PAGE_EDIT, $viewOnSiteAction)
-            ->add(Crud::PAGE_EDIT, $previewAction)
-            ->add(Crud::PAGE_EDIT, $duplicateAction)
-            ->add(Crud::PAGE_EDIT, $createTemplateAction)
-            ->add(Crud::PAGE_EDIT, $createProductAction)
-            // A product is sent to the recycle bin from its own sheet too, rather than only from the row button of the list - this version of EasyAdmin puts no delete button on the edit page
-            ->add(Crud::PAGE_EDIT, Action::DELETE)
-            ->update(Crud::PAGE_INDEX, Action::EDIT, fn (Action $action) => EasyAdminActionHelper::toIconOnly(
-                $this->templatesEditLink($action)->displayIf(static fn (Product $product): bool => !$product->isDeleted()),
-                $this->translator->trans('action.edit', [], 'EasyAdminBundle'),
-            ))
-            ->update(Crud::PAGE_INDEX, 'viewOnSite', fn (Action $action) => EasyAdminActionHelper::toIconOnly(
-                $action,
-                $this->translator->trans('action.view_on_site', [], 'shop'),
-            ))
-            ->update(Crud::PAGE_INDEX, 'preview', fn (Action $action) => EasyAdminActionHelper::toIconOnly(
-                $action,
-                $this->translator->trans('action.preview', [], 'shop'),
-            ))
-            ->update(Crud::PAGE_INDEX, 'duplicate', fn (Action $action) => EasyAdminActionHelper::toIconOnly(
-                $action,
-                $this->translator->trans('action.duplicate', [], 'shop'),
-            ))
-            ->update(Crud::PAGE_INDEX, 'createTemplate', fn (Action $action) => EasyAdminActionHelper::toIconOnly(
-                $action,
-                $this->translator->trans('action.create_template', [], 'shop'),
-            ))
-            ->update(Crud::PAGE_INDEX, 'createProduct', fn (Action $action) => EasyAdminActionHelper::toIconOnly(
-                $action,
-                $this->translator->trans('action.create_product', [], 'shop'),
-            ))
-            ->update(Crud::PAGE_INDEX, 'translate', fn (Action $action) => EasyAdminActionHelper::toIconOnly(
-                $action,
-                $this->translator->trans('action.translate', [], 'shop'),
-            ))
-            ->update(Crud::PAGE_INDEX, 'restore', fn (Action $action) => EasyAdminActionHelper::toIconOnly(
-                $action,
-                $this->translator->trans('action.restore', [], 'shop'),
-            ))
-            ->update(Crud::PAGE_INDEX, 'deletePermanently', fn (Action $action) => EasyAdminActionHelper::toIconOnly(
-                $action,
-                $this->translator->trans('action.delete_permanently', [], 'config'),
-            ))
             // "Delete" only moves the product to the recycle bin here, and says so - what actually removes it is the action of that view
             ->update(Crud::PAGE_INDEX, Action::DELETE, fn (Action $action) => EasyAdminActionHelper::toIconOnly(
                 $action
@@ -436,32 +470,25 @@ class ProductCrudController extends AbstractCrudController
                 ->setIcon('fa fa-box-archive')
                 ->askConfirmation(self::titledConfirmation('confirm.move_to_trash'))
                 ->displayIf(static fn (Product $product): bool => !$product->isDeleted()))
+        ;
+    }
+
+    // The order of the row actions, and every product action kept to the site's admin role
+    private function restrictProductActions(Actions $actions, mixed $role): void
+    {
+        $actions
             // reorder() turns priority ordering off page-wide, so "exportSelection" leads the batch bar too - "batchDelete" is left unnamed, as naming it throws where it is disabled
             ->reorder(Crud::PAGE_INDEX, ['exportSelection', Action::EDIT, 'viewOnSite', 'preview', 'duplicate', 'createTemplate', 'createProduct', 'restore', Action::DELETE, 'deletePermanently'])
             ->reorder(Crud::PAGE_EDIT, ['viewOnSite', 'preview', 'duplicate', 'createTemplate', 'createProduct'])
-            ->setPermission(Action::INDEX, $role)
-            ->setPermission(Action::NEW, $role)
-            ->setPermission(Action::EDIT, $role)
-            ->setPermission(Action::DELETE, $role)
-            ->setPermission('viewOnSite', $role)
-            ->setPermission('preview', $role)
-            ->setPermission('duplicate', $role)
-            ->setPermission('createTemplate', $role)
-            ->setPermission('createProduct', $role)
-            ->setPermission('templates', $role)
-            ->setPermission('trash', $role)
-            ->setPermission('restore', $role)
-            ->setPermission('deletePermanently', $role)
-            ->setPermission('reorder', $role)
-            ->setPermission('exportSql', $role)
-            ->setPermission('exportCsv', $role)
-            ->setPermission('exportJson', $role)
             // Detail adds no information beyond what edit already shows
             ->disable(Action::DETAIL)
         ;
 
-        // The batch "Delete" runs deleteEntity() below, which trashes from the catalogue and removes for good from the bin - worded for each, EasyAdmin's own "Delete" saying neither. The bin posts its batch with "trash=1", which deleteEntity() and TrashBatchDeleteTrait decide on
-        return EasyAdminActionHelper::trashBatchDelete($actions, $this->isTrash(), $this->adminUrlGenerator);
+        // Every product action kept to the site's admin role
+        $names = [Action::INDEX, Action::NEW, Action::EDIT, Action::DELETE, 'viewOnSite', 'preview', 'duplicate', 'createTemplate', 'createProduct', 'templates', 'trash', 'restore', 'deletePermanently', 'reorder', 'exportSql', 'exportCsv', 'exportJson'];
+        foreach ($names as $name) {
+            $actions->setPermission($name, $role);
+        }
     }
 
     // Whether the index is showing the recycle bin rather than the catalogue - the one flag the whole screen reads, from the fields to the query
