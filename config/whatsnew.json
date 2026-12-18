@@ -1,5 +1,15 @@
 [
     {
+        "date": "2026-12-18",
+        "description": [
+            {
+                "en": "Shop: a product your catalog announces ahead of its release now enters the shop on its own on that day; you no longer have to show it.",
+                "fr": "Boutique : un produit que votre catalogue annonce avant sa sortie entre désormais de lui-même dans la boutique le jour venu ; vous n'avez plus à l'afficher.",
+                "es": "Tienda: un producto que su catálogo anuncia antes de su salida entra ahora solo en la tienda ese día; ya no tiene que mostrarlo."
+            }
+        ]
+    },
+    {
         "date": "2026-12-17",
         "description": [
             {

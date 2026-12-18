@@ -1,5 +1,13 @@
 # Changelog
 
+## v2.34.2
+
+Catalog's product shown by its release day
+
+- A product a catalog creates ahead of its release, or on its day, is no longer hidden: it enters the listings on that day by itself (18/12/2026)
+- The page of a product not out yet and the stock alert's unsubscribe page print their text instead of its bare key (18/12/2026)
+- Licence header added to the classes missing it (18/12/2026)
+
 ## v2.34.1
 
 Item set aside by the catalog shown again once sold again

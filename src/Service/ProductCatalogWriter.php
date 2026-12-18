@@ -133,14 +133,15 @@ class ProductCatalogWriter implements ProductCatalogWriterInterface
         $this->entityManager->flush();
     }
 
-    // A product the catalog writes for the first time, hidden as any new product is until the editor shows it - its title, its text and its picture its own from then on
+    // A product the catalog writes for the first time, its title, its text and its picture its own from then on - hidden as any new product is until the editor shows it, unless it comes out today or later: its day then shows it, listings leaving it out until that day
     private function create(CatalogProduct $catalogProduct): Product
     {
         $product = new Product()
             ->setCatalogKey($catalogProduct->key)
             ->setTitle(mb_substr($catalogProduct->title, 0, 100))
             ->setSlug($this->freeSlug($catalogProduct->title))
-            ->setDescription($catalogProduct->description);
+            ->setDescription($catalogProduct->description)
+            ->setHidden(null === $catalogProduct->availableAt || $catalogProduct->availableAt < new \DateTimeImmutable('today'));
 
         if (null !== $catalogProduct->coverPath && is_file($catalogProduct->coverPath)) {
             $media = new ProductMedia();

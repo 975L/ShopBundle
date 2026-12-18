@@ -39,6 +39,13 @@ class ProductUpcomingTest extends TestCase
         }
     }
 
+    // The content of a component loses the page's default domain, its texts name theirs or print their bare key
+    public function testATextInsideAComponentNamesItsDomain(): void
+    {
+        $this->assertStringContainsString("'label.product_not_yet_available'|trans({}, 'shop')", $this->read(self::PAGE));
+        $this->assertStringContainsString("'text.stock_alert_unsubscribed'|trans({}, 'shop')", $this->read('templates/stock_alert/unsubscribed.html.twig'));
+    }
+
     private function read(string $path): string
     {
         return (string) file_get_contents(\dirname(__DIR__, 2) . '/' . $path);

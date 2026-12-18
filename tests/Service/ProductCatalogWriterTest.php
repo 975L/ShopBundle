@@ -21,6 +21,7 @@ use c975L\ShopBundle\Service\ShopTranslator;
 use c975L\UiBundle\Model\CatalogProduct;
 use c975L\UiBundle\Model\CatalogProductItem;
 use Doctrine\ORM\EntityManagerInterface;
+use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 use Symfony\Component\String\Slugger\AsciiSlugger;
 use Vich\UploaderBundle\FileAbstraction\ReplacingFile;
@@ -64,6 +65,38 @@ class ProductCatalogWriterTest extends TestCase
         $this->assertSame(299, $item->getPrice());
         $this->assertSame('eur', $item->getCurrency());
         $this->assertInstanceOf(ReplacingFile::class, $item->getFile()->getFile());
+    }
+
+    // A product coming out today or later is shown by its day, one already out or undated waits for the editor
+    #[DataProvider('releaseDays')]
+    public function testANewProductIsShownByItsDay(?string $day, bool $hidden): void
+    {
+        $item = new CatalogProductItem('book-12-digital-epub', 'EPUB', $this->projectDir . '/loup.epub');
+
+        $persisted = [];
+        $this->writer(null, $persisted)->write(new CatalogProduct('book-12', 'Le Loup', '<p>Un loup.</p>', [$item], availableAt: null === $day ? null : new \DateTimeImmutable($day)));
+
+        $this->assertSame($hidden, $persisted[0]->isHidden());
+    }
+
+    /** @return iterable<string, array{?string, bool}> */
+    public static function releaseDays(): iterable
+    {
+        yield 'undated' => [null, true];
+        yield 'already out' => ['yesterday', true];
+        yield 'out today' => ['today', false];
+        yield 'to come' => ['+10 days', false];
+    }
+
+    // A product the editor hid stays hidden, its day to come or not
+    public function testAnExistingProductHiddenStaysHidden(): void
+    {
+        $product = new Product()->setCatalogKey('book-12')->setSlug('le-loup')->setHidden(true);
+
+        $persisted = [];
+        $this->writer($product, $persisted)->write(new CatalogProduct('book-12', 'Le Loup', '<p>Un loup.</p>', [], availableAt: new \DateTimeImmutable('+10 days')));
+
+        $this->assertTrue($product->isHidden());
     }
 
     // Vich uploads in prePersist: the file and the slug its path is built from are there before the item is persisted
@@ -379,6 +412,7 @@ class ProductCatalogWriterTest extends TestCase
     }
 
     // Records the products persisted, and each new item's file and slug as they stood at that moment
+    /** @param list<object> $persisted */
     private function entityManager(array &$persisted): EntityManagerInterface
     {
         $entityManager = $this->createStub(EntityManagerInterface::class);

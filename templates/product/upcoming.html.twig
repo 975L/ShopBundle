@@ -8,6 +8,6 @@
 {% block content %}
     <div class="section-wrap">
         <h1>{{ product.title }}</h1>
-        <twig:c975LUi:Alert:Alert type="info">{{ 'label.product_not_yet_available'|trans }} {{ product.availableAt|date('d/m/Y') }}.</twig:c975LUi:Alert:Alert>
+        <twig:c975LUi:Alert:Alert type="info">{{ 'label.product_not_yet_available'|trans({}, 'shop') }} {{ product.availableAt|date('d/m/Y') }}.</twig:c975LUi:Alert:Alert>
     </div>
 {% endblock %}

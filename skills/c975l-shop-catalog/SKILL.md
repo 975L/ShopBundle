@@ -257,7 +257,8 @@ carried, and the baskets' download links belong to the payments.
 ## Written by another bundle's catalog
 
 `ProductCatalogWriter` implements UiBundle's `ProductCatalogWriterInterface`: a catalog (BookBundle) writes
-its products here under a `catalogKey`, unique over each table. The product is created once and is the
+its products here under a `catalogKey`, unique over each table. The product is created once, hidden
+unless it comes out today or later (`availableAt` then brings it into the listings by itself), and is the
 shop's from then on; its `language` and `availableAt` follow the catalog's when given, its items follow the catalog's title, price, `gtin` (when given) and file (the slug kept), and its description in each language it gives one, the editor's kept for the others, the file copied in through a
 `ReplacingFile` only when its size or date changed. An item is looked up by its key over the whole table and
 moved to the product written, so a product key that changed does not write it twice. A dropped item is
