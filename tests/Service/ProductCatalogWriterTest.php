@@ -153,8 +153,9 @@ class ProductCatalogWriterTest extends TestCase
         $this->writer($product, $persisted)->write(new CatalogProduct('book-12', 'Le Loup', '<p>Un loup.</p>', $items));
         $this->assertEquals(new \DateTimeImmutable('2026-01-01'), $product->getAvailableAt());
 
-        $this->writer($product, $persisted)->write(new CatalogProduct('book-12', 'Le Loup', '<p>Un loup.</p>', $items, availableAt: new \DateTimeImmutable('2026-12-19')));
-        $this->assertEquals(new \DateTimeImmutable('2026-12-19'), $product->getAvailableAt());
+        $releaseDay = new \DateTimeImmutable('tomorrow');
+        $this->writer($product, $persisted)->write(new CatalogProduct('book-12', 'Le Loup', '<p>Un loup.</p>', $items, availableAt: $releaseDay));
+        $this->assertEquals($releaseDay, $product->getAvailableAt());
         $this->assertFalse($product->isReleased());
     }
 

@@ -1,5 +1,12 @@
 # Changelog
 
+## v2.34.4
+
+Commented-out sample queries removed from the repositories
+
+- Removed the MakerBundle sample queries left commented out in the repositories (19/12/2026)
+- Fixed the catalog release day test failing on the day it was written for (19/12/2026)
+
 ## v2.34.3
 
 Product back-office fields and actions split into smaller methods
