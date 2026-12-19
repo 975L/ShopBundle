@@ -11,16 +11,17 @@
 namespace c975L\ShopBundle\Form\Block;
 
 use c975L\ShopBundle\Service\ShopBlockChoices;
-use Symfony\Component\Form\AbstractType;
+use c975L\UiBundle\Form\Block\AbstractBlockType;
 use Symfony\Component\Form\Extension\Core\Type\CheckboxType;
 use Symfony\Component\Form\Extension\Core\Type\ChoiceType;
 use Symfony\Component\Form\Extension\Core\Type\IntegerType;
 use Symfony\Component\Form\Extension\Core\Type\TextType;
 use Symfony\Component\Form\FormBuilderInterface;
-use Symfony\Component\OptionsResolver\OptionsResolver;
 
-class ProductsBlockType extends AbstractType
+class ProductsBlockType extends AbstractBlockType
 {
+    protected const string TRANSLATION_DOMAIN = 'shop';
+
     public function __construct(
         private readonly ShopBlockChoices $choices,
     ) {
@@ -56,11 +57,5 @@ class ProductsBlockType extends AbstractType
                 'required' => false,
             ])
         ;
-    }
-
-    // BlockType translates the embedded data form in the "ui" domain: without this, every label above would be looked up there and rendered raw
-    public function configureOptions(OptionsResolver $resolver): void
-    {
-        $resolver->setDefaults(['translation_domain' => 'shop']);
     }
 }

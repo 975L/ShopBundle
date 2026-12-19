@@ -10,14 +10,15 @@
 
 namespace c975L\ShopBundle\Form\Block;
 
-use Symfony\Component\Form\AbstractType;
+use c975L\UiBundle\Form\Block\AbstractBlockType;
 use Symfony\Component\Form\Extension\Core\Type\IntegerType;
 use Symfony\Component\Form\Extension\Core\Type\TextType;
 use Symfony\Component\Form\FormBuilderInterface;
-use Symfony\Component\OptionsResolver\OptionsResolver;
 
-class CategoriesBlockType extends AbstractType
+class CategoriesBlockType extends AbstractBlockType
 {
+    protected const string TRANSLATION_DOMAIN = 'shop';
+
     public function buildForm(FormBuilderInterface $builder, array $options): void
     {
         $builder
@@ -31,11 +32,5 @@ class CategoriesBlockType extends AbstractType
                 'attr' => ['min' => 1],
             ])
         ;
-    }
-
-    // BlockType translates the embedded data form in the "ui" domain: without this, every label above would be looked up there and rendered raw
-    public function configureOptions(OptionsResolver $resolver): void
-    {
-        $resolver->setDefaults(['translation_domain' => 'shop']);
     }
 }

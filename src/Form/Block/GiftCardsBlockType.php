@@ -10,15 +10,16 @@
 
 namespace c975L\ShopBundle\Form\Block;
 
-use Symfony\Component\Form\AbstractType;
+use c975L\UiBundle\Form\Block\AbstractBlockType;
 use Symfony\Component\Form\Extension\Core\Type\IntegerType;
 use Symfony\Component\Form\Extension\Core\Type\TextType;
 use Symfony\Component\Form\FormBuilderInterface;
-use Symfony\Component\OptionsResolver\OptionsResolver;
 
 // The cards the shop sells, as the objects they are: one visual per product, the amounts under it being its items (see Product::isGiftCard()). No category to point at and nothing to draw at random - a shop has a handful of visuals, not a catalogue of them
-class GiftCardsBlockType extends AbstractType
+class GiftCardsBlockType extends AbstractBlockType
 {
+    protected const string TRANSLATION_DOMAIN = 'shop';
+
     public function buildForm(FormBuilderInterface $builder, array $options): void
     {
         $builder
@@ -32,11 +33,5 @@ class GiftCardsBlockType extends AbstractType
                 'attr' => ['min' => 1],
             ])
         ;
-    }
-
-    // BlockType translates the embedded data form in the "ui" domain: without this, every label above would be looked up there and rendered raw
-    public function configureOptions(OptionsResolver $resolver): void
-    {
-        $resolver->setDefaults(['translation_domain' => 'shop']);
     }
 }

@@ -12,6 +12,7 @@ namespace c975L\ShopBundle\Entity;
 
 use c975L\ShopBundle\Repository\ShopSettingsRepository;
 use c975L\UiBundle\Contract\HasBlocksInterface;
+use c975L\UiBundle\Contract\TranslatedRowInterface;
 use c975L\UiBundle\Entity\Block;
 use c975L\UiBundle\Entity\Trait\HasBlocksTrait;
 use Doctrine\Common\Collections\ArrayCollection;
@@ -22,7 +23,7 @@ use Doctrine\ORM\Mapping as ORM;
 // The shop's index has no entity of its own to hang its blocks on, the way a product sheet and a category page have - this is that entity, and nothing else: a single row, holding what the editor composed above the listing
 #[ORM\Entity(repositoryClass: ShopSettingsRepository::class)]
 #[ORM\Table(name: 'shop_settings')]
-class ShopSettings implements \Stringable, HasBlocksInterface
+class ShopSettings implements \Stringable, HasBlocksInterface, TranslatedRowInterface
 {
     use HasBlocksTrait;
 

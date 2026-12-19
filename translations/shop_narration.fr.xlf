@@ -6,50 +6,6 @@
                 <source>narration.categories</source>
                 <target>« Catégories » regroupe les produits. Une catégorie n'apparaît dans la boutique qu'à partir du moment où elle contient au moins un produit.</target>
             </trans-unit>
-            <trans-unit id="VKNc6rA">
-                <source>narration.guided_project_shop_category</source>
-                <target>Classons le catalogue avant de le remplir. Un produit sans catégorie n'est jamais atteint que depuis l'index de la boutique.</target>
-            </trans-unit>
-            <trans-unit id="yk37JEj">
-                <source>narration.guided_project_shop_downloadable</source>
-                <target>Vendons un fichier plutôt qu'un colis. Rien n'est jamais expédié, et la livraison est un email contenant des liens qui expirent.</target>
-            </trans-unit>
-            <trans-unit id="3RinKsz">
-                <source>narration.guided_project_shop_export</source>
-                <target>Déplaçons un catalogue vers un autre site, avec les images, les articles et les catégories qui les classent.</target>
-            </trans-unit>
-            <trans-unit id="mwcSBE1">
-                <source>narration.guided_project_shop_gift_card</source>
-                <target>Vendons une carte cadeau. C'est un produit comme un autre, sauf que ce qu'elle vaut se saisit sur son article.</target>
-            </trans-unit>
-            <trans-unit id="XAFGpMV">
-                <source>narration.guided_project_shop_index</source>
-                <target>Réglons la page sur laquelle la boutique s'ouvre : la phrase qui accueille le visiteur, et les blocks composés au-dessus de la liste.</target>
-            </trans-unit>
-            <trans-unit id="PoR_.Dx">
-                <source>narration.guided_project_shop_merchant_feed</source>
-                <target>Donnons le catalogue à Google Merchant Center, qui le relira chaque jour pour l'afficher dans Google Shopping.</target>
-            </trans-unit>
-            <trans-unit id="rs8nYa9">
-                <source>narration.guided_project_shop_product</source>
-                <target>Écrivons une fiche produit, et l'article qui porte ce que le visiteur paie. L'une sans l'autre ne vend rien.</target>
-            </trans-unit>
-            <trans-unit id="UikNn88">
-                <source>narration.guided_project_shop_template</source>
-                <target>Gardons un produit comme modèle, puis tirons-en de nouvelles fiches qui reprennent ses textes, ses articles et leurs traductions.</target>
-            </trans-unit>
-            <trans-unit id="pjNb4kg">
-                <source>narration.guided_project_shop_test_mode</source>
-                <target>Disons tout haut que le catalogue est en cours d'installation, pour qu'un visiteur précoce ne prenne pas une répétition pour une vraie commande.</target>
-            </trans-unit>
-            <trans-unit id="asPpzfF">
-                <source>narration.guided_project_shop_translate</source>
-                <target>Disons la même fiche dans une autre langue. Les textes seuls lui appartiennent : le prix, le stock et les références sont les mêmes partout.</target>
-            </trans-unit>
-            <trans-unit id="awbshU9">
-                <source>narration.guided_project_shop_trash</source>
-                <target>Sortons un produit du catalogue sans le perdre, puis faisons-le revenir, ou supprimons-le pour de bon.</target>
-            </trans-unit>
             <trans-unit id="EhMylBu">
                 <source>narration.guided_step_shop_category_description</source>
                 <target>Présentez la catégorie en quelques lignes : elles sont affichées au-dessus des produits, et lues par les moteurs de recherche.</target>

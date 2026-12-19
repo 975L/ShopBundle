@@ -10,8 +10,11 @@
 
 namespace c975L\ShopBundle\Entity;
 
-use c975L\ConfigBundle\Contract\UserInterface;
 use c975L\ShopBundle\Repository\ProductItemRepository;
+use c975L\UiBundle\Contract\TranslatedRowInterface;
+use c975L\UiBundle\Entity\Trait\CreationTrait;
+use c975L\UiBundle\Entity\Trait\ModificationTrait;
+use c975L\UiBundle\Entity\Trait\UserTrait;
 use Doctrine\DBAL\Types\Types;
 use Doctrine\ORM\Mapping as ORM;
 use Symfony\Component\String\Slugger\AsciiSlugger;
@@ -19,8 +22,12 @@ use Symfony\Component\Validator\Constraints as Assert;
 
 #[ORM\Entity(repositoryClass: ProductItemRepository::class)]
 #[ORM\Table(name: 'shop_product_item')]
-class ProductItem implements \Stringable
+class ProductItem implements \Stringable, TranslatedRowInterface
 {
+    use CreationTrait;
+    use ModificationTrait;
+    use UserTrait;
+
     #[ORM\Id]
     #[ORM\GeneratedValue]
     #[ORM\Column]
@@ -127,17 +134,6 @@ class ProductItem implements \Stringable
     #[ORM\ManyToOne(targetEntity: Product::class, inversedBy: 'items')]
     #[ORM\JoinColumn(nullable: true)]
     private ?Product $product = null;
-
-    #[ORM\Column(type: Types::DATETIME_IMMUTABLE)]
-    private ?\DateTimeImmutable $creation = null;
-
-    #[ORM\Column(type: Types::DATETIME_IMMUTABLE)]
-    private ?\DateTimeImmutable $modification = null;
-
-    // "SET NULL" and not the default: this only records who created the item, and deleting that account must not be blocked by it
-    #[ORM\ManyToOne]
-    #[ORM\JoinColumn(onDelete: 'SET NULL')]
-    private ?UserInterface $user = null;
 
     // What this row says in the language being rendered, laid over the texts below and stored nowhere on the row: unmapped on purpose, Doctrine computing its changeset from the mapped properties and never from these getters, so a screen rendered in English cannot write English over the text the row was written in (see ShopTranslator, the only thing that sets it)
     /** @var array<string, string|null>|null */
@@ -407,30 +403,6 @@ class ProductItem implements \Stringable
         return $this;
     }
 
-    public function getCreation(): ?\DateTimeImmutable
-    {
-        return $this->creation;
-    }
-
-    public function setCreation(\DateTimeInterface $creation): static
-    {
-        $this->creation = \DateTimeImmutable::createFromInterface($creation);
-
-        return $this;
-    }
-
-    public function getModification(): ?\DateTimeImmutable
-    {
-        return $this->modification;
-    }
-
-    public function setModification(\DateTimeInterface $modification): static
-    {
-        $this->modification = \DateTimeImmutable::createFromInterface($modification);
-
-        return $this;
-    }
-
     public function getProduct(): ?Product
     {
         return $this->product;
@@ -439,18 +411,6 @@ class ProductItem implements \Stringable
     public function setProduct(?Product $product): static
     {
         $this->product = $product;
-
-        return $this;
-    }
-
-    public function getUser(): ?UserInterface
-    {
-        return $this->user;
-    }
-
-    public function setUser(?UserInterface $user): static
-    {
-        $this->user = $user;
 
         return $this;
     }

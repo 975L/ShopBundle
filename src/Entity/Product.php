@@ -10,11 +10,14 @@
 
 namespace c975L\ShopBundle\Entity;
 
-use c975L\ConfigBundle\Contract\UserInterface;
 use c975L\ShopBundle\Repository\ProductRepository;
 use c975L\UiBundle\Contract\HasBlocksInterface;
+use c975L\UiBundle\Contract\TranslatedRowInterface;
 use c975L\UiBundle\Entity\Block;
+use c975L\UiBundle\Entity\Trait\CreationTrait;
 use c975L\UiBundle\Entity\Trait\HasBlocksTrait;
+use c975L\UiBundle\Entity\Trait\ModificationTrait;
+use c975L\UiBundle\Entity\Trait\UserTrait;
 use Doctrine\Common\Collections\ArrayCollection;
 use Doctrine\Common\Collections\Collection;
 use Doctrine\DBAL\Types\Types;
@@ -26,9 +29,12 @@ use Symfony\Component\Validator\Context\ExecutionContextInterface;
 #[ORM\Entity(repositoryClass: ProductRepository::class)]
 #[ORM\Table(name: 'shop_product')]
 #[UniqueEntity('slug')]
-class Product implements \Stringable, HasBlocksInterface
+class Product implements \Stringable, HasBlocksInterface, TranslatedRowInterface
 {
     use HasBlocksTrait;
+    use CreationTrait;
+    use ModificationTrait;
+    use UserTrait;
 
     private string $type = 'product';
 
@@ -75,12 +81,6 @@ class Product implements \Stringable, HasBlocksInterface
     #[ORM\Column(type: Types::DATE_IMMUTABLE, nullable: true)]
     private ?\DateTimeImmutable $availableAt = null;
 
-    #[ORM\Column(type: Types::DATETIME_IMMUTABLE)]
-    private ?\DateTimeImmutable $creation = null;
-
-    #[ORM\Column(type: Types::DATETIME_IMMUTABLE)]
-    private ?\DateTimeImmutable $modification = null;
-
     #[ORM\Column(nullable: true)]
     private ?int $position = null;
 
@@ -114,11 +114,6 @@ class Product implements \Stringable, HasBlocksInterface
     // The rows added in the sheet are checked one by one, an empty one coming back as a form error rather than reaching the database
     #[Assert\Valid]
     private Collection $items;
-
-    // "SET NULL" and not the default: this only records who created the product, and deleting that account must not be blocked by it
-    #[ORM\ManyToOne]
-    #[ORM\JoinColumn(onDelete: 'SET NULL')]
-    private ?UserInterface $user = null;
 
     #[ORM\ManyToMany(targetEntity: ProductCategory::class, inversedBy: 'products')]
     #[ORM\JoinTable(name: 'shop_product_category_link')]
@@ -255,30 +250,6 @@ class Product implements \Stringable, HasBlocksInterface
         return $this;
     }
 
-    public function getCreation(): ?\DateTimeImmutable
-    {
-        return $this->creation;
-    }
-
-    public function setCreation(\DateTimeInterface $creation): static
-    {
-        $this->creation = \DateTimeImmutable::createFromInterface($creation);
-
-        return $this;
-    }
-
-    public function getModification(): ?\DateTimeImmutable
-    {
-        return $this->modification;
-    }
-
-    public function setModification(\DateTimeInterface $modification): static
-    {
-        $this->modification = \DateTimeImmutable::createFromInterface($modification);
-
-        return $this;
-    }
-
     public function getPosition(): ?int
     {
         return $this->position;
@@ -371,18 +342,6 @@ class Product implements \Stringable, HasBlocksInterface
         if ($template) {
             $this->hidden = true;
         }
-
-        return $this;
-    }
-
-    public function getUser(): ?UserInterface
-    {
-        return $this->user;
-    }
-
-    public function setUser(?UserInterface $user): static
-    {
-        $this->user = $user;
 
         return $this;
     }

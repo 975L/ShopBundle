@@ -12,6 +12,7 @@ namespace c975L\ShopBundle\Entity;
 
 use c975L\ShopBundle\Repository\ProductCategoryRepository;
 use c975L\UiBundle\Contract\HasBlocksInterface;
+use c975L\UiBundle\Contract\TranslatedRowInterface;
 use c975L\UiBundle\Entity\Block;
 use c975L\UiBundle\Entity\Trait\HasBlocksTrait;
 use Doctrine\Common\Collections\ArrayCollection;
@@ -24,7 +25,7 @@ use Symfony\Component\Validator\Constraints as Assert;
 #[ORM\Entity(repositoryClass: ProductCategoryRepository::class)]
 #[ORM\Table(name: 'shop_product_category')]
 #[UniqueEntity('slug')]
-class ProductCategory implements \Stringable, HasBlocksInterface
+class ProductCategory implements \Stringable, HasBlocksInterface, TranslatedRowInterface
 {
     use HasBlocksTrait;
 

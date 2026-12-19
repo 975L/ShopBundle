@@ -16,6 +16,7 @@ use c975L\ShopBundle\Entity\ProductCategory;
 use c975L\ShopBundle\Entity\ProductItem;
 use c975L\ShopBundle\Entity\ShopSettings;
 use c975L\ShopBundle\Service\ShopTranslator;
+use c975L\UiBundle\Contract\TranslatedRowInterface;
 use c975L\UiBundle\Service\ContentTranslator;
 use PHPUnit\Framework\TestCase;
 
@@ -72,6 +73,14 @@ class ShopTranslatorTest extends TestCase
         $this->assertSame(ShopTranslator::OWNER_CATEGORY, $translator->owner(new ProductCategory()));
         $this->assertSame(ShopTranslator::OWNER_ITEM, $translator->owner(new ProductItem()));
         $this->assertSame(ShopTranslator::OWNER_SETTINGS, $translator->owner(new ShopSettings()));
+    }
+
+    // A row of another bundle is refused rather than filed under the shop's settings, where its words would mix with the shop's own
+    public function testARowOfAnotherBundleIsRefused(): void
+    {
+        $this->expectException(\InvalidArgumentException::class);
+
+        $this->translator()->owner($this->createStub(TranslatedRowInterface::class));
     }
 
     // A row never saved has no id: nothing to hang a translation on, and nothing to read
