@@ -16,8 +16,6 @@
 
 ▶ [Watch the film](https://youtu.be/MINzStfv6RU) · [ShopBundle's page](https://bundles.975l.com/en/pages/shop-bundle)
 
-> **BUNDLE UNDER DEVELOPMENT — USE AT YOUR OWN RISK**
-
 > **TL;DR** — ShopBundle gives a c975L site a product catalog managed from the back office, with shop pages built from blocks. It rests on CoreBundle, and the basket and payment go through PaymentBundle. Install it with Composer, run the migrations and load the configuration values.
 
 ## What you get

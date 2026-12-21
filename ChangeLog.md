@@ -1,5 +1,12 @@
 # Changelog
 
+## v2.34.8
+
+Under development warning and Composer stability settings removed
+
+- Removed the README's "bundle under development" warning (21/12/2026)
+- Removed `minimum-stability: dev` and `prefer-stable` from `composer.json`, every dependency resolving to a stable release (21/12/2026)
+
 ## v2.34.7
 
 Product offers passing their price to the shipping details
