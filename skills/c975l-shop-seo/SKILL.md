@@ -48,7 +48,8 @@ this bundle only deciding what an item is (a service, a download, its weight).
 
 `shippingDetails` is priced by PaymentBundle's `ShippingRateResolverInterface` on **that item's own
 weight**, for the one country `shop-shipping-country` names, which the node states as its
-`shippingDestination`. A downloaded file publishes a **zero rate**, as does a tier priced at zero —
+`shippingDestination`. A downloaded file publishes a **zero rate**, as do an article priced at or above
+`shop-shipping-free` (the item's own price, as the basket charges it) and a tier priced at zero —
 that is free shipping, and Google reads it from the rate. Four cases publish **nothing at all** rather
 than a guess: a rendered service, an item nobody weighed, a shop naming no country, and a grid
 answering nothing for that parcel. What tells a posted item from the rest is `ProductBasketItemProvider`'s

@@ -1,5 +1,12 @@
 # Changelog
 
+## v2.34.7
+
+Product offers passing their price to the shipping details
+
+- Product offers passing their price to `OfferSnippetBuilder::shippingDetails()`, an article at or above the free shipping threshold published with a zero rate (21/12/2026)
+- Requiring `c975l/payment-bundle` ^6.36.2 (21/12/2026)
+
 ## v2.34.6
 
 Empty category answering 404 rather than a noindex page

@@ -312,6 +312,20 @@ class ProductSnippetBuilderTest extends TestCase
         $this->assertSame('0.00', $builder->buildProduct($product)['offers'][0]['shippingDetails']['shippingRate']['value']);
     }
 
+    // The basket posts an article priced at or above the free shipping threshold for nothing, and the graph says so from that article's own price
+    public function testAnArticleAtTheFreeShippingThresholdIsPublishedWithAZeroRate(): void
+    {
+        $builder = $this->builder(['shop-shipping-country' => 'FR', 'shop-currency' => 'eur', 'shop-shipping-free' => 1250], shipping: 490);
+        $product = $this->product();
+        $product->getItems()->first()->setWeight(850);
+
+        $this->assertSame('0.00', $builder->buildProduct($product)['offers'][0]['shippingDetails']['shippingRate']['value']);
+
+        $product->getItems()->first()->setPrice(1249);
+
+        $this->assertSame('4.90', $builder->buildProduct($product)['offers'][0]['shippingDetails']['shippingRate']['value']);
+    }
+
     // The window the shop configured, for the country it sells to, plus the link to the terms stating it
     public function testAnOfferStatesTheConfiguredReturnWindow(): void
     {

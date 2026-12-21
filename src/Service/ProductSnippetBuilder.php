@@ -181,10 +181,10 @@ class ProductSnippetBuilder
         ];
     }
 
-    // What the Shipping component of the sheet already states, said again where a search engine reads it - the node is PaymentBundle's, which owns the grid and the destination. A service is rendered, never posted: the rule is ProductBasketItemProvider's, so a graph and a delivery note never disagree
+    // What the Shipping component of the sheet already states, said again where a search engine reads it - the node is PaymentBundle's, which owns the grid and the destination. A service is rendered, never posted: the rule is ProductBasketItemProvider's, so a graph and a delivery note never disagree. The price tells it whether the article alone ships free
     private function shippingDetails(ProductItem $item): array
     {
-        return true === $item->isService() ? [] : $this->offerSnippetBuilder->shippingDetails($item->getWeight(), $this->isDownloaded($item));
+        return true === $item->isService() ? [] : $this->offerSnippetBuilder->shippingDetails($item->getWeight(), $this->isDownloaded($item), $item->getPrice());
     }
 
     // A named file is downloaded rather than posted - the empty placeholder ProductItemListener attaches to every new item is not one, here as in ProductBasketItemProvider

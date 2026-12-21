@@ -6,6 +6,11 @@
                 "en": "Shop: a category with no product on sale now answers \"page not found\" to search engines, and comes back with its first product.",
                 "fr": "Boutique : une catégorie sans produit en vente répond désormais « page introuvable » aux moteurs de recherche, et revient avec son premier produit.",
                 "es": "Tienda: una categoría sin producto a la venta responde ahora «página no encontrada» a los buscadores, y vuelve con su primer producto."
+            },
+            {
+                "en": "Shop: an article priced at or above your free shipping threshold now tells search engines it ships for free, as the basket charges it.",
+                "fr": "Boutique : un article dont le prix atteint votre seuil de livraison gratuite l'annonce désormais aux moteurs de recherche, comme le panier le facture.",
+                "es": "Tienda: un artículo cuyo precio alcanza su umbral de envío gratuito lo anuncia ahora a los buscadores, como lo cobra la cesta."
             }
         ]
     },
