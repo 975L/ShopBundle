@@ -49,7 +49,7 @@ class ShopMcpProvider implements McpToolProviderInterface
     // How the shop's tools go together
     public function getMcpInstructions(): string
     {
-        return 'Products are the catalog of the shop, each sold through its items. Every tool asks the administrator\'s role, as the shop\'s screens do. A product added by an agent is hidden and has no item: its items, with their prices in cents and stock, are saved by shop_item_save, then shop_visibility shows it. A product deleted goes to the recycle bin, answering 410 until restored, and shop_purge removes it for good. Pictures and files are uploaded on the back office. Categories group the products: a category added by an agent holds none and is listed nowhere until a product on sale is filed under it. An edit of a product or category already visible shows on the site at once.';
+        return 'Products are the catalog of the shop, each sold through its items. Every tool asks the administrator\'s role, as the shop\'s screens do. A product added by an agent is hidden and has no item: its items, with their prices in cents and stock, are saved by shop_item_save, then shop_visibility shows it. A product deleted goes to the recycle bin, answering 410 until restored, and shop_purge removes it for good. Pictures and files are uploaded on the back office. Categories group the products: a category added by an agent holds none and is listed nowhere, its page answering 404, until a product on sale is filed under it. An edit of a product or category already visible shows on the site at once.';
     }
 
     // The tools of the shop, the writing ones flagged

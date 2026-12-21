@@ -148,7 +148,7 @@ unsaid.
 
 A category's page uses its own description as `summarySocialNetwork`, and `text.meta_category` (naming
 the category and the site) when it has none, so no listing page publishes an empty meta description.
-A category holding no available product sets `robots` to `noindex, follow`, and is indexed again with its first one.
+A category holding no available product answers 404 (`ProductCategoryController::display()`, through `ShopListingExtension::getCategoryProducts()`, whose memo the template then reuses), and comes back with its first one: a `noindex` page with nothing on it was still filed as a soft 404.
 
 ## Sitemap and llms.txt
 

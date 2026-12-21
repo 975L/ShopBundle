@@ -1,5 +1,12 @@
 # Changelog
 
+## v2.34.6
+
+Empty category answering 404 rather than a noindex page
+
+- Answered 404 on a category holding no available product, filed by search engines as a soft 404 (21/12/2026)
+- Hid the back office's "View on site" action on a category holding no available product (21/12/2026)
+
 ## v2.34.5
 
 Guided projects and shared code moved onto CoreBundle's bases

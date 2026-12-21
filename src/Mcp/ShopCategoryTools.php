@@ -40,7 +40,7 @@ class ShopCategoryTools
     {
         yield new McpTool('shop_category_list', 'Product categories', 'The categories whose name holds the search words, every one without them, in the shop\'s order, each with its number of products and whether the shop lists it (it holds a product on sale).', $this->list(...));
         yield new McpTool('shop_category_get', 'Product category', 'A category: name, slug, description, listed or not, and its products with their id, title and hidden state, read only.', $this->get(...));
-        yield new McpTool('shop_category_create', 'Add a category', 'Adds a category with its name and description, holding no product: the shop lists it nowhere until a product on sale is filed under it with shop_edit.', $this->create(...), true);
+        yield new McpTool('shop_category_create', 'Add a category', 'Adds a category with its name and description, holding no product: the shop lists it nowhere and its page answers 404 until a product on sale is filed under it with shop_edit.', $this->create(...), true);
         yield new McpTool('shop_category_edit', 'Write a category', 'Changes only the name, description or slug given of a category, as the back office does: checked by its rules, and a new slug redirecting the old address. An edit of a category already listed shows on the site at once.', $this->edit(...), true);
     }
 

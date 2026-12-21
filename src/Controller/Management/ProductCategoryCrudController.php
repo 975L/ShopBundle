@@ -21,6 +21,7 @@ use c975L\ShopBundle\Management\ProductCategoryExportProvider;
 use c975L\ShopBundle\Management\ProductCategoryImportProvider;
 use c975L\ShopBundle\Management\ShopBlockOwnerResolver;
 use c975L\ShopBundle\Repository\ProductCategoryRepository;
+use c975L\ShopBundle\Service\ProductCategoryServiceInterface;
 use c975L\ShopBundle\Service\ProductUpdater;
 use c975L\ShopBundle\Service\ShopTranslator;
 use c975L\UiBundle\Form\BlockType;
@@ -60,6 +61,9 @@ class ProductCategoryCrudController extends AbstractCrudController
 {
     private const string TABLE = 'shop_product_category';
 
+    /** @var array<int, true>|null */
+    private ?array $listedIds = null;
+
     public function __construct(
         private readonly AdminContextProviderInterface $adminContextProvider,
         private readonly AdminUrlGeneratorInterface $adminUrlGenerator,
@@ -70,6 +74,7 @@ class ProductCategoryCrudController extends AbstractCrudController
         private readonly ContentLocaleScreen $contentLocaleScreen,
         private readonly ProductCategoryExportProvider $productCategoryExportProvider,
         private readonly ProductCategoryRepository $productCategoryRepository,
+        private readonly ProductCategoryServiceInterface $productCategoryService,
         private readonly ProductUpdater $productUpdater,
         private readonly ShopTranslator $shopTranslator,
         private readonly TableExporter $tableExporter,
@@ -155,11 +160,11 @@ class ProductCategoryCrudController extends AbstractCrudController
             ->linkToCrudAction('exportSelection'));
         $actions->setPermission('exportSelection', $role);
 
-        // Opens the public page of the category on the site, in a new tab - hidden while the category has no slug yet, which would point at a dead url
+        // Opens the public page of the category on the site, in a new tab - hidden while the category has no slug yet or holds no product on sale, either of which would point at a page answering 404 (see ProductCategoryController::display)
         $viewOnSiteAction = Action::new('viewOnSite', t('action.view_on_site', [], 'shop'), 'fa fa-external-link-alt')
             ->linkToUrl(fn (ProductCategory $category): string => $this->generateUrl('category_display', ['slug' => $category->getSlug()]))
             ->setHtmlAttributes(['target' => '_blank'])
-            ->displayIf(static fn (ProductCategory $category): bool => '' !== (string) $category->getSlug())
+            ->displayIf(fn (ProductCategory $category): bool => '' !== (string) $category->getSlug() && $this->isListed($category))
         ;
 
         // Opens the first language screen straight from the list, the way SiteBundle's pages are translated - the tabs above a sheet already opened are the only other way in, and a translation screen nobody finds translates nothing
@@ -335,5 +340,13 @@ class ProductCategoryCrudController extends AbstractCrudController
         );
 
         return $formBuilder;
+    }
+
+    // Whether the category holds a product on sale, the listed ones read once for the whole screen rather than once per row
+    private function isListed(ProductCategory $category): bool
+    {
+        $this->listedIds ??= array_fill_keys(array_map(static fn (ProductCategory $listed): ?int => $listed->getId(), $this->productCategoryService->findAllListed()), true);
+
+        return isset($this->listedIds[$category->getId()]);
     }
 }

@@ -1,5 +1,15 @@
 [
     {
+        "date": "2026-12-21",
+        "description": [
+            {
+                "en": "Shop: a category with no product on sale now answers \"page not found\" to search engines, and comes back with its first product.",
+                "fr": "Boutique : une catégorie sans produit en vente répond désormais « page introuvable » aux moteurs de recherche, et revient avec son premier produit.",
+                "es": "Tienda: una categoría sin producto a la venta responde ahora «página no encontrada» a los buscadores, y vuelve con su primer producto."
+            }
+        ]
+    },
+    {
         "date": "2026-12-18",
         "description": [
             {

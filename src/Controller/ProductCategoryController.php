@@ -14,6 +14,7 @@ use c975L\ConfigBundle\Service\LocalizedRouteNegotiator;
 use c975L\ShopBundle\Entity\ProductCategory;
 use c975L\ShopBundle\Service\ShopTranslatedLocales;
 use c975L\ShopBundle\Service\ShopTranslator;
+use c975L\ShopBundle\Twig\Extension\ShopListingExtension;
 use Symfony\Bridge\Doctrine\Attribute\MapEntity;
 use Symfony\Bundle\FrameworkBundle\Controller\AbstractController;
 use Symfony\Component\HttpFoundation\Request;
@@ -26,6 +27,7 @@ class ProductCategoryController extends AbstractController
         private readonly LocalizedRouteNegotiator $negotiator,
         private readonly ShopTranslatedLocales $translatedLocales,
         private readonly ShopTranslator $shopTranslator,
+        private readonly ShopListingExtension $shopListing,
     ) {
     }
 
@@ -50,6 +52,11 @@ class ProductCategoryController extends AbstractController
         ProductCategory $category,
         Request $request,
     ): Response {
+        // A category holding no available product is a page with nothing on it, which a search engine files as a soft 404: answered 404 until its first product. Read through the listing's own memo, so the template reuses the same query (see ShopListingExtension::getCategoryProducts)
+        if ([] === $this->shopListing->getCategoryProducts($category)) {
+            throw $this->createNotFoundException();
+        }
+
         $locales = $this->translatedLocales->forCategory($category);
 
         // A localised url answers for every language the site declares: the guard stays as the one place that would refuse one, and refuses nothing while these screens are read in all of them (see ShopTranslatedLocales)
