@@ -55,7 +55,7 @@ left empty they show the product of the sheet they sit on, read from the current
 declare the `shop_product` context, so they are offered on a sheet and in a container's slot, and
 nowhere else.
 
-Placed on a sheet, each **takes over the hardcoded section it replaces**:
+Placed on a sheet, each **takes over the hardcoded section it replaces**, once shown - a hidden block or one out of its display dates leaves the section in place:
 
 ```twig
 {% set sheetKinds = shop_block_sheet_kinds(product.blocks) %}

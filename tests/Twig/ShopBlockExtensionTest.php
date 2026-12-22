@@ -20,11 +20,16 @@ use c975L\UiBundle\Entity\Block;
 use PHPUnit\Framework\TestCase;
 use Symfony\Component\Cache\Adapter\ArrayAdapter;
 use Symfony\Component\Cache\Adapter\TagAwareAdapter;
+use Symfony\Component\Clock\Clock;
+use Symfony\Component\Clock\MockClock;
+use Symfony\Component\Clock\Test\ClockSensitiveTrait;
 use Symfony\Component\HttpFoundation\RequestStack;
 
 // What the block templates of this bundle resolve at render time: the kinds a sheet holds, which is what tells its hardcoded sections to step aside, and the visuals a card is bought on
 class ShopBlockExtensionTest extends TestCase
 {
+    use ClockSensitiveTrait;
+
     private ShopBlockExtension $extension;
 
     protected function setUp(): void
@@ -54,6 +59,30 @@ class ShopBlockExtensionTest extends TestCase
         $row->addSlot($column);
 
         $this->assertSame(['flex_columns', 'flex_column', 'shop_product_items'], $this->extension->getSheetKinds([$row]));
+    }
+
+    // A buy table hidden or still to come does not take over the section yet, and the earliest date ahead is handed back so the cached entry expires then
+    public function testABlockNotShownLeavesTheSectionInPlace(): void
+    {
+        self::mockTime('2026-12-22 10:00');
+        $column = $this->block('flex_columns')->setShowUntil(new \DateTimeImmutable('2026-12-31 23:00'));
+        $column->addSlot($this->block('shop_product_items')->setShowFrom(new \DateTimeImmutable('2026-12-25 08:00')));
+
+        $nextSwitch = null;
+        $kinds = $this->extension->getSheetKinds([$this->block('hero')->setHidden(true), $column], $nextSwitch);
+
+        $this->assertSame(['flex_columns'], $kinds);
+        $this->assertEquals(new \DateTimeImmutable('2026-12-25 08:00'), $nextSwitch);
+    }
+
+    // The slots of a block out of its dates are not shown either
+    public function testTheSlotsOfABlockNotShownAreLeftOut(): void
+    {
+        self::mockTime('2026-12-22 10:00');
+        $row = $this->block('flex_columns')->setShowFrom(new \DateTimeImmutable('2026-12-25 08:00'));
+        $row->addSlot($this->block('shop_product_items'));
+
+        $this->assertSame([], $this->extension->getSheetKinds([$row]));
     }
 
     public function testAKindHeldTwiceIsNamedOnce(): void
@@ -170,5 +199,29 @@ class ShopBlockExtensionTest extends TestCase
         $container->addSlot(new Block()->setKind('shop_product_items'));
         $cache->invalidateTags(['block_12']);
         $this->assertSame(['flex_columns', 'shop_product_items'], $extension->getSheetData($product)['sheetKinds']);
+    }
+
+    // A buy table still to come takes over the section on its day without an edit: the entry expires at that moment
+    public function testTheSheetDataExpiresWhenABlockComesIn(): void
+    {
+        $clock = new MockClock('2026-12-22 10:00');
+        Clock::set($clock);
+        $cache = new TagAwareAdapter(new ArrayAdapter(clock: $clock));
+        $extension = new ShopBlockExtension(
+            $this->createStub(ProductRepository::class),
+            $this->createStub(ProductRecommendationServiceInterface::class),
+            new RequestStack(),
+            $this->createStub(ShopTranslator::class),
+            $cache,
+        );
+
+        $product = new Product();
+        new \ReflectionProperty(Product::class, 'id')->setValue($product, 5);
+        $product->addBlock(new Block()->setKind('shop_product_items')->setShowFrom(new \DateTimeImmutable('2026-12-25 08:00')));
+
+        $this->assertSame([], $extension->getSheetData($product)['sheetKinds']);
+
+        $clock->modify('2026-12-25 09:00');
+        $this->assertSame(['shop_product_items'], $extension->getSheetData($product)['sheetKinds']);
     }
 }

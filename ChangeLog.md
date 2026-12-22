@@ -1,5 +1,13 @@
 # Changelog
 
+## v2.34.9
+
+Block display dates kept on copies and read by the product sheet
+
+- `c975l/core-bundle` required at `^1.124`, `symfony/clock` required (22/12/2026)
+- `ProductDuplicator`: a copied block keeps its display dates (22/12/2026)
+- `shop_block_sheet_kinds()`: a hidden block or one out of its display dates leaves the hardcoded section it replaces in place, the sheet's cached data expiring at its next date (22/12/2026)
+
 ## v2.34.8
 
 Under development warning and Composer stability settings removed

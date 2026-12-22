@@ -443,8 +443,9 @@ rather than always after every block.
 
 Placed on a sheet, each of the three **takes over the hardcoded section it replaces**: `product/display.html.twig`
 reads the sheet's kinds through `shop_block_sheet_kinds()` - a container's slots included - and renders its own
-slider, buy table or recommendations only when no block of that kind is there. So the sheet keeps working untouched,
-and yields section by section as the editor places the blocks.
+slider, buy table or recommendations only when no block of that kind is shown. A hidden block, or one out of its
+display dates, leaves the section in place until its day, the cached sheet data expiring then. So the sheet keeps
+working untouched, and yields section by section as the editor places the blocks.
 
 A context only filters a blocks collection that declares one - SiteBundle's `Page` does, with `page`. A collection
 declaring none still offers every pickable kind, those two included; dropped there they render nothing, having no

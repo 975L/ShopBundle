@@ -192,6 +192,8 @@ class ProductDuplicator
             ->setKind($block->getKind())
             ->setPosition($block->getPosition())
             ->setAnimation($block->getAnimation())
+            ->setShowFrom($block->getShowFrom())
+            ->setShowUntil($block->getShowUntil())
             ->setData($this->remapData($block->getData(), $slug, $copySlug))
         ;
 

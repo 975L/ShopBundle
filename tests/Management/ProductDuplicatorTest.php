@@ -120,10 +120,11 @@ class ProductDuplicatorTest extends TestCase
         $product->addBlock(new Block()
             ->setKind('shop_product_items')
             ->setPosition(0)
+            ->setShowFrom(new \DateTimeImmutable('2026-12-25 08:00'))
             ->setData(['productSlug' => 'mon-produit']));
 
         $container = new Block()->setKind('flex_columns')->setPosition(1)->setData([]);
-        $slot = new Block()->setKind('document')->setPosition(0)->setData(['productSlug' => 'un-autre-produit']);
+        $slot = new Block()->setKind('document')->setPosition(0)->setShowUntil(new \DateTimeImmutable('2027-01-06 20:00'))->setData(['productSlug' => 'un-autre-produit']);
         $slotMedia = new BlockMedia()->setUpdatedAt(new \DateTimeImmutable());
         $slot->addMedia($slotMedia);
         $slotMedia->setFilename('medias/site/block-document-12-ddd.pdf');
@@ -303,10 +304,12 @@ class ProductDuplicatorTest extends TestCase
         $items = $copy->getBlocks()->first();
         $this->assertSame('shop_product_items', $items->getKind());
         $this->assertSame('mon-produit-copie', $items->getData()['productSlug']);
+        $this->assertEquals(new \DateTimeImmutable('2026-12-25 08:00'), $items->getShowFrom());
 
         $slot = $copy->getBlocks()->last()->getSlots()->first();
         $this->assertSame('document', $slot->getKind());
         $this->assertSame('un-autre-produit', $slot->getData()['productSlug']);
+        $this->assertEquals(new \DateTimeImmutable('2027-01-06 20:00'), $slot->getShowUntil());
 
         // A public pdf is shown through the webp of its first page, which no host redraws on a copy
         $filename = $slot->getMedias()->first()->getFilename();

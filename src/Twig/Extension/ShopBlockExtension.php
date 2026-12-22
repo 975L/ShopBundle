@@ -17,12 +17,15 @@ use c975L\ShopBundle\Service\ProductRecommendationServiceInterface;
 use c975L\ShopBundle\Service\ShopBlockCacheInvalidator;
 use c975L\ShopBundle\Service\ShopTranslator;
 use c975L\UiBundle\Entity\Block;
+use c975L\UiBundle\Service\BlockCacheTagResolver;
 use c975L\UiBundle\Twig\OwnedBlocksExtension;
 use Symfony\Component\HttpFoundation\RequestStack;
 use Symfony\Contracts\Cache\ItemInterface;
 use Symfony\Contracts\Cache\TagAwareCacheInterface;
 use Symfony\Contracts\Service\ResetInterface;
 use Twig\Attribute\AsTwigFunction;
+
+use function Symfony\Component\Clock\now;
 
 // Resolves, at render time, what the block templates of this bundle display - a Block only ever stores what to show (a category slug, a maximum), never the products themselves, so a block never goes stale against the catalog. Same split as BookBundle's BookBlockExtension and GalleryBundle's GalleryBlockExtension
 class ShopBlockExtension implements ResetInterface
@@ -177,35 +180,54 @@ class ShopBlockExtension implements ResetInterface
             $item->tag([ShopBlockCacheInvalidator::CACHE_TAG_PRODUCTS, OwnedBlocksExtension::ownerTag($product), ...$blockTags]);
             $media = $product->getMedias()->first() ?: null;
 
+            // A block appearing or going changes the kinds without an edit, so the entry expires at the next such moment
+            $nextSwitch = null;
+            $sheetKinds = $this->getSheetKinds($product->getBlocks(), $nextSwitch);
+            if (null !== $nextSwitch) {
+                $item->expiresAt($nextSwitch);
+            }
+
             return [
                 'ogImage' => $media?->getName(),
                 'ogImageAlt' => $media?->getAlt(),
-                'sheetKinds' => $this->getSheetKinds($product->getBlocks()),
+                'sheetKinds' => $sheetKinds,
             ];
         });
     }
 
-    // Every kind held by a sheet, its containers' slots included, over two levels - as deep as a container of a container goes: what a hardcoded section of product/display.html.twig reads to step aside when the editor has placed the block taking it over
+    // Every kind a visitor sees on a sheet right now, its containers' slots included, over two levels - as deep as a container of a container goes: what a hardcoded section of product/display.html.twig reads to step aside when the editor has placed the block taking it over. A hidden block or one out of its dates leaves the section in place, $nextSwitch receiving the earliest moment one of them appears or goes
     /**
      * @param iterable<Block> $blocks
      *
      * @return list<string>
      */
     #[AsTwigFunction('shop_block_sheet_kinds')]
-    public function getSheetKinds(iterable $blocks): array
+    public function getSheetKinds(iterable $blocks, ?\DateTimeImmutable &$nextSwitch = null): array
     {
         $kinds = [];
-        foreach ($blocks as $block) {
-            $kinds[] = (string) $block->getKind();
-            foreach ($block->getSlots() as $slot) {
-                $kinds[] = (string) $slot->getKind();
-                foreach ($slot->getSlots() as $nested) {
-                    $kinds[] = (string) $nested->getKind();
-                }
-            }
-        }
+        $this->collectShownKinds($blocks, now(), 2, $kinds, $nextSwitch);
 
         return array_values(array_unique($kinds));
+    }
+
+    // The kinds of the blocks shown at this moment and, down to $depth levels, of their slots - a slot of a block not shown is not shown either
+    /**
+     * @param iterable<Block> $blocks
+     * @param list<string>    $kinds
+     */
+    private function collectShownKinds(iterable $blocks, \DateTimeImmutable $now, int $depth, array &$kinds, ?\DateTimeImmutable &$nextSwitch): void
+    {
+        foreach ($blocks as $block) {
+            $nextSwitch = BlockCacheTagResolver::earliest($nextSwitch, $block->nextSwitchAfter($now));
+            if (!$block->isShownAt($now)) {
+                continue;
+            }
+
+            $kinds[] = (string) $block->getKind();
+            if ($depth > 0) {
+                $this->collectShownKinds($block->getSlots(), $now, $depth - 1, $kinds, $nextSwitch);
+            }
+        }
     }
 
     // The sheet's own product, and only there: a block left without a slug on a page that is not a product sheet has no product to show
