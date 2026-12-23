@@ -96,7 +96,7 @@ Add ShopBundle on top of the [c975L core](https://github.com/975L/CoreBundle) - 
 - A product dated ahead shows on its sheet its title and its day only, neither its texts nor its pictures, out of search engines until then; its editors read the whole sheet through the preview
 - One currency shown, published and charged: PaymentBundle's `shop-currency`, read by the cards, the sheet, the filters, the structured data and the feed alike (`shop_currency()` in a template)
 - Shipping weight per item, in grams, weighing a basket for PaymentBundle's delivery grid and pricing the rate the structured data publishes
-- Product cards stating their own price, formats and availability, read from the items rather than stored
+- Product cards stating their own price, formats and availability, read from the items rather than stored; prices are written without their zeros ("12 €", yet "12,50 €"), through PaymentBundle's `payment_short_price`
 - Struck-through price and discount badge, on the card as on the sheet, guarded against a figure that no longer holds
 - Listing ordered by novelty or price and narrowed by price, format and availability, growing on scroll, mobile first from the phone up
 - Breadcrumb above every sheet and category page, published as `BreadcrumbList` structured data

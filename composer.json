@@ -22,7 +22,7 @@
     "require": {
         "php": ">=8.4",
         "c975l/core-bundle": "^1.124",
-        "c975l/payment-bundle": "^6.36.2",
+        "c975l/payment-bundle": "^6.39.5",
         "doctrine/orm": "^3.7",
         "easycorp/easyadmin-bundle": "^5.11",
         "imagine/imagine": "^1.5",

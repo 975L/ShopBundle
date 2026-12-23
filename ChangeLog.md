@@ -1,5 +1,12 @@
 # Changelog
 
+## v2.34.10
+
+Prices without their zeros
+
+- Prices of the listing, the product sheet, the add button, the recommendations and the price filter written without their decimals when they are zeros, "12 €" yet "12,50 €" (23/12/2026)
+- Required `c975l/payment-bundle` ^6.39.5 (23/12/2026)
+
 ## v2.34.9
 
 Block display dates kept on copies and read by the product sheet

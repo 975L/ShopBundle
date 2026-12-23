@@ -95,7 +95,7 @@ recommendations and the `shop_product` block all read the same answer:
 ```twig
 {% set state = shop_product_state(product) %}
 {{ state.badge|trans({'%discount%': state.discount}, 'shop') }}   {# label.coming_soon | label.sold_out | label.discount | label.limited_quantity | label.free | label.new | null #}
-{{ (state.price / 100)|format_currency(state.currency) }}
+{{ state.price|payment_short_price(state.currency) }}   {# "12 €", yet "12,50 €": zeros left out, as on every shop price #}
 {{ shop_item_format(productItem)|trans({}, 'shop') }}   {# label.physical | label.digital | label.service #}
 ```
 
