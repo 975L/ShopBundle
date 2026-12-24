@@ -42,12 +42,11 @@ class ShopService implements ShopServiceInterface
         $page = $this->paginator->getPage($query);
 
         if ([] === array_filter($filters) && 'price_asc' !== $order && 'price_desc' !== $order) {
-            return $this->paginator->paginateSlice(
-                $this->productRepository->findPageSorted($order, ($page - 1) * self::PER_PAGE, self::PER_PAGE),
-                $page,
-                self::PER_PAGE,
-                $this->productRepository->countAvailable()
-            );
+            // Never past the page after the last one, as Paginator::paginate(): a huge "?p=" would overflow the offset
+            $total = $this->productRepository->countAvailable();
+            $page = min($page, intdiv($total + self::PER_PAGE - 1, self::PER_PAGE) + 1);
+
+            return $this->paginator->paginateSlice($this->productRepository->findPageSorted($order, ($page - 1) * self::PER_PAGE, self::PER_PAGE), $page, self::PER_PAGE, $total);
         }
 
         $products = $this->filter($this->productRepository->findAllSorted($order), $filters);

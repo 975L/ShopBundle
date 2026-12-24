@@ -185,6 +185,15 @@ class ShopServiceTest extends TestCase
         $this->assertSame(2, $pagination->getCurrentPageNumber());
     }
 
+    // A page far past the end stops at the one after the last, empty, instead of overflowing the offset
+    public function testAPageFarPastTheEndIsEmpty(): void
+    {
+        $pagination = $this->service($this->products())->findAllProductsPaginated(new InputBag(['p' => (string) \PHP_INT_MAX]));
+
+        $this->assertCount(0, iterator_to_array($pagination));
+        $this->assertSame(2, $pagination->getCurrentPageNumber());
+    }
+
     // The filters and the order apply together rather than one cancelling the other
     public function testAFilteredListingIsStillOrdered(): void
     {

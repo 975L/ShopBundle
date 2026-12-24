@@ -184,8 +184,8 @@ Price ordering happens in `ShopService`, not in DQL: a product's price is the lo
 which no `ORDER BY` can read without collapsing the rows the joined medias and items spread it over.
 Products carrying no item close the list whichever way it is ordered.
 
-`ProductRepository::findAllSorted()` joins medias, categories and items — the cards read all three, and
-dropping a join puts an N+1 back on the listing.
+`ProductRepository::findAllSorted()` reads medias, categories and items, one query per collection
+(`withCollections()`) — the cards read all three, and dropping one puts an N+1 back on the listing.
 
 The three filters read from the items are applied the same way, in `ShopService::filter()`:
 `?price=min-max` in **cents** (upper bound exclusive, left empty on the open-ended last band),
@@ -347,7 +347,8 @@ charging one price and displaying another.
 - **Do not read `product.items` in anything the public sees** — `getVisibleItems()` is the public read.
 - **Do not add an `isDeleted` to `ProductItem`** — it has no url to protect; hide it or delete it.
 - **Do not rename `?order=`** to `?sort=`; shared and indexed urls carry the name it has.
-- **Do not drop the joins from `findAllSorted()`.**
+- **Do not drop a collection from `ProductRepository::withCollections()`**, nor join two of them in one query:
+  their rows multiply one another.
 - **Do not wrap `<twig:c975LUi:Blocks:Blocks/>` in a `.section-wrap`** — each block carries one, and a
   second one applies the gutter twice. The shop's layout deliberately poses none.
 - **Do not declare a `shop-*` money key here** — they are PaymentBundle's.

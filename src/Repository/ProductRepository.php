@@ -63,15 +63,7 @@ class ProductRepository extends ServiceEntityRepository
             ->getQuery()
             ->getSingleColumnResult();
 
-        if ([] === $ids) {
-            return [];
-        }
-
-        return $this->sortedCardsQueryBuilder(null)
-            ->andWhere('p.id IN (:ids)')
-            ->setParameter('ids', $ids)
-            ->getQuery()
-            ->getResult();
+        return $this->findCards($ids, null);
     }
 
     // Overrides FindAll() to get sorted
@@ -80,10 +72,10 @@ class ProductRepository extends ServiceEntityRepository
         return $this->findAllSorted();
     }
 
-    // Finds all products sorted, by position or by creation date when the listing asks for it, categories and items joined here rather than left to the cards, which all read them
+    // Finds all products sorted, by position or by creation date when the listing asks for it, with the medias, categories and items every card reads
     public function findAllSorted(?string $sort = null): array
     {
-        return $this->sortedCardsQueryBuilder($sort)->getQuery()->getResult();
+        return $this->withCollections($this->sorted($this->available($this->createQueryBuilder('p')), $sort)->getQuery()->getResult());
     }
 
     // One page of the listing, cut in SQL: the ids of the page first, a LIMIT on the joined rows cutting through a product's medias and items, then the cards themselves
@@ -96,15 +88,7 @@ class ProductRepository extends ServiceEntityRepository
             ->getQuery()
             ->getSingleColumnResult();
 
-        if ([] === $ids) {
-            return [];
-        }
-
-        return $this->sortedCardsQueryBuilder($sort)
-            ->andWhere('p.id IN (:ids)')
-            ->setParameter('ids', $ids)
-            ->getQuery()
-            ->getResult();
+        return $this->findCards($ids, $sort);
     }
 
     // How many products the listing holds, what its pagination is cut from
@@ -116,20 +100,55 @@ class ProductRepository extends ServiceEntityRepository
             ->getSingleScalarResult();
     }
 
-    // The listing's cards with everything they read, in the order asked
-    private function sortedCardsQueryBuilder(?string $sort): QueryBuilder
+    // The cards behind a set of ids, in the listing's order
+    /**
+     * @param list<int> $ids
+     *
+     * @return list<Product>
+     */
+    private function findCards(array $ids, ?string $sort): array
     {
-        $qb = $this->available($this->createQueryBuilder('p'))
-            ->select('p, m, c, i, f')
-            ->leftJoin('p.medias', 'm')
-            ->leftJoin('p.categories', 'c')
-            ->leftJoin('p.items', 'i')
-            // The file joined with the item: every card asks each of its items whether it carries one, to say digital or physical and to name the format (see ProductStateService), which costs a query per item when the association is left to be resolved one by one. A to-one join, so it multiplies no row
-            ->leftJoin('i.file', 'f');
+        if ([] === $ids) {
+            return [];
+        }
 
-        return $this->sorted($qb, $sort)
-            ->addOrderBy('m.position', \SortDirection::Ascending)
-            ->addOrderBy('i.position', \SortDirection::Ascending);
+        return $this->withCollections($this->sorted($this->available($this->createQueryBuilder('p')), $sort)
+            ->andWhere('p.id IN (:ids)')
+            ->setParameter('ids', $ids)
+            ->getQuery()
+            ->getResult());
+    }
+
+    // The products given with everything a card reads, one query per collection: joined together, the medias, the categories and the items would multiply one another row by row
+    /**
+     * @param list<Product> $products
+     *
+     * @return list<Product>
+     */
+    private function withCollections(array $products): array
+    {
+        if ([] === $products) {
+            return [];
+        }
+
+        $collections = [
+            $this->createQueryBuilder('p')->select('p, c')->leftJoin('p.medias', 'c')->orderBy('c.position', \SortDirection::Ascending),
+            $this->createQueryBuilder('p')->select('p, c')->leftJoin('p.categories', 'c'),
+            // The file joined with the item: every card asks each of its items whether it carries one, to say digital or physical and to name the format (see ProductStateService), which costs a query per item when the association is left to be resolved one by one
+            $this->createQueryBuilder('p')->select('p, c, f')->leftJoin('p.items', 'c')->leftJoin('c.file', 'f')->orderBy('c.position', \SortDirection::Ascending),
+        ];
+
+        // The rows are dropped: each query fills a collection of the products already held
+        foreach ($collections as $collection) {
+            $collection
+                ->addOrderBy('c.id', \SortDirection::Ascending)
+                ->andWhere('p IN (:products)')
+                ->setParameter('products', $products)
+                ->getQuery()
+                ->getResult();
+        }
+
+        return $products;
     }
 
     // The listing's own order, the id breaking ties so the page cut in SQL and the cards read afterwards agree
@@ -159,23 +178,13 @@ class ProductRepository extends ServiceEntityRepository
     // Finds the available products of a category, joined and sorted like the shop's own listing - a block pointing at a category shows exactly what that category's page shows
     public function findByCategorySlug(string $slug): array
     {
-        // "c" filters and "c2" hydrates: fetch-joining the filtered alias would leave each card with the one category it was matched on, where the listing shows the first of them all
-        return $this->available($this->createQueryBuilder('p'))
-            ->select('p, m, c2, i, f')
-            ->leftJoin('p.medias', 'm')
-            ->leftJoin('p.categories', 'c2')
-            ->leftJoin('p.items', 'i')
-            // Same as findAllSorted(): the cards read each item's file, which costs a query per item when it is not joined
-            ->leftJoin('i.file', 'f')
+        // The category filters and is not selected: fetch-joined, it would leave each card with the one category it was matched on, where the listing shows the first of them all
+        return $this->withCollections($this->sorted($this->available($this->createQueryBuilder('p')), null)
             ->join('p.categories', 'c')
             ->andWhere('c.slug = :slug')
             ->setParameter('slug', $slug)
-            ->orderBy('p.position', \SortDirection::Ascending)
-            ->addOrderBy('m.position', \SortDirection::Ascending)
-            ->addOrderBy('i.position', \SortDirection::Ascending)
             ->getQuery()
-            ->getResult()
-        ;
+            ->getResult());
     }
 
     // The categories the shop lists, by name: those holding at least one available product. Read here rather than in ProductCategoryRepository, the rule saying what a listing shows being written once, in available() - an empty category is a page with nothing on it, which a search engine files as a soft 404
@@ -366,24 +375,27 @@ class ProductRepository extends ServiceEntityRepository
         return $qb->getQuery()->getResult();
     }
 
-    // Find random products for default recommendations
+    // Random products for a block drawing at random and for the default recommendations: the ids drawn first, then the cards of those alone, in the order drawn
+    /** @return list<Product> */
     public function findRandomProducts(int $limit = 4, array $excludeIds = []): array
     {
         $qb = $this->available($this->createQueryBuilder('p'))
-            ->select('p, i')
-            ->leftJoin('p.items', 'i');
+            ->select('p.id');
 
         if (!empty($excludeIds)) {
             $qb->andWhere('p.id NOT IN (:excludeIds)')
                 ->setParameter('excludeIds', $excludeIds);
         }
 
-        $products = $qb->getQuery()->getResult();
+        $ids = $qb->getQuery()->getSingleColumnResult();
+        shuffle($ids);
+        $ids = array_slice($ids, 0, $limit);
 
-        // Shuffle products in PHP for random selection
-        shuffle($products);
+        $products = $this->findCards($ids, null);
+        $drawn = array_flip($ids);
+        usort($products, static fn (Product $a, Product $b): int => $drawn[$a->getId()] <=> $drawn[$b->getId()]);
 
-        return array_slice($products, 0, $limit);
+        return $products;
     }
 
     // The whole catalogue as the back-office knows it, hidden products included and the recycle bin and the templates left out - what the block forms pick from, an editor composing the page of a product that is not shown yet being the very reason the switch exists

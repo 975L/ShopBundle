@@ -1,5 +1,14 @@
 # Changelog
 
+## v2.34.11
+
+Listings read in fewer rows
+
+- Listing, search and category pages: medias, categories and items read in one query each, no longer multiplied by one another (24/12/2026)
+- Products block with a maximum: only the cards shown are read, at random included (24/12/2026)
+- Shop listing: a page number far past the end shows an empty page instead of an error (24/12/2026)
+- Category pages: products sharing a position ordered by id, like the listing (24/12/2026)
+
 ## v2.34.10
 
 Prices without their zeros

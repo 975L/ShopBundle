@@ -71,9 +71,14 @@ class ShopBlockExtension implements ResetInterface
     #[AsTwigFunction('shop_block_products')]
     public function getProducts(?string $categorySlug = null, ?int $max = null, bool $random = false): array
     {
-        $products = null !== $categorySlug && '' !== $categorySlug
-            ? $this->productRepository->findByCategorySlug($categorySlug)
-            : $this->loadProducts();
+        $wholeShop = null === $categorySlug || '' === $categorySlug;
+
+        // A few cards of the whole shop: only those are read, unless the catalogue already is
+        if ($wholeShop && null !== $max && 0 < $max && null === $this->products) {
+            return $this->translated($random ? $this->productRepository->findRandomProducts($max) : $this->productRepository->findPageSorted(null, 0, $max));
+        }
+
+        $products = $wholeShop ? $this->loadProducts() : $this->productRepository->findByCategorySlug($categorySlug);
 
         if ($random) {
             shuffle($products);
@@ -82,7 +87,7 @@ class ShopBlockExtension implements ResetInterface
         return $this->translated(null !== $max ? \array_slice($products, 0, $max) : $products);
     }
 
-    // The visuals a card can be bought on, the products at least one item of which is money bought in advance (see Product::isGiftCard()) - filtered off the catalogue already read for this request rather than queried again, findAllSorted() joining the items
+    // The visuals a card can be bought on, the products at least one item of which is money bought in advance (see Product::isGiftCard()) - filtered off the catalogue already read for this request rather than queried again, findAllSorted() reading the items
     /** @return list<Product> */
     #[AsTwigFunction('shop_block_gift_cards')]
     public function getGiftCards(?int $max = null): array

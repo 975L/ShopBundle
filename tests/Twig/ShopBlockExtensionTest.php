@@ -121,12 +121,55 @@ class ShopBlockExtensionTest extends TestCase
         $this->assertSame([], $this->extensionHolding([$this->product('affiche', null)])->getGiftCards());
     }
 
+    // A maximum over the whole shop reads those cards alone, a draw at random included
+    public function testAMaximumReadsOnlyTheCardsShown(): void
+    {
+        $first = $this->product('item-1', null);
+        $drawn = $this->product('item-2', null);
+        $repository = $this->createMock(ProductRepository::class);
+        $repository->expects($this->never())->method('findAllSorted');
+        $repository->expects($this->once())->method('findPageSorted')->with(null, 0, 1)->willReturn([$first]);
+        $repository->expects($this->once())->method('findRandomProducts')->with(1)->willReturn([$drawn]);
+        $extension = $this->extensionReading($repository);
+
+        $this->assertSame([$first], $extension->getProducts(null, 1));
+        $this->assertSame([$drawn], $extension->getProducts('', 1, true));
+    }
+
+    // The catalogue already read for the request answers the next block without a query
+    public function testTheCatalogueAlreadyReadIsReused(): void
+    {
+        $products = [$this->product('item-1', null), $this->product('item-2', null)];
+        $repository = $this->createMock(ProductRepository::class);
+        $repository->expects($this->once())->method('findAllSorted')->willReturn($products);
+        $repository->expects($this->never())->method('findPageSorted');
+        $extension = $this->extensionReading($repository);
+
+        $this->assertSame($products, $extension->getProducts());
+        $this->assertSame([$products[0]], $extension->getProducts(null, 1));
+    }
+
+    // A maximum of zero, which the form's browser check alone forbids, shows nothing rather than asking the database for no row
+    public function testAMaximumOfZeroShowsNothing(): void
+    {
+        $repository = $this->createMock(ProductRepository::class);
+        $repository->expects($this->never())->method('findPageSorted');
+        $repository->method('findAllSorted')->willReturn([$this->product('item-1', null)]);
+
+        $this->assertSame([], $this->extensionReading($repository)->getProducts(null, 0));
+    }
+
     /** @param list<Product> $products */
     private function extensionHolding(array $products): ShopBlockExtension
     {
         $repository = $this->createStub(ProductRepository::class);
         $repository->method('findAllSorted')->willReturn($products);
 
+        return $this->extensionReading($repository);
+    }
+
+    private function extensionReading(ProductRepository $repository): ShopBlockExtension
+    {
         return new ShopBlockExtension(
             $repository,
             $this->createStub(ProductRecommendationServiceInterface::class),
