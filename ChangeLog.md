@@ -1,5 +1,11 @@
 # Changelog
 
+## v2.34.12
+
+Contact address of the 975L Community
+
+- Contact address of the 975L Community author given in `composer.json` (25/12/2026)
+
 ## v2.34.11
 
 Listings read in fewer rows
