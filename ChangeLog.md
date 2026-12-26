@@ -1,5 +1,11 @@
 # Changelog
 
+## v2.34.13
+
+CI no longer failing on an outage of Codacy
+
+- CI: upload of the coverage to Codacy no longer blocking (26/12/2026)
+
 ## v2.34.12
 
 Contact address of the 975L Community
