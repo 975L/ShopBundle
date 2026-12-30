@@ -18,7 +18,7 @@ use EasyCorp\Bundle\EasyAdminBundle\Config\Action;
 use EasyCorp\Bundle\EasyAdminBundle\Router\AdminUrlGeneratorInterface;
 use Twig\Attribute\AsTwigFunction;
 
-// Points the public pages' "edit" button at what is being looked at - the product a card stands for, the category a listing is filed under, the field a section is printed from - the admin url generated rather than written out, the role deciding who is offered it being checked by the templates, where it costs no query
+// Points the public "edit" button at the product, category or field shown, with the role checked in templates to cost no query
 class ShopEditUrlExtension
 {
     public function __construct(
@@ -26,7 +26,7 @@ class ShopEditUrlExtension
     ) {
     }
 
-    // A field name opens that field's own tab, scrolls to it and focuses it (see UiBundle's field-focus.js, mounted on every admin page): the sheet's gallery leads to "medias", its items list to "items", and the product itself to the top of its form
+    // A field name opens its tab, scrolls to and focuses it (UiBundle's field-focus.js)
     #[AsTwigFunction('shop_product_edit_url')]
     public function getProductEditUrl(Product $product, ?string $focusField = null): ?string
     {
@@ -58,7 +58,7 @@ class ShopEditUrlExtension
             $adminUrl->set('focusField', $focusField);
         }
 
-        // Null when the URL can't be built at all: EasyAdmin resolves the dashboard it is mounted under through a cache map written only when the route collection is regenerated (see AdminRouteGenerator::saveAdminRoutesInCache()), so that pool being emptied while the compiled routes stay fresh makes every generateUrl() call from a public page throw, and it stays that way until the routes are regenerated. The button is an editor-only convenience - losing it beats taking the page down for the only people able to fix it
+        // Null when the URL cannot be built: emptying EasyAdmin's route cache pool makes generateUrl() throw on public pages, so drop the button
         try {
             return $adminUrl->generateUrl();
         } catch (\Throwable) {

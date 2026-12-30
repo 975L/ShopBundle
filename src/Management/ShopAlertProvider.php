@@ -19,7 +19,7 @@ use EasyCorp\Bundle\EasyAdminBundle\Config\Action;
 use EasyCorp\Bundle\EasyAdminBundle\Router\AdminUrlGeneratorInterface;
 use Symfony\Contracts\Translation\TranslatorInterface;
 
-// Says on the dashboard what two simultaneous payments can do to a limited stock: a customer paid for an article that is no longer there, and only the shop can decide what they are given instead (see ProductBasketItemProvider::countOrdered())
+// Warns on the dashboard that two simultaneous payments can oversell a limited stock, leaving the shop to decide what the customer gets instead
 class ShopAlertProvider implements AlertProviderInterface
 {
     // What a dashboard line can hold: past that, the shop has a bigger problem than a list would solve

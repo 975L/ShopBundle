@@ -72,7 +72,7 @@ class ProductItemType extends AbstractType
                 'help' => 'label.price_before_help',
                 'divisor' => 100,
             ])
-            // No currency field: the shop charges in "shop-currency" alone, which every price is shown and published in. The default stays on the entity, an attr value being printed before the saved one and kept by the browser
+            // No currency field as "shop-currency" prices everything, default kept on the entity, not an attr value
             ->add('vat', NumberType::class, [
                 'label' => 'label.vat',
                 'empty_data' => '0',

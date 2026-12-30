@@ -25,7 +25,7 @@ use EasyCorp\Bundle\EasyAdminBundle\Router\AdminUrlGeneratorInterface;
 use Symfony\Component\DependencyInjection\Attribute\Autowire;
 use Symfony\Contracts\Translation\TranslatorInterface;
 
-// The files this bundle's own rows declare: the pictures of a product and of its items, and the digital item files themselves. Everything the check does is in the parent (see UiBundle's AbstractDeclaredFilesHealthCheckProvider), this only names what to look for - the digital files are the ones this was written for, being what a buyer is sent a link to after paying, so a missing one is a sale that cannot be delivered
+// Names the files this bundle's rows declare (product and item pictures, digital files), a missing digital one being a sale that cannot be delivered
 class ShopFilesHealthCheckProvider extends AbstractDeclaredFilesHealthCheckProvider
 {
     // Named here rather than restated as a literal wherever a row of this kind is picked out

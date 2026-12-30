@@ -65,7 +65,7 @@ class ShopDemoFixtureProvider implements DemoFixtureLinkerInterface, DemoFixture
         }
     }
 
-    // The very same catalog said in each of the other languages the site declares - its keys are already written there, so a demo shows a translated shop without a word being written twice (see DemoFixtureTranslator)
+    // Same catalog in each other declared language, keys already written, so demos show a translated shop (DemoFixtureTranslator)
     /** @return iterable<object> */
     public function getLinkedDemoFixtures(): iterable
     {

@@ -1,4 +1,4 @@
-{# The items table of a product sheet, placed where the editor wants it rather than after every block. It carries its own "basket" controller and its own message area, so it also works dropped on a page that has neither #}
+{# Product sheet items table, placed where the editor wants, with its own "basket" controller and message area so it works on any page #}
 {% set product = shop_block_product(productSlug|default(null)) %}
 {% if product %}
     {# The page measure and the vertical step, same reasoning as Categories.html.twig: nothing wraps a block hanging under ".blocks" #}

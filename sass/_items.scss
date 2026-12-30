@@ -1,3 +1,9 @@
+// (c) 2026: 975L <contact@975l.com>
+// (c) 2026: Laurent Marquet <laurent.marquet@laposte.net>
+//
+// This source file is subject to the MIT license that is bundled
+// with this source code in the file LICENSE.
+
 /* PRODUCT ITEMS */
 // The buyable items of a product sheet, as rows only one of which opens at a time - the exclusivity is the shared "name" of the <details> elements, so nothing here needs a controller
 .product-items {
@@ -165,7 +171,7 @@
     margin: 0;
 }
 
-// The basket of the quantity line, an <img> of PaymentBundle laid straight on the page: scoped to that paragraph, so the same icon on the button next to it - painted white on the button's flat - is left alone
+// PaymentBundle's basket <img> on the quantity line, scoped there so the button's white icon is left alone
 .product-item-panel p .icon {
     filter: var(--shop-icon-filter);
 }

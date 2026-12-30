@@ -25,7 +25,7 @@ class ProductItemFile extends Media implements VichPrivateFileInterface, VichMed
     #[Vich\UploadableField(mapping: 'block_media', fileNameProperty: 'name', size: 'size')]
     protected ?File $file = null;
 
-    // The item this file belongs to: a collection holding one at most, the unique column of ProductItem::$file seeing to it, because an inverse one-to-one cannot be lazy and would cost a query for every file hydrated - read through getProductItem()
+    // File's item, a collection of at most one since an inverse one-to-one cannot be lazy, via getProductItem()
     /** @var Collection<int, ProductItem> */
     #[ORM\OneToMany(targetEntity: ProductItem::class, mappedBy: 'file')]
     private Collection $productItems;

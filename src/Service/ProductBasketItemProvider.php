@@ -96,7 +96,7 @@ class ProductBasketItemProvider implements BasketItemProviderInterface, Catalogu
         return null;
     }
 
-    // The only check standing between filling a basket and paying for it. validateAddition() above is asked one click at a time and knows nothing of what the basket already holds, so five clicks on an item with one left pass it five times; here the whole quantity is compared to what is actually left, and a product taken offline or trashed while the basket sat there is caught too
+    // Last check before payment: validateAddition() ignores basket content, so compare total quantity to stock and catch products taken offline meanwhile
     public function validateCheckout(Basket $basket, array $itemsOfThisKind): ?string
     {
         foreach ($itemsOfThisKind as $id => $itemContent) {
@@ -137,7 +137,7 @@ class ProductBasketItemProvider implements BasketItemProviderInterface, Catalogu
                 'title' => $product->getTitle(),
                 'slug' => $product->getSlug(),
                 'image' => $product->getMedias()->isEmpty() ? null : $product->getMedias()[0]->getName(),
-                // What the card sold here is printed with, carried across the checkout with everything else the basket copies: the card is minted from the payment provider's own request, which knows nothing of this catalogue
+                // What the gift card is printed with, copied through checkout as the card is minted from the payment provider's request, which ignores this catalogue
                 'giftCardText' => $product->getGiftCardText(),
                 'giftCardScratch' => $product->hasGiftCardScratch(),
             ],
@@ -153,10 +153,10 @@ class ProductBasketItemProvider implements BasketItemProviderInterface, Catalogu
 
     public function getContentFlags(array $itemData): int
     {
-        // Added on top of what the item is delivered as rather than instead of it: a card sent by e-mail is a service, one printed and posted is a physical item, and both are money bought in advance - which is the whole of what the checkout reads this flag for (see Basket::CONTENT_FLAG_GIFT_CARD)
+        // Added on top of the delivery type (e-mailed card is a service, posted one physical), flagging money bought in advance (Basket::CONTENT_FLAG_GIFT_CARD)
         $giftCard = empty($itemData['item']['giftCardValue']) ? 0 : Basket::CONTENT_FLAG_GIFT_CARD;
 
-        // Read with defaults, not as a shape that is guaranteed: an order's items are a snapshot frozen the day it was placed, and one taken before this bundle knew about services or files carries neither key - a years-old order still has to be displayed, e-mailed and reprinted
+        // Read with defaults: order items are frozen snapshots, and old ones lack keys for services or files yet must still display, email and reprint
         if (null !== ($itemData['item']['file'] ?? null)) {
             return Basket::CONTENT_FLAG_DIGITAL | $giftCard;
         }
@@ -198,14 +198,14 @@ class ProductBasketItemProvider implements BasketItemProviderInterface, Catalogu
         $hasDigital = false;
 
         foreach ($itemsOfThisKind as $id => $itemContent) {
-            // Everything owed to the buyer is read off the basket, which froze the order the day it was placed: an item edited or deleted since must not cost them the file they paid for, and validateCheckout() already anticipates that deletion
+            // Reads what the buyer is owed from the basket snapshot, so editing or deleting an item never costs them the file they paid for
             if (!empty($itemContent['item']['file'])) {
                 $hasDigital = true;
             }
 
             $this->issueGiftCards($basket, $itemContent);
 
-            // A basket paid in test mode counts no stock, the shop's real customers being the ones it is kept for - its cards are minted as test cards by PaymentBundle, and its files sent so the whole delivery can be tried
+            // A test-mode basket counts no stock: PaymentBundle mints its cards as test cards and files are still sent to try the whole delivery
             if (!$basket->isTestMode()) {
                 $this->countOrdered($basket, $id, (int) $itemContent['quantity']);
             }
@@ -237,7 +237,7 @@ class ProductBasketItemProvider implements BasketItemProviderInterface, Catalogu
         }
     }
 
-    // Last, and the only thing the live catalogue is needed for: an item deleted since is simply no longer counted, and a line at zero or below counts nothing, a negative one lowering the stock and a zero one changing no row, which would read as a refusal. The database says whether the stock still held this order, two payments at the same second both reading the same count. The customer has paid, so a refusal takes nothing back: the count goes past the stock and stays true, which is what the dashboard reads (see ShopAlertProvider), and the shop is told. Dated so a stock counted here still invalidates the pages showing it (see ShopCacheInvalidationListener)
+    // Counts stock last, skipping deleted items and lines at zero or below; an oversell is kept and reported to the shop, since the customer has paid
     private function countOrdered(Basket $basket, int | string $id, int $quantity): void
     {
         $item = $this->productItemService->findOneById($id);

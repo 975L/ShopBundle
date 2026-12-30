@@ -49,16 +49,8 @@ class ProductItemStockAlertRepository extends ServiceEntityRepository
         return $this->findOneBy(['productItem' => $productItem, 'email' => $email]);
     }
 
-    /**
-     * The next batch of subscriptions waiting to be told, oldest first, item and product loaded with them.
-     *
-     * Narrowed on what is buyable again rather than merely bounded: a row whose item never comes back would otherwise
-     * sit at the head of the queue for good, filling the window run after run and hiding everyone behind it. What is
-     * left out here is only what can be read in SQL - whether the item is really worth writing about stays with
-     * ProductStateService, which notifyPending() asks a second time.
-     *
-     * @return ProductItemStockAlert[]
-     */
+    // Next batch of subscriptions to notify, oldest first, narrowed to buyable items so unreturned ones cannot block the queue; ProductStateService checks again
+    /** @return ProductItemStockAlert[] */
     public function findPending(int $limit): array
     {
         return $this->createQueryBuilder('a')

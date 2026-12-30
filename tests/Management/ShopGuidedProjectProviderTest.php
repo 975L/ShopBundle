@@ -136,7 +136,7 @@ class ShopGuidedProjectProviderTest extends TestCase
         }
     }
 
-    // Each parcours opens on the listing its task starts from, the seven written from the products one included - the shop's own page having a screen of its own, which opens straight on the single row it edits, and which the merchant feed opens on too
+    // Each project opens on its task's listing, except the shop page's own single-row screen, also used by the merchant feed
     public function testEachCrudProjectOpensOnItsOwnListing(): void
     {
         $controllers = [];
@@ -158,7 +158,7 @@ class ShopGuidedProjectProviderTest extends TestCase
         $this->assertSame(['management'], $routes);
     }
 
-    // Both toggle steps highlight the button ShopShortcutController's own route renders on the dashboard, the selector read against the path that controller declares rather than against itself - a renamed path has to break the test, not the highlight
+    // Toggle steps highlight ShopShortcutController's button, read against its declared path so a rename breaks the test
     public function testTheTestModeToggleStepsHighlightTheShortcutButton(): void
     {
         $expected = sprintf('form[action$="%s"] button', $this->toggleTestModePath());
@@ -211,7 +211,7 @@ class ShopGuidedProjectProviderTest extends TestCase
         )), ...$this->customActionNames()];
     }
 
-    // The names this bundle's CRUD controllers declare themselves, read off their source: EasyAdmin renders `action-<name>` for them just the same, and a highlight pointing at one would fail the check above otherwise. Both ways of declaring one are read - `Action::new()` and the actions ContentLocaleScreen builds, which carry their name the very same way
+    // Reads action names from CRUD controller sources, both Action::new() and ContentLocaleScreen ones, so highlights pointing at them pass
     private function customActionNames(): array
     {
         $names = [];
@@ -318,7 +318,7 @@ class ShopGuidedProjectProviderTest extends TestCase
         }
     }
 
-    // The voice-over lives in its own catalogue, and a narration missing from one locale is only ever heard - never read - so nothing else catches it. The menu rows are read here too, their narrations being reached by no other test
+    // Voice-over has its own catalogue and a missing locale narration is only heard, so this checks it, menu rows included
     public function testEveryNarrationIsWrittenInEveryLocale(): void
     {
         foreach (['en', 'fr', 'es'] as $locale) {

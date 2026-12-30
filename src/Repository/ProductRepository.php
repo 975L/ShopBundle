@@ -134,7 +134,7 @@ class ProductRepository extends ServiceEntityRepository
         $collections = [
             $this->createQueryBuilder('p')->select('p, c')->leftJoin('p.medias', 'c')->orderBy('c.position', \SortDirection::Ascending),
             $this->createQueryBuilder('p')->select('p, c')->leftJoin('p.categories', 'c'),
-            // The file joined with the item: every card asks each of its items whether it carries one, to say digital or physical and to name the format (see ProductStateService), which costs a query per item when the association is left to be resolved one by one
+            // Joins the file with the item, since every card asks each item whether it has one and would otherwise cost a query per item
             $this->createQueryBuilder('p')->select('p, c, f')->leftJoin('p.items', 'c')->leftJoin('c.file', 'f')->orderBy('c.position', \SortDirection::Ascending),
         ];
 
@@ -162,7 +162,7 @@ class ProductRepository extends ServiceEntityRepository
     // The highest "from" price of the listing, which the price bands are cut from - an item taken offline is left out
     public function findMaxLowestItemPrice(): int
     {
-        // The dearest of the products' own starting prices, and not the dearest item of the catalogue: the filter compares a band against what a card is priced "from", so bands cut from an item no product starts at would offer choices leading to an empty listing
+        // Highest of the products' starting prices, not the dearest item, as price bands compare against the "from" price of a card
         $rows = $this->available($this->createQueryBuilder('p'))
             ->select('MIN(i.price) AS lowest')
             ->join('p.items', 'i')
@@ -187,7 +187,7 @@ class ProductRepository extends ServiceEntityRepository
             ->getResult());
     }
 
-    // The categories the shop lists, by name: those holding at least one available product. Read here rather than in ProductCategoryRepository, the rule saying what a listing shows being written once, in available() - an empty category is a page with nothing on it, which a search engine files as a soft 404
+    // Categories holding at least one available product, by name, read here so the listing rule stays in available(); an empty category is a soft 404
     /** @return list<ProductCategory> */
     public function findListedCategories(): array
     {
@@ -204,7 +204,7 @@ class ProductRepository extends ServiceEntityRepository
         ;
     }
 
-    // Finds a product by slug with joined data, whatever its state - the sheet itself answers 410 for a trashed product and 404 for a hidden one, which it can only do once it holds the row (see ProductController)
+    // Finds a product by slug whatever its state, so the sheet can answer 410 when trashed and 404 when hidden
     public function findOneBySlug(string $slug): ?Product
     {
         return $this->slugQuery($slug)
@@ -237,11 +237,8 @@ class ProductRepository extends ServiceEntityRepository
         ;
     }
 
+    // Products for a set of ids in one query with pictures, for wishlists, leaving out hidden, trashed or unreleased ones
     /**
-     * The products behind a set of ids, in one query and with their pictures - what a wishlist reads its cards from (see ShopFavoriteItemProvider).
-     *
-     * Only what a visitor may still see: something hidden, trashed or not released yet is left out rather than drawn on a list nobody could buy from.
-     *
      * @param int[] $ids
      *
      * @return Product[]
@@ -288,7 +285,7 @@ class ProductRepository extends ServiceEntityRepository
         ;
     }
 
-    // Whether a product waits for a date still ahead, which is what tells a listing moving on its own from one only ever changed by a save: the answer is what ShopBlockCacheTagProvider caches or renders live on. A product with no date at all is on sale already, and is none of them
+    // Whether a product awaits a future date, which tells ShopBlockCacheTagProvider to render live rather than cache; no date means already on sale
     public function hasScheduled(): bool
     {
         return [] !== $this->visible($this->createQueryBuilder('p'))
@@ -398,7 +395,7 @@ class ProductRepository extends ServiceEntityRepository
         return $products;
     }
 
-    // The whole catalogue as the back-office knows it, hidden products included and the recycle bin and the templates left out - what the block forms pick from, an editor composing the page of a product that is not shown yet being the very reason the switch exists
+    // Whole back-office catalogue, hidden included but not trash or templates, for block forms so unpublished products can be composed
     public function findNotDeleted(): array
     {
         return $this->createQueryBuilder('p')

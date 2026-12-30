@@ -17,7 +17,7 @@ use Symfony\Component\Asset\Packages;
 use Symfony\Component\DependencyInjection\Attribute\Autowire;
 use Symfony\Component\HttpFoundation\UrlHelper;
 
-// A product's pictures as absolute urls, each at the largest size kept on disk - what the merchant feed publishes for each of its items, an item's own picture staying small for the row that shows it (see ProductItemMedia::getImageWidth()) where Merchant Center refuses anything under 500 x 500 pixels
+// Absolute urls of a product's largest kept pictures for the merchant feed, item pictures being too small for Merchant Center's 500 x 500 minimum
 class ProductImageUrlResolver
 {
     public function __construct(
@@ -50,7 +50,7 @@ class ProductImageUrlResolver
         return $urls;
     }
 
-    // The "-highres.webp" sibling UiBundle saves beside the stored file, whatever its extension, when it is on disk and wider, the stored file otherwise - a picture uploaded before the derivative was asked for has none
+    // The "-highres.webp" sibling UiBundle saves, if on disk and wider, else the stored file (older uploads have none)
     private function largestFilename(ProductMedia $media): ?string
     {
         $name = $media->getName();

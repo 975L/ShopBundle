@@ -20,13 +20,13 @@ class c975LShopBundle extends AbstractBundle
     {
         $containerConfigurator->import('../config/services.yaml');
 
-        // Where the copies of a bought file go, one per buyer (see ProductItemDownloadService) - an app running a second context against its own database (a demo) sets its own, or that context's copies land among the site's. An app parameter wins over this one
+        // Where per-buyer copies of bought files go; a second context on its own database (demo) sets its own, app parameter wins
         $containerBuilder->setParameter('c975l_shop.download_dir', '%kernel.project_dir%/private/downloads');
     }
 
     public function prependExtension(ContainerConfigurator $configurator, ContainerBuilder $container): void
     {
-        // The limiter of the public "tell me when it is back" form, declared here rather than left to the consuming app - the controller takes "@?limiter.shop_stock_alert" optionally, so a site that never declared it would serve the route with no limit at all and nothing would say so. An app declaring its own still decides, its config being merged over this one. Tight on purpose: signing up for one item is a single deliberate act, and a caller doing it ten times an hour is not a customer
+        // Stock alert limiter declared here, as the controller takes it optionally and would otherwise be unlimited; app config overrides it
         $container->prependExtensionConfig('framework', [
             'rate_limiter' => [
                 'shop_stock_alert' => [

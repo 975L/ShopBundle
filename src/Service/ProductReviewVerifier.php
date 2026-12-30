@@ -48,7 +48,7 @@ class ProductReviewVerifier implements ReviewVerifierInterface
             return false;
         }
 
-        // The orders read once and each asked about every item, rather than BasketRepository::hasPaidFor() per item, which would run one query each. Whether an order holds an item is still the basket's own answer (see Basket::holdsItem()), so how the lines are stored stays PaymentBundle's business
+        // Reads orders once and asks each about every item via Basket::holdsItem(), avoiding a hasPaidFor() query per item
         foreach ($this->basketRepository->findPaidByEmail($email) as $basket) {
             foreach ($itemIds as $itemId) {
                 if ($basket->holdsItem(self::BASKET_KIND, $itemId)) {

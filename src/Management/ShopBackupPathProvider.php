@@ -13,7 +13,7 @@ namespace c975L\ShopBundle\Management;
 use c975L\ConfigBundle\Management\BackupPath;
 use c975L\ConfigBundle\Management\BackupPathProviderInterface;
 
-// The directories the back-office uploads land in, the only contents a git deployment does not replay. The private one is the least negotiable of the two: ProductItemFile holds the files customers have paid for, which no re-upload brings back
+// Upload directories no deployment brings back, the private one holding the files customers paid for
 class ShopBackupPathProvider implements BackupPathProviderInterface
 {
     public function getBackupPaths(): array

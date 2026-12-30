@@ -56,7 +56,7 @@ class ShopCacheInvalidationListenerTest extends TestCase
         $this->assertSame([[ShopBlockCacheInvalidator::CACHE_TAG_PRODUCTS]], $this->invalidated);
     }
 
-    // Every Media of this bundle, and not the product's own picture alone: the items table prints an item's picture with its alternative text, and reads the format badge off the name of the file the item is bought for
+    // All bundle Media, not just product pictures: the items table uses item alt text and file names for format badges
     public function testAnyPictureOrFileChangeDropsTheProductBlocks(): void
     {
         foreach ([new ProductMedia(), new ProductItemMedia(), new ProductItemFile()] as $media) {
@@ -123,7 +123,7 @@ class ShopCacheInvalidationListenerTest extends TestCase
         $this->assertSame([], $this->invalidated);
     }
 
-    // A brand new item on an already-cached product is an INSERT, for which postUpdate never fires: the three events all gather the tag, dropped once, and only once the flush is over - dropped inside it, a concurrent request would cache the old state again
+    // A new item on a cached product is an INSERT with no postUpdate, so all three events gather the tag, dropped after flush
     public function testTheThreeEventsInvalidateOnceTheFlushIsOver(): void
     {
         $listener = $this->createListener();

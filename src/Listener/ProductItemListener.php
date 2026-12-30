@@ -20,7 +20,7 @@ use Doctrine\ORM\Event\PreUpdateEventArgs;
 use Doctrine\ORM\Events;
 use Symfony\Bundle\SecurityBundle\Security;
 
-// Places, names, dates and signs an item when it is written and when an editor really changes it - a sale counting its stock (see ProductBasketItemProvider::countOrdered()) changing neither its author nor anything else
+// Places, names, dates and signs items on creation and real edits, sales counting stock changing nothing
 #[AsEntityListener(event: Events::prePersist, method: 'prePersist', entity: ProductItem::class)]
 #[AsEntityListener(event: Events::preUpdate, method: 'preUpdate', entity: ProductItem::class)]
 class ProductItemListener

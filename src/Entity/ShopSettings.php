@@ -20,7 +20,7 @@ use Doctrine\Common\Collections\Collection;
 use Doctrine\DBAL\Types\Types;
 use Doctrine\ORM\Mapping as ORM;
 
-// The shop's index has no entity of its own to hang its blocks on, the way a product sheet and a category page have - this is that entity, and nothing else: a single row, holding what the editor composed above the listing
+// Single-row entity holding the blocks of the shop index, which has no entity otherwise
 #[ORM\Entity(repositoryClass: ShopSettingsRepository::class)]
 #[ORM\Table(name: 'shop_settings')]
 class ShopSettings implements \Stringable, HasBlocksInterface, TranslatedRowInterface
@@ -53,7 +53,7 @@ class ShopSettings implements \Stringable, HasBlocksInterface, TranslatedRowInte
         return 'shop';
     }
 
-    // What this row says in the language being rendered, laid over the texts below and stored nowhere on the row: unmapped on purpose, Doctrine computing its changeset from the mapped properties and never from these getters, so a screen rendered in English cannot write English over the text the row was written in (see ShopTranslator, the only thing that sets it)
+    // Unmapped translation laid over texts at render so a translated screen cannot save it over the original
     /** @var array<string, string|null>|null */
     private ?array $translated = null;
 
@@ -74,14 +74,14 @@ class ShopSettings implements \Stringable, HasBlocksInterface, TranslatedRowInte
         return $this;
     }
 
-    // Lays what a language says over the texts this row was written with, for the render being built and no longer than that - only ShopTranslator calls it, and only on the front, a form screen having to go on reading the row
+    // Lays translated texts over written ones for one front render, only ShopTranslator calling it
     /** @param array<string, string|null> $values field => value */
     public function setTranslated(array $values): void
     {
         $this->translated = $values;
     }
 
-    // The text the row itself carries, whatever language is being rendered - what a language screen offers as the thing to translate, and what tells an untouched field from a written one (see ShopTranslator)
+    // The row's own text whatever the language, offered for translation and used to detect untouched fields
     public function getUntranslated(string $field): ?string
     {
         return match ($field) {

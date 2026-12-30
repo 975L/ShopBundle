@@ -82,7 +82,7 @@ class ProductJsonLdClientTest extends TestCase
         $this->assertSame(['Product'], $found['types']);
     }
 
-    // The substring HealthCheck::isProbe() looks for, and not the whole string, which moves with the version: a run announcing itself under another name loses the front rate limiter exemption and reads as a wall of failed calls
+    // Matches the substring HealthCheck::isProbe() looks for, not the versioned string; another name loses the rate limiter exemption
     public function testTheProbeAnnouncesItselfAsTheSharedHealthCheckAgent(): void
     {
         $sent = null;

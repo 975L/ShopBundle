@@ -17,7 +17,7 @@ class ProductJsonLdClient
 {
     private const string SCRIPT_PATTERN = '#<script[^>]*type\s*=\s*["\']application/ld\+json["\'][^>]*>(.*?)</script>#is';
 
-    // Same string as c975L\ConfigBundle\Service\HealthCheck::USER_AGENT, repeated rather than imported: core-bundle only gains that constant in the release this depends on next, and a run has to be recognisable in an access log - and exempt from the front rate limiter - under one single agent. Becomes the constant once the requirement is raised
+    // Same string as HealthCheck::USER_AGENT, repeated until core-bundle ships it, so runs are identifiable in logs and exempt from the rate limiter
     private const string USER_AGENT = 'Mozilla/5.0 (compatible; c975LHealthCheck/1.0; +https://github.com/975L/ConfigBundle)';
 
     public function __construct(
@@ -25,12 +25,8 @@ class ProductJsonLdClient
     ) {
     }
 
-    /**
-     * The structured data blocks of a page: how many it carries, how many of them do not parse, and the
-     * "@type" of everything that does.
-     *
-     * @return array{blocks: int, invalid: int, types: list<string>}
-     */
+    // The structured data blocks of a page: how many it carries, how many of them do not parse, and the "@type" of everything that does.
+    /** @return array{blocks: int, invalid: int, types: list<string>} */
     public function readStructuredData(string $url): array
     {
         $html = $this->httpClient->request('GET', $url, [
@@ -59,12 +55,8 @@ class ProductJsonLdClient
         return ['blocks' => $blocks, 'invalid' => $invalid, 'types' => array_values(array_unique($types))];
     }
 
-    /**
-     * The "@type" of a decoded block, wherever they sit: on the node itself, on the nodes of a "@graph", or
-     * on those of a plain list - the three shapes a valid document is allowed to take.
-     *
-     * @return list<string>
-     */
+    // The "@type" of a decoded block, wherever they sit: on the node itself, on the nodes of a "@graph", or on those of a plain list - the three shapes a valid document is allowed to take.
+    /** @return list<string> */
     private function typesOf(array $decoded): array
     {
         $types = [];

@@ -41,7 +41,7 @@ class ProductTrash
         $entityManager->flush();
     }
 
-    // A "gone" Redirect keeps answering 410 once the row is gone, which a search engine acts on faster than a 404; redirects pointing at the url turned into "gone" rows too, a path an admin already covered left alone
+    // A "gone" Redirect answers 410 after the row is deleted; redirects to that url become "gone" too, admin-covered paths left alone
     private function writeGoneRedirect(EntityManagerInterface $entityManager, Product $product): void
     {
         $fromPath = ProductUpdater::PRODUCT_PATH . $product->getSlug();

@@ -18,7 +18,7 @@ use c975L\ShopBundle\Repository\ProductRepository;
 use c975L\UiBundle\Management\BlockDataExporter;
 use Symfony\Component\DependencyInjection\Attribute\Autowire;
 
-// Serializes Products (pictures, items with the files customers download, blocks and categories, real files bundled in the archive) into the shape ContentExporter/ProductImportProvider expect, shared by ProductCrudController::exportSelection() and exportAll() below - a flat table dump carries one table at a time, where a product only means anything with its items and medias around it
+// Serialises products with items, files, blocks and categories into an archive, unlike single-table dumps
 class ProductExportProvider implements ExportProviderInterface
 {
     public function __construct(
@@ -34,7 +34,7 @@ class ProductExportProvider implements ExportProviderInterface
         return ProductImportProvider::KIND;
     }
 
-    // findBy() rather than the repository's own findAll(), which only answers what the shop stands behind (see ProductRepository::findAllSorted): a sync carries the hidden products being written and the recycle bin too, both of them work an admin would not expect an export to drop
+    // findBy() instead of findAll() so exports include hidden and binned products
     public function exportAll(): array
     {
         return $this->serialize($this->productRepository->findBy([], ['position' => 'ASC']));
@@ -99,7 +99,7 @@ class ProductExportProvider implements ExportProviderInterface
             // What the card this product sells is printed with, its amounts travelling on the items below
             'giftCardText' => $product->getGiftCardText(),
             'giftCardScratch' => $product->hasGiftCardScratch(),
-            // What the "new" badge and the "newest first" listing are counted from (see ProductStateService), and the one date an import has to put back: the modification one is stamped by ProductListener on every flush, an import included
+            // Creation date behind the "new" badge and newest listing, restored by import as modification is restamped
             'creation' => $product->getCreation()?->format(\DateTimeInterface::ATOM),
             'categories' => $categories,
             'relatedProducts' => $relatedProducts,
@@ -110,7 +110,7 @@ class ProductExportProvider implements ExportProviderInterface
         ];
     }
 
-    // An item's picture and its downloadable file are one-to-one placeholders created with it (see ProductItemListener::prePersist), so they are exported as keys that may hold nothing rather than as entries that may be missing
+    // Item picture and file are one-to-one placeholders, exported as possibly empty keys rather than missing
     private function exportItemData(ProductItem $item, array &$files): array
     {
         $media = $item->getMedia();
@@ -142,7 +142,7 @@ class ProductExportProvider implements ExportProviderInterface
         ];
     }
 
-    // Registers the media's physical file for the zip archive (&$files: archive-relative path => disk path), returning the metadata entry with a reference rather than its bytes - null for a placeholder holding no file and for a name whose file has left the disk, an archive never pointing at bytes it doesn't carry
+    // Adds the media file to the archive and returns its entry, null for empty placeholders or missing files
     private function exportMediaData(Media $media, string $root, array &$files): ?array
     {
         $name = $media->getName();
@@ -160,7 +160,7 @@ class ProductExportProvider implements ExportProviderInterface
         $files[$archivePath] = $path;
 
         return [
-            // The name the file is served under, exported beside its bytes so the import can put it back at the very same url instead of letting Vich name it again - a stored name carries a uniqid, so a synced catalogue used to answer at different image urls on every site it was carried to (see ProductImportProvider::archivedName)
+            // Served file name exported so import keeps the same url rather than Vich adding a new uniqid
             'name' => $name,
             'alt' => $media->getAlt(),
             'position' => $media->getPosition(),

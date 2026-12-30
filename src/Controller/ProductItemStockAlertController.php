@@ -24,7 +24,7 @@ use Symfony\Component\RateLimiter\RateLimiterFactoryInterface;
 use Symfony\Component\Routing\Attribute\Route;
 use Symfony\Contracts\Translation\TranslatorInterface;
 
-// A page of its own rather than a form on the product sheet, for the same reason ReviewController is one: the sheet's html is handed to a shared cache per fragment, where a form needs a session, a csrf token and a Set-Cookie - the three things that must never travel with a cached page
+// Separate page since sheets are shared cached and a form needs session, CSRF token and Set-Cookie
 class ProductItemStockAlertController extends AbstractController
 {
     private const string SESSION_KEY = 'shop_stock_alert_started_at';
@@ -57,7 +57,7 @@ class ProductItemStockAlertController extends AbstractController
 
         $form = $this->createForm(ProductItemStockAlertType::class);
 
-        // Checked before handleRequest(), which is then skipped entirely so the bot gets the same answer and no hint; a submission with no timed display (a second tab, a session expired while the visitor typed) is shown back filled and never run - the same reading as UiBundle's FormController
+        // Bots get the same answer with no hint, a form without timing being shown back filled and not run
         [$untimed, $suspicious] = $this->classifySubmission($request, $form->getName());
 
         if (!$suspicious) {

@@ -17,7 +17,7 @@ use c975L\ShopBundle\Entity\ShopSettings;
 use c975L\UiBundle\Contract\TranslatedRowInterface;
 use c975L\UiBundle\Service\AbstractRowTranslator;
 
-// What this shop says in another language - the words an editor typed on a product, a category, an item and the shop's own line: one row in every language, its translations living beside it rather than in a second thing to sell (see SiteBundle's PageTranslator), and only what a visitor reads, a slug, an SKU, a GTIN, a brand and the invoice being left out. A site declaring a single language never reads any of this, ContentTranslator short-circuiting on isActive()
+// Translations of products, categories, items and shop line, visitor-read text only (not slug, SKU, GTIN, brand, invoice); inert with one language
 class ShopTranslator extends AbstractRowTranslator
 {
     // The vocabulary this bundle's rows are named with, the way Page and Block name theirs - a plain string, no foreign key ever pointing at it (see UiBundle's Translation)

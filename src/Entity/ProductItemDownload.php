@@ -25,7 +25,7 @@ class ProductItemDownload
     #[ORM\Column]
     private int $basketId;
 
-    // Which item of the basket this copy was made for, so the customer area hands out the link already minted rather than copying the file again on every visit. Nullable: the rows made before the column existed carry none, so a fresh copy is made for that item and the old one waits for the nightly clean-up
+    // Basket item this copy was made for so its link is reused, null on older rows which get a fresh copy
     #[ORM\Column(nullable: true)]
     private ?int $productItemId = null;
 

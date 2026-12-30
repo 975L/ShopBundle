@@ -22,7 +22,7 @@ use c975L\ShopBundle\Service\ProductUpdater;
 use Doctrine\ORM\EntityManagerInterface;
 use Mcp\Server\Exception\ToolCallException;
 
-// The shop's products on the site's MCP endpoint, for an account that manages them on the back office: listed, read with their items, a hidden product added and its texts, slug and categories written as the back office writes them, prices, stock and publishing left to a human - the categories' tools joined from ShopCategoryTools
+// Products on the MCP endpoint: list, read, add hidden and write texts, slug and categories, leaving prices, stock and publishing to a human
 class ShopMcpProvider implements McpToolProviderInterface
 {
     // Products a list gives at most

@@ -17,7 +17,7 @@ use c975L\UiBundle\Model\ReportTarget;
 
 use function Symfony\Component\Translation\t;
 
-// Offers the product sheets to visitors' reports under the "shop_product" name the reviews and the wishlist already use, closed until an administrator opens them: a public bundle's every shop may not want them
+// Offers product sheets to visitors' reports under the "shop_product" name, closed until an administrator opens them
 class ProductReportTargetProvider implements ReportTargetProviderInterface
 {
     public function __construct(

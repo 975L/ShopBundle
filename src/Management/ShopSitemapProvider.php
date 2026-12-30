@@ -17,7 +17,7 @@ use c975L\ShopBundle\Service\ProductServiceInterface;
 use c975L\ShopBundle\Service\ShopPublicUrlResolver;
 use c975L\ShopBundle\Service\ShopTranslatedLocales;
 
-// Declares the shop, its products and its categories (public/sitemap-shop.xml) for ConfigBundle's SitemapWriter - the products and the categories also carry a 'title' and a 'description', ignored by the sitemap and turned into llms.txt's "Shop" section, the shop's own url deliberately carrying none
+// Declares shop, products and categories (public/sitemap-shop.xml) for SitemapWriter; 'title' and 'description' feed llms.txt, the shop url having none
 class ShopSitemapProvider implements SitemapProviderInterface
 {
     public function __construct(
@@ -34,7 +34,7 @@ class ShopSitemapProvider implements SitemapProviderInterface
         return 'shop';
     }
 
-    // A sitemap only accepts absolute urls, so there's nothing to declare before "site-url" is configured - which is what the resolver answers null for. Every url is built through it rather than by hand, so the sitemap can never drift from the routes themselves, and each screen is declared once per language it answers in: a language's url is only ever crawled if the sitemap names it, and the group alone leaves the other languages undeclared (see SitePageSitemapProvider, whose reading this follows)
+    // Nothing is declared until "site-url" is set, as sitemaps need absolute urls; each screen is listed once per language so every language gets crawled
     public function getUrls(): array
     {
         // A shop in test mode carries a noindex on every page (see layout.html.twig), and a sitemap declaring noindex urls is a Search Console error
@@ -92,7 +92,7 @@ class ShopSitemapProvider implements SitemapProviderInterface
         return $urls;
     }
 
-    // The same screen once per language, each entry carrying the whole group. The writing language comes first (see SiteLocales::all()), so the entry a single-language site has always had stays byte for byte the first one
+    // One entry per language, each carrying the whole group, the writing language first so a single-language site's first entry stays byte for byte the same
     /**
      * @param array<string, mixed>  $url
      * @param array<string, string> $alternates

@@ -1,3 +1,9 @@
+// (c) 2026: 975L <contact@975l.com>
+// (c) 2026: Laurent Marquet <laurent.marquet@laposte.net>
+//
+// This source file is subject to the MIT license that is bundled
+// with this source code in the file LICENSE.
+
 /* CATEGORIES AND FILTERS */
 // Written for a phone first: the search takes a row of its own, everything else holds folded, and the first item is two gestures from the top of the page
 .product-search {
@@ -203,8 +209,7 @@
     color: var(--button-color);
 }
 
-// The trail above a product sheet or a category page, quieter than everything following it: it says where the visitor is, and it is the page itself they came to read
-// A row of levels rather than a line of text: on a phone the trail folds between two levels instead of anywhere the words allow, which is what used to leave a chevron alone at the start of a line
+// Breadcrumb trail, quieter than what follows; a row of levels so phones wrap between levels rather than stranding a chevron
 .shop-breadcrumb {
     display: flex;
     flex-wrap: wrap;
@@ -224,7 +229,7 @@
     margin-left: 0.4em;
 }
 
-// The one level long enough to need a line of its own, being a product title: a flex item sits at the width of its longest line unless it is allowed to shrink under it, and a title held on one line runs off a narrow screen
+// The product title level may shrink under its longest line, else it runs off narrow screens
 .shop-breadcrumb-current {
     min-width: 0;
     color: var(--shop-text-muted);
@@ -269,7 +274,7 @@
     margin: 0;
 }
 
-// The link widening the listing takes its place in the row, where "a.btn"'s automatic margins would float it in whatever the count leaves - class doubled to outweigh that one, as UiBundle's button rules do
+// The widening link sits in the row, class doubled to outweigh the automatic margins of "a.btn"
 .btn.shop-load-more {
     margin: 0;
 }

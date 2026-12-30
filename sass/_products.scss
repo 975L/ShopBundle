@@ -1,5 +1,11 @@
+// (c) 2026: 975L <contact@975l.com>
+// (c) 2026: Laurent Marquet <laurent.marquet@laposte.net>
+//
+// This source file is subject to the MIT license that is bundled
+// with this source code in the file LICENSE.
+
 /* PRODUCTS */
-// Mobile first throughout: the grid widening on its own through auto-fill, on the picture grid UiBundle sizes once for every bundle (--card-grid-min and --card-grid-gap, its sass/_tokens.scss) - two to the row on a phone, a phone's size on a tablet, the wider track on a computer. The fallbacks are those tokens' phone values, for a site without UiBundle, and the two media queries below only raise what a phone cannot hold
+// Mobile first auto-fill grid on UiBundle's --card-grid-min and --card-grid-gap, fallbacks being phone values without UiBundle
 .products {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(min(100%, var(--card-grid-min, min(150px, calc(50% - 6px)))), 1fr));
@@ -29,7 +35,7 @@
     text-align: left;
 }
 
-// The clickable part of the card, which is all of it but the score at the bottom (see components/Product/Product.html.twig). A column that takes what is left of the card, so the price still sits on the card's own baseline
+// Clickable card area, all but the score; a column taking the rest so the price stays on the card's baseline
 .product-link {
     display: flex;
     flex: 1;
@@ -182,8 +188,7 @@
     border-top: 1px solid var(--shop-border);
 }
 
-// Over the picture and opposite the badge, where a shop's heart is always found - and where it costs the card no row of its own, which on a phone is a row taken from the next card
-// The backdrop is on the wrapper and not on the button: the button is a shape masked out of "background-color", so a flat set on it would paint the heart instead of the disc behind it
+// Favorite heart over the picture opposite the badge; backdrop is on the wrapper since the button is a mask of background-color
 .product-favorite {
     position: absolute;
     top: 8px;
@@ -198,8 +203,7 @@
     background-color: color-mix(in srgb, var(--background) 78%, transparent);
 }
 
-// The product sheet: one column on a phone, picture beside the decision from the width where both hold their own
-// The two regions part by the site's own step and not by a fixed value: stacked, this gap is what separates the pictures from everything the visitor decides on, which is the same kind of break as the one before the recommendations
+// Product sheet: one column on phones, picture beside buy panel when wide, spaced by the site's own step
 .product-sheet-main {
     display: grid;
     grid-template-columns: 1fr;
@@ -207,7 +211,7 @@
     gap: var(--section-space, 40px);
 }
 
-// Held to the column it is put in: a slider is laid out on the page's reading measure, and its controller sets it a height, from which its own "aspect-ratio" derived a width - 825px inside a 681px column, spilling over the text beside it. A stated width leaves nothing to derive. The room it keeps above and below is dropped too, the picture being the column here and not a block inserted in a text
+// Slider held to its column width, as its set height and aspect-ratio spilled over the text; vertical margins dropped
 .product-sheet-gallery .slider,
 .product-sheet-gallery .slider-single {
     width: 100%;

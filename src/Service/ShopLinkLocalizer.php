@@ -13,10 +13,10 @@ namespace c975L\ShopBundle\Service;
 use c975L\ConfigBundle\Service\LocalizedUrlGenerator;
 use c975L\UiBundle\Contract\InternalLinkLocalizerInterface;
 
-// Rewrites this shop's own links into the language the page around them is being read in - the counterpart of SiteBundle's PageLinkLocalizer, for the three screens this bundle owns. Without it a visitor reading "/en/" is sent back into the writing language at the first click on a card pointing at the shop
+// Rewrites this shop's links into the current page's language for its three screens, so "/en/" visitors are not sent back to the writing language
 class ShopLinkLocalizer implements InternalLinkLocalizerInterface
 {
-    // The three screens this bundle answers both bare and localised, listed rather than matched on the "/shop" prefix that PaymentBundle's basket also carries, each capturing what follows the path as "rest" - deliberately "[?#]" and not "[/?#]", a sub-path letting "/shop/basket/..." match again
+    // The three localised screens are listed, not matched on "/shop" prefix shared with the basket; "rest" is "[?#]" only so sub-paths are not matched
     private const array PATHS = [
         '#^/shop(?<rest>[?\#].*)?$#' => 'shop_index',
         '#^/shop/products/(?<slug>[a-zA-Z0-9\-]+)(?<rest>[?\#].*)?$#' => 'product_display',
@@ -49,7 +49,7 @@ class ShopLinkLocalizer implements InternalLinkLocalizerInterface
                 continue;
             }
 
-            // The named groups the pattern happens to hold, which is the slug or nothing at all - read off the match rather than listed beside it, so a route gaining a parameter needs its pattern changed and nothing else. "rest" is not one of them: it is the anchor or the query, which the generator would turn into a query string of its own
+            // Named groups (slug or none) read off the match, so a new route parameter only needs a pattern change; "rest" excluded as anchor or query
             $parameters = [];
             foreach ($matches as $name => $value) {
                 if (\is_string($name) && 'rest' !== $name) {

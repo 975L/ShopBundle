@@ -108,7 +108,7 @@ class ShopControllerTest extends TestCase
         $this->assertSame('<terms>', $response->getContent());
     }
 
-    // No http cache header of its own any more, like every other public page of this bundle: what a page holds is cached per fragment and emptied when it changes, where an hour of max-age froze the whole page whatever happened to it
+    // No HTTP cache header, fragments being cached and emptied on change, where max-age froze the whole page
     public function testTermsOfSalesSetsNoCacheHeaderOfItsOwn(): void
     {
         $response = $this->createController([])->termsOfSales();

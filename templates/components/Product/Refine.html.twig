@@ -1,5 +1,5 @@
 {# <twig:c975LShop:Product:Refine order="{{ order }}" filters="{{ filters }}" priceBrackets="{{ priceBrackets }}"/> #}
-{# Everything that narrows the listing under a single button: the category, the three filters read off the items and the order. Folded by default, on a phone as on a desktop - what a visitor comes to a shop for is what it sells, not its filters, and a <details> does it without a line of javascript (the same element as a product's items, see Product/Item.html.twig) #}
+{# All narrowing (category, item filters, order) sits under one folded <details> button, without javascript #}
 {% props order = null, filters = {}, priceBrackets = [] %}
 
 {# How many filters are active, said on the summary: folded, the panel must still say the listing is not whole. The order is not counted in, sorting narrowing nothing #}

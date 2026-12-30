@@ -16,7 +16,7 @@ use c975L\ShopBundle\Repository\ProductCategoryRepository;
 use c975L\ShopBundle\Repository\ProductRepository;
 use Symfony\Contracts\Service\ResetInterface;
 
-// The two lists the block forms of this bundle pick from, in one place rather than in each of the six types offering one. The slug is stored, not the id: it is this bundle's natural key everywhere else (public urls, sitemap, import matching), so a block survives an export/import to another site the same way a product does
+// The two lists block forms pick from, storing the slug rather than id so blocks survive export/import to another site
 class ShopBlockChoices implements ResetInterface
 {
     /** @var ?array<string, string> */
@@ -31,10 +31,10 @@ class ShopBlockChoices implements ResetInterface
     ) {
     }
 
+    // Read once per request: EasyAdmin renders one embedded form per block, so a sheet holding ten of them would otherwise run the same query ten times
     /**
      * @return array<string, string>
      */
-    // Read once per request: EasyAdmin renders one embedded form per block, so a sheet holding ten of them would otherwise run the same query ten times
     public function products(): array
     {
         return $this->products ??= $this->choices(
@@ -56,7 +56,7 @@ class ShopBlockChoices implements ResetInterface
         );
     }
 
-    // Choices are keyed by label, so two rows sharing a title would collapse into one entry and silently drop the other from the list: a duplicated title is disambiguated by the slug, which is unique by definition
+    // Choices are keyed by label, so duplicated titles are disambiguated by slug to avoid one silently dropping the other
     /**
      * @param iterable<object> $rows
      *

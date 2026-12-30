@@ -15,7 +15,7 @@ use c975L\ConfigBundle\Service\ConfigServiceInterface;
 use c975L\ShopBundle\Controller\Management\ShopShortcutController;
 use Symfony\Contracts\Translation\TranslatorInterface;
 
-// Grouped under maintenance, next to PaymentBundle's own test switch and the site's maintenance one: the three put a part of the site into a state it is not meant to serve customers in, and an admin looks for them in the same place
+// Grouped under maintenance with PaymentBundle's test switch and the site's maintenance one, all three putting the site in a non-customer state
 class ShopShortcutProvider implements ShortcutProviderInterface
 {
     public function __construct(

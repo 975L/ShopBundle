@@ -14,7 +14,7 @@ use c975L\PaymentBundle\Contract\BasketDownloadProviderInterface;
 use c975L\PaymentBundle\Entity\Basket;
 use Symfony\Component\Routing\Generator\UrlGeneratorInterface;
 
-// Hands the files of a paid basket back to their buyer from PaymentBundle's customer area, the very links their email carries and for exactly as long. The basket is already checked as paid and as belonging to whoever asks, so nothing is re-checked here
+// Returns a paid basket's files from PaymentBundle's customer area with the same links and lifetime as the email; ownership and payment already checked
 class ProductBasketDownloadProvider implements BasketDownloadProviderInterface
 {
     public function __construct(
@@ -34,7 +34,7 @@ class ProductBasketDownloadProvider implements BasketDownloadProviderInterface
         $downloads = [];
 
         foreach ($fileItems as $id => $fileItem) {
-            // Only the copies the delivery already made, never a fresh one: minting here would hand out a file for as long as the shop kept selling it, while its email says the link expires and the nightly purge takes the copy away - one promise, one lifetime, one process (see ProductItemDownloadMessageHandler)
+            // Only copies already made at delivery, never fresh ones, so links expire as the email promises (see ProductItemDownloadMessageHandler)
             $download = $live[$id] ?? null;
             if (null === $download) {
                 continue;

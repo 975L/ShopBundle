@@ -12,10 +12,10 @@ namespace c975L\ShopBundle\Repository\Traits;
 
 use c975L\UiBundle\Entity\Block;
 
-// The owners of the given blocks, for the repositories of this bundle's block owners (a product, a category, the shop's settings) - what ShopBlockEditUrlProvider points a block back at the screen it was composed on from
+// Owners of the given blocks, so ShopBlockEditUrlProvider can point each block back at the screen it was composed on
 trait BlockOwnerRepositoryTrait
 {
-    // One query, filtered through EXISTS and each owner's blocks fetched whole on an alias of their own: a fetch-join on the filtered alias would load each collection with the matching blocks only, the others then missing for the rest of the request
+    // One query with EXISTS, fetching each owner's blocks on a separate alias, else a fetch-join would load only the matching blocks for the whole request
     /**
      * @param int[] $blockIds
      *

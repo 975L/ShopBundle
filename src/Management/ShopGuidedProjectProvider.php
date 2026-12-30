@@ -20,7 +20,7 @@ use EasyCorp\Bundle\EasyAdminBundle\Router\AdminUrlGeneratorInterface;
 use Symfony\Component\DependencyInjection\Attribute\Autowire;
 use Symfony\Component\Routing\Generator\UrlGeneratorInterface;
 
-// This bundle's guided projects, running the 8000 block GuidedProjectProviderInterface reserves them - the same docblock stating every other bundle's, so a range is read there rather than recopied here. They follow the order a catalog is actually filled: the category classes the products, so it comes first, then the shop's own page, settled before the catalogue it lists, then the product and the item carrying its price, its templates and its translation, then the two things an item can be beyond a parcel, and last the three occasional tasks. Creating a category and creating a product are two projects rather than the one task they feel like: only the opening step of a project carries an url, everything after it walking the screen the user has been sent to, highlighting the button or the field they are meant to use next - one they click themselves, which brings the panel back on that very step (see ConfigBundle's assets/js/guided-project.js)
+// Guided projects of this bundle, in the reserved 8000 block, ordered as a catalog is filled; only a project's opening step carries a url
 class ShopGuidedProjectProvider extends AbstractGuidedProjectProvider
 {
     protected const string TRANSLATION_DOMAIN = 'shop';
@@ -70,7 +70,7 @@ class ShopGuidedProjectProvider extends AbstractGuidedProjectProvider
         ]);
     }
 
-    // The page the shop opens on, set once before the catalogue is filled: its sentence and the blocks under it are the first thing a visitor reads, and the only screen of this bundle editing a single row rather than a list
+    // The shop page's intro and blocks, set before filling the catalogue: the first thing a visitor reads, and the only single-row screen of this bundle
     private function indexProject(): array
     {
         // Between the category and the product: the shop's own page is what one settles before filling the catalogue it lists
@@ -97,7 +97,7 @@ class ShopGuidedProjectProvider extends AbstractGuidedProjectProvider
         ]);
     }
 
-    // Back on the listing the save returned to: the column saying whether a post holds the product, drawn only where SocialBundle is there to publish (see UiBundle's SocialStatusCrudTrait, the column's class being "product-social")
+    // Back on the listing, the column saying whether a post holds the product, drawn only if SocialBundle is there (class "product-social")
     /** @return list<array<string, string>> */
     private function productSocialSteps(): array
     {
@@ -320,7 +320,7 @@ class ShopGuidedProjectProvider extends AbstractGuidedProjectProvider
         ]);
     }
 
-    // The bar every screen these projects walk sets on its own index (see ProductCrudController, ProductCategoryCrudController and ShopSettingsCrudController), so a parcours is never offered to someone its very first step turns away
+    // The role every screen these projects walk requires on its index, so no project is offered to someone its first step turns away
     private function roleNeeded(): string
     {
         return $this->configService->get('site-role-admin');

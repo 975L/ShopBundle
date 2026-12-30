@@ -17,7 +17,7 @@ use c975L\ShopBundle\Service\ProductItemDownloadServiceInterface;
 use PHPUnit\Framework\TestCase;
 use Symfony\Component\Routing\Generator\UrlGeneratorInterface;
 
-// What the customer area is handed for a paid basket: the copies its delivery already made, for as long as they live, and nothing at all once they are spent - the page promising exactly what the email did
+// Customer area gets the copies made at delivery while they live, and nothing once spent, as the email promised
 class ProductBasketDownloadProviderTest extends TestCase
 {
     private const string FILE = 'items/the-book-a1b2c3d4.pdf';

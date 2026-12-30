@@ -15,7 +15,7 @@ use Symfony\Component\Form\Extension\Core\Type\IntegerType;
 use Symfony\Component\Form\Extension\Core\Type\TextType;
 use Symfony\Component\Form\FormBuilderInterface;
 
-// The cards the shop sells, as the objects they are: one visual per product, the amounts under it being its items (see Product::isGiftCard()). No category to point at and nothing to draw at random - a shop has a handful of visuals, not a catalogue of them
+// Gift cards sold, one visual per product with amounts as items, without category or random draw
 class GiftCardsBlockType extends AbstractBlockType
 {
     protected const string TRANSLATION_DOMAIN = 'shop';

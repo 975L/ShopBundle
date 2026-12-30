@@ -6,9 +6,9 @@
 {% set state = shop_product_state(product) %}
 {% set category = product.categories|first %}
 {% set excerpt = product.description|default('')|striptags|trim %}
-{# Editor-only, and only where the listing asks for it: the html of a card rendered inside a block kind is stored in the block cache (see UiBundle's BlockExtension), which is shared by every visitor - whoever warmed it would decide what the others get. A card in a block is reached through the block's own button, drawn outside that cache, so nothing is lost by leaving it out here #}
+{# Editor-only and on request: card html inside a block is cached for all visitors, and block cards are reached through the block's button #}
 {% set editUrl = editable|default(false) and is_granted(config('site-role-editor')) ? shop_product_edit_url(product) : null %}
-{# The card is an article holding a link, and not a link holding an article: the score at the bottom is made of buttons, and a button inside a link is invalid html a click would answer by navigating instead of voting #}
+{# Card is an article holding a link, since the score's buttons inside a link would be invalid and navigate instead of voting #}
 {# The edit url moves up with it, so the pencil follows the whole card and not only its clickable part - UiBundle's overlay reads the nearest ancestor carrying it #}
 <article class="product{{ state.soldOut ? ' product-sold-out' : '' }} {{ class|default("") }}" id="product-{{ product.slug }}"{% if editUrl %} data-block-edit-url="{{ editUrl }}"{% endif %}>
     <a class="product-link" href="{{ localized_path('product_display', {'slug': product.slug}) }}">
@@ -55,13 +55,13 @@
             </div>
         </div>
     </a>
-    {# Outside the link on purpose (see above), and only where the listing asks for it: the score the visitor sets without leaving the shop, without how many voted - the product's own page is where the tally is spelled out #}
+    {# Outside the link on purpose and only when asked: the visitor's score without vote count, the product page showing the tally #}
     {% if rating|default(false) %}
         <div class="product-rating">
             <twig:c975LUi:Rating:Rating ownerType="shop_product" ownerId="{{ product.id }}" compact="true" :aggregate="aggregate|default(null)"/>
         </div>
     {% endif %}
-    {# Outside the link too, and for the same reason: a button inside a link is invalid html a click would answer by navigating instead of putting the product aside. Nothing personal is printed here - the heart is painted by assets/js/favorite.js from the visitor's own browser, so a card sitting in the block cache stays shareable #}
+    {# Outside the link since buttons inside links are invalid; nothing personal is printed (favorite.js paints it), so cached cards stay shareable #}
     {# The id is what the heart is filed under, so a card standing for no stored product at all (see ShopShowcaseProvider) simply goes without one rather than pointing at a route it has no argument for #}
     {% if config('shop-favorites')|to_bool and product.id %}
         <twig:c975LUi:Favorite:Button ownerType="shop_product" ownerId="{{ product.id }}" class="product-favorite"/>

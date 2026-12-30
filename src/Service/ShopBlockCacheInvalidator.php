@@ -19,7 +19,7 @@ use Symfony\Component\HttpKernel\KernelEvents;
 use Symfony\Component\Messenger\Event\WorkerMessageHandledEvent;
 use Symfony\Contracts\Cache\TagAwareCacheInterface;
 
-// The two tags every cached block of this bundle carries, and the one place they are dropped from. UiBundle's BlockCacheInvalidationListener only ever invalidates the changed Block itself, and knows nothing of the catalog those blocks query at render time - the same gap SiteBundle closes for its articles_slider. Dropped at once when no transaction is open, held otherwise until it is over (the next flush outside one, the end of the request, the command or the message): dropped inside it, a concurrent request would cache the uncommitted state again, with no expiry
+// The two tags of all cached shop blocks, dropped only after any open transaction ends so concurrent requests cannot cache uncommitted state
 #[AsDoctrineListener(event: Events::postFlush)]
 #[AsEventListener(event: KernelEvents::TERMINATE, method: 'drain')]
 #[AsEventListener(event: ConsoleEvents::TERMINATE, method: 'drain')]

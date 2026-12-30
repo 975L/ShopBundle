@@ -7,17 +7,17 @@
 {# A category with no description of its own still says what it holds and where, rather than leaving the meta description empty #}
 {% set summarySocialNetwork = category.description|striptags|trim is not empty ? category.description : 'text.meta_category'|trans({'%category%': category.name, '%site%': config('site-name')}) %}
 
-{# Editor-only: the page leads to the category's own edit screen, its text to the very field it is printed from, and each card to the product it stands for - the same hover button UiBundle draws over a block, mounted here as the shop's index does #}
+{# Editor-only: page leads to category edit, its text to its field and each card to its product, with UiBundle's hover button #}
 {% set canEdit = is_granted(config('site-role-editor')) %}
 {% set editUrl = canEdit ? shop_product_category_edit_url(category) : null %}
 
-{# The page's own fragments, one entry per category, language, day and reader - an editor's carry the edit urls, and the day brings in a product coming out on a date no save marks. Emptied by a product or a category saved (see ShopCacheInvalidationListener) #}
+{# Category fragments keyed by category, language, day and reader, the day bringing in dated products; emptied when a product or category is saved #}
 {% set categoryKey = 'shop_category_' ~ category.id ~ '_' ~ app.request.locale ~ '_' ~ 'now'|date('Ymd') ~ (canEdit ? '_editor' : '') %}
 {% set categoryTags = ['shop_products', 'shop_categories'] %}
 
 {% block content %}
     <div data-controller="basket{{ canEdit ? ' blockEditOverlay' : '' }}" class="shop"{% if editUrl %} data-edit-label="{{ 'label.edit'|trans({}, 'ui') }}" data-block-edit-url="{{ editUrl }}"{% endif %}>
-        {# The page measure, stated on what the category writes itself: the layout no longer wraps the whole content, so the blocks composed below run bare and keep the single gutter each of them already carries (see @c975LShop/layout.html.twig) #}
+        {# Page measure stated on the category's own content, as the layout no longer wraps it and blocks below keep their own gutter #}
         <div class="section-wrap">
             <twig:c975LShop:Shop:TestMode/>
             {% cache categoryKey ~ '_breadcrumb' tags(categoryTags) %}
@@ -35,7 +35,7 @@
         {{ render_owned_blocks(category) }}
 
         <div class="section-wrap">
-            {# The same two controls as the shop's index, in the same order and with no folded panel: a category page narrows by nothing else, and two controls do not need to be put away. The selector is handed the category being read, so it shows where the visitor is rather than "the whole shop" #}
+            {# Same two controls as the shop index, unfolded since a category page narrows by nothing else; the selector shows the current category #}
             {% cache categoryKey ~ '_listing' tags(categoryTags) %}
                 <twig:c975LShop:Product:Search categorySlug="{{ category.slug }}"/>
                 <div class="shop-filters">
@@ -48,7 +48,7 @@
         </div>
     </div>
 
-    {# The products filed under this category, as the list a search engine reads them through - the same summary form as the shop's index, on one page and so numbered from one. Captured rather than set, so the payload keeps the function's own is_safe marking and prints without "raw" - the builder already escaped every character that could close the tag #}
+    {# Category products as a search engine list, numbered from one; captured, not set, so it keeps is_safe and prints without "raw" #}
     {% cache categoryKey ~ '_jsonld' tags(categoryTags) %}
         {% set productsJsonLd %}{{ shop_products_json_ld(shop_category_products(category)) }}{% endset %}
         {% if productsJsonLd is not empty %}

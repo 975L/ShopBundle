@@ -22,7 +22,7 @@ use c975L\UiBundle\Service\BlockFixtureMediaAttacher;
 use Symfony\Contracts\Translation\TranslatorInterface;
 use Twig\Environment;
 
-// Shows this bundle's nine block kinds in a block showcase (see UiBundle's GalleryShowcaseRegistry). None of them fits BlockFixtureProviderInterface: their templates resolve real content live via shop_block_*() (ShopBlockExtension), querying the catalog straight from the database. Rendered here instead, directly against the same components, bypassing those queries - the very split GalleryBundle makes
+// Renders the nine shop block kinds in the showcase against their components directly, bypassing the live catalog queries of ShopBlockExtension
 class ShopShowcaseProvider implements GalleryShowcaseProviderInterface
 {
     public function __construct(
@@ -85,7 +85,7 @@ class ShopShowcaseProvider implements GalleryShowcaseProviderInterface
                 'kind' => 'shop_product_items',
                 'variants' => ['' => $this->render('@c975LShop/components/Product/Items.html.twig', ['items' => $this->items($images)])],
             ],
-            // Real Media entities rather than the plain arrays above: UiBundle's slider reads its images with vich_uploader_asset(), which needs the entity BlockFixtureMediaAttacher builds from a placeholder path - the very reuse its placeholderImagesFor() and nextPlaceholderImage() are public for
+            // Real Media entities, since UiBundle's slider uses vich_uploader_asset(), built by BlockFixtureMediaAttacher from placeholder paths
             $this->label('label.block_product_slider') => [
                 'description' => $this->label('label.block_product_slider_description'),
                 'kind' => 'shop_product_slider',
@@ -100,7 +100,7 @@ class ShopShowcaseProvider implements GalleryShowcaseProviderInterface
         ];
     }
 
-    // Stand-ins are real Product entities, never persisted: the components resolve their badge, price and formats through shop_product_state(), typed on Product, where an array only gets as far as a TypeError. Carrying no id costs nothing here - shop_product_edit_url() answers null on an in-memory one, the cards keep their own path, and the one thing filed under an id, the favorite heart, is left out of a card standing for no stored product (see Product.html.twig)
+    // Unpersisted Product entities as stand-ins, since shop_product_state() is typed on Product; having no id, the favorite heart is left out
     /**
      * @param list<string> $images
      *
@@ -164,7 +164,7 @@ class ShopShowcaseProvider implements GalleryShowcaseProviderInterface
         return array_values(array_map(fn (array $spec): ProductItem => $this->item($spec, $image), $specs));
     }
 
-    // A file name and nothing else tells a downloaded item from a posted one, the same way getItemFormat() reads it. The stock is left unlimited on purpose: the column defaults to 0, which is what an item withdrawn from sale says, and every button of the showcase would render disabled
+    // A file name tells a downloaded item from a posted one; stock is unlimited as the default 0 would disable every showcase button
     /**
      * @param array<string, mixed> $spec
      */
@@ -203,7 +203,7 @@ class ShopShowcaseProvider implements GalleryShowcaseProviderInterface
         return $media;
     }
 
-    // The photographs of one single product, which is what a product slider leafs through - the generic pool only shows unrelated landscapes side by side, saying nothing about the block. Keyed "shop/<slug>" by the site, exactly as the demo dataset reads them (see ShopDemoFixtureProvider), and falling back on that pool for a site declaring none rather than previewing an empty slider
+    // Pictures of one product for the slider, keyed "shop/<slug>" as in ShopDemoFixtureProvider, falling back to the generic pool
     /**
      * @return list<Media>
      */

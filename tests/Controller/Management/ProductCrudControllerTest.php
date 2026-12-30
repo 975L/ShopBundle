@@ -62,7 +62,7 @@ use Symfony\Component\Security\Csrf\CsrfTokenManagerInterface;
 use Symfony\Component\Translation\TranslatableMessage;
 use Symfony\Contracts\Translation\TranslatorInterface;
 
-// Guards the ordering the products index persists when a row is dropped (see UiBundle's ea-index-sort.js), and what a permanently deleted product leaves behind at its old url. The drag itself is a browser gesture, so what is locked here is what the payload it POSTs turns into.
+// Guards the index row ordering persisted on drag and the leftovers of permanently deleted products
 class ProductCrudControllerTest extends TestCase
 {
     private function createController(?RedirectRepository $redirectRepository = null, ?ContentLocaleScreen $contentLocaleScreen = null, ?ShopTranslator $shopTranslator = null, ?RequestStack $requestStack = null): ProductCrudController
@@ -305,7 +305,7 @@ class ProductCrudControllerTest extends TestCase
         $this->assertSame([], $persisted);
     }
 
-    // Deleting a product from the bin, which is what its batch action does, removes it for good and leaves a 410 at its url - the message for the whole selection is TrashBatchDeleteTrait's, said once rather than per row
+    // Batch deletion from the bin removes products for good with a 410, the selection message coming from TrashBatchDeleteTrait
     public function testDeletingATrashedProductFromTheBinRemovesItForGood(): void
     {
         $persisted = [];
@@ -321,8 +321,7 @@ class ProductCrudControllerTest extends TestCase
         $this->assertSame([], $session->getFlashBag()->peek('success'));
     }
 
-    // The settings the controller reads, the admin role among them - a role left null would not even build the screen
-    // The entity the catalogue's index is built for, typed as the untyped controller receives it
+    // Settings the controller reads, admin role included, plus the entity the index is built for, typed as received
     private function productEntityDto(): EntityDto
     {
         return new EntityDto(Product::class, new ClassMetadata(Product::class));

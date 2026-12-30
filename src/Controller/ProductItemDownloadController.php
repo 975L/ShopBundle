@@ -39,13 +39,13 @@ class ProductItemDownloadController extends AbstractController
     )]
     public function download(ProductItemDownload $productItemDownload)
     {
-        // An expired link, one whose file the shop has since removed, or one of an order refunded since, gets the page saying so rather than a download recorded against nothing - what the customer area hands out read the same way (see PaymentBundle's isSettled())
+        // Expired, removed or refunded download links get a page saying so rather than recording a download
         $basket = $this->basketRepository->find($productItemDownload->getBasketId());
         $filePath = true === $basket?->getStatus()->isSettled()
             ? $this->productItemDownloadService->resolveFilePath($productItemDownload)
             : null;
 
-        // A product for adults waits behind the age gate, its link left unspent until the age verification found the visitor of age: the page reloads once they are, and the same link then serves the file - a dead link is said so without asking for a verification first
+        // Adult products wait behind the age gate without spending the link, dead links reported without asking for age
         if (null !== $filePath) {
             $age = $this->productItemRepository->find((int) $productItemDownload->getProductItemId())?->getProduct()?->getAge();
             if ($this->ageVerifier->isGateClosed($age)) {

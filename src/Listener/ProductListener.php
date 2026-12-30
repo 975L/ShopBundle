@@ -55,7 +55,7 @@ class ProductListener
         $this->stampUser($entity, true);
     }
 
-    // Read as a scalar off the whole table: findAll() only returns what the public may see now that a product can be hidden, and a new one placed after those alone would collide with a hidden one sitting further down
+    // Highest position read over the whole table since findAll() omits hidden products which would collide
     private function placeLast(Product $entity): void
     {
         if (null === $entity->getPosition()) {

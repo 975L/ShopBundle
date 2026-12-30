@@ -18,7 +18,7 @@ use Symfony\Bundle\SecurityBundle\Security;
 use Symfony\Component\String\Slugger\SluggerInterface;
 use Symfony\Component\Validator\Validator\ValidatorInterface;
 
-// What every shop tool checks before answering or writing: the account manages the catalog, as on the back office, a row is refused as its form would refuse it, and a slug typed is made one as the slug field makes it
+// Shared shop tool checks: the account manages the catalog, rows are refused as their form would, and typed slugs are slugified as the field does
 class ShopMcpAccess
 {
     public function __construct(

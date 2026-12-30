@@ -17,19 +17,19 @@
 {# The three sections a block of this bundle can take over: placed on the sheet, the block is where the editor put it, and the hardcoded section below steps aside rather than showing it twice #}
 {% set sheetKinds = sheetData.sheetKinds %}
 
-{# Editor-only: the sheet leads to the product's own edit screen, and each of the sections below to the very field it is printed from - the blocks composed on it carry their own row's url already, UiBundle resolving it through ShopBlockEditUrlProvider. The hover button being the one of UiBundle, its controller is mounted on the sheet rather than left to the Blocks component, which a product without any block never renders #}
+{# Editor-only: sheet and sections lead to their edit fields, so UiBundle's hover controller is mounted here even without blocks #}
 {% set canEdit = is_granted(config('site-role-editor')) %}
 {% set editUrl = canEdit ? shop_product_edit_url(product) : null %}
 
 {# Read once and used twice: the widget below and the graph at the bottom of the page have to agree, a rich result showing stars nobody can find on the sheet being worse than none #}
 {% set showsRating = config('shop-rating')|to_bool %}
 
-{# The fragments below, one entry per product, language and reader - an editor's carry the edit urls. "shop_products" is emptied by a product, an item (its stock and prices), a media or an affinity saved, "shop_categories" by a category or a product, the categories listed being those holding one on sale (see ShopCacheInvalidationListener) #}
+{# Fragments per product, language and reader; "shop_products" emptied by product, item, media or affinity saves, "shop_categories" by category or product #}
 {% set sheetKey = 'shop_product_' ~ product.id ~ '_' ~ app.request.locale ~ (canEdit ? '_editor' : '') %}
 {% set sheetTags = ['shop_products', 'shop_categories'] %}
 
 {% block content %}
-    {# The page measure, stated once around the whole sheet: the layout no longer wraps a page's content (see @c975LShop/layout.html.twig). The blocks composed on the sheet stay where the editor put them, inside the column below, so they are wrapped here rather than run bare as an index's are #}
+    {# Page measure around the whole sheet, since the layout no longer wraps content and blocks stay inside the column #}
     <div class="section-wrap">
         {# An editor reading a hidden product before it is shown (see ProductController::preview()) - the sheet is otherwise the public one, so it says which of the two this is #}
         {% if isPreview|default(false) and product.hidden %}
@@ -42,10 +42,10 @@
                 <twig:c975LShop:Shop:Breadcrumb subject="{{ product }}"/>
             {% endcache %}
 
-            {# Above what the visitor decides on, for a product declaring an age the sheet otherwise only publishes as a schema.org audience. The sentence itself is the site's, written once for the whole of it (config "site-age-warning"). The fragment carries the guards, so a product declaring no age, and a site leaving the setting empty, render nothing here #}
+            {# Age warning for products declaring an age, with the site's "site-age-warning" sentence; the fragment renders nothing otherwise #}
             <twig:c975LUi:Alert:AgeWarning age="{{ product.age }}"/>
 
-            {# Said before the visitor fills the basket: a product for adults is paid for once their age is verified, which the checkout asks (see PaymentBundle's BasketController). Outside every cached fragment, nothing said to a visitor already verified #}
+            {# Adult products require age verification at checkout; said before basket filling, outside cached fragments, nothing for verified visitors #}
             {% if age_gate_closed(product.age) %}
                 <twig:c975LUi:Alert:Alert type="info">{{ 'label.age_verification_required'|trans({}, 'shop') }}</twig:c975LUi:Alert:Alert>
             {% endif %}
@@ -65,11 +65,11 @@
                     {% cache sheetKey ~ '_categories' tags(sheetTags) %}
                         <twig:c975LShop:Product:Categories categories="{{ product.categories }}"/>
                     {% endcache %}
-                    {# Between the categories and the description, where a sheet is read from the top: what others thought comes before what the shop says about it, and putting the product aside is what a visitor not buying today came to do. The two on one centred row rather than the heart laid over the picture as a card does it: the gallery is only written when the product carries medias and no slider block took it over, so a heart placed on it would be gone from the sheets that have neither #}
+                    {# Opinions and favorite heart between categories and description, in one row, since the heart on the gallery would vanish without medias #}
                     {% set showsFavorite = config('shop-favorites')|to_bool %}
                     {% if showsRating or showsFavorite %}
                         <div class="product-sheet-actions">
-                            {# Off unless the site turned it on, an update having no business making every sheet ask for a vote - the icon and the scale are UiBundle's own settings. The average only, the voter's own score being read from the browser - emptied by any vote on this product #}
+                            {# Rating off unless the site enables it; average only (own score read by browser), emptied by any vote on this product #}
                             {% if showsRating %}
                                 {% cache sheetKey ~ '_rating' tags([ui_rating_cache_tag('shop_product', product.id)]) %}
                                     <twig:c975LUi:Rating:Rating ownerType="shop_product" ownerId="{{ product.id }}"/>
@@ -89,7 +89,7 @@
                     {# What a provider adds to this product right after its description (see UiBundle's PageSectionProviderInterface, page "shop_product") #}
                     {{ ui_page_sections('shop_product', product, 'description') }}
 
-                    {# What the sheet says around its items - composed in the back-office, nothing to add here when the product has no block. The whole run as one entry, emptied by UiBundle's OwnedBlocksCacheListener when a block is added, removed or moved #}
+                    {# Composed blocks around the items, one cached entry emptied by OwnedBlocksCacheListener on add, remove or move #}
                     {{ render_owned_blocks(product) }}
 
                     {% if 'shop_product_items' not in sheetKinds %}
@@ -110,7 +110,7 @@
                 </div>
             </div>
 
-            {# What buyers wrote about this product, before the recommendations: those send the reader to something else, where the reviews still speak of the sheet being read. Nothing at all until the site turns "ui-enable-reviews" on: the function answers an empty string and the section is not drawn. Held in the very cache the sheet's blocks are held in, tagged to be cleared as soon as a review is published - nothing in it belongs to a visitor (see ReviewRuntime::section()) #}
+            {# Reviews before recommendations, empty unless "ui-enable-reviews"; cached with the sheet blocks and cleared when a review is published #}
             {{ ui_reviews_section('shop_product', product.id) }}
             {# The discreet "report a problem" fold, drawn live and only where the site, the products and this one are open to reports (see UiBundle's ReportPolicy) #}
             {{ ui_report('shop_product', product.id) }}
@@ -131,7 +131,7 @@
         </div>
     </div>
 
-    {# The product's structured data, built by ProductSnippetBuilder from the very fields displayed above - the only "offers" node of the ecosystem, see BookSnippetBuilder. Captured rather than set, so the payload keeps the function's own is_safe marking and prints without "raw" - the builder already escaped every character that could close the tag. Its offers read the items and its aggregateRating the votes, hence both tags; the day in the key for the availability #}
+    {# Product JSON-LD from ProductSnippetBuilder, captured to stay is_safe; tagged for items and votes, with the day in the key for availability #}
     {% cache sheetKey ~ '_jsonld_' ~ 'now'|date('Ymd') tags([...sheetTags, ui_rating_cache_tag('shop_product', product.id)]) %}
         {% do shop_translate(product.items) %}
         {% set jsonLd %}{{ product_json_ld(product, ogImage|default(null), url('product_display', {'slug': product.slug}), showsRating) }}{% endset %}

@@ -22,7 +22,7 @@ use c975L\UiBundle\Entity\Block;
 use c975L\UiBundle\Service\BlockFocusUrl;
 use EasyCorp\Bundle\EasyAdminBundle\Router\AdminUrlGeneratorInterface;
 
-// Resolves, for UiBundle's front-end "Edit this block" hover button, the EasyAdmin edit URL of whatever owns a given Block - a product sheet, a category page or the shop's index, which then all behave as a page's blocks do in SiteBundle. Discovered on its interface alone, no tag needed (see UiBundle's BlockEditUrlProviderPass)
+// Resolves the EasyAdmin edit URL of a Block's owner (product, category, shop index) for UiBundle's "Edit this block" button, found by interface alone
 class ShopBlockEditUrlProvider implements BlockEditUrlProviderInterface
 {
     public function __construct(

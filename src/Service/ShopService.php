@@ -22,7 +22,7 @@ class ShopService implements ShopServiceInterface
     // The kinds the format filter narrows on - the very three ProductStateService resolves, minus the "label." its own keys carry
     private const array FORMATS = ['physical', 'digital', 'service'];
 
-    // How many bands the price filter offers. They are cut from the catalogue's own prices rather than from figures written here, which would suit one shop and no other - from the highest "from" price, the very one matchesPrice() compares a band against
+    // Number of price filter bands, cut from the highest "from" price of the catalogue, the one matchesPrice() compares against
     private const int PRICE_BRACKETS = 4;
 
     private const int PER_PAGE = 12;
@@ -114,7 +114,7 @@ class ShopService implements ShopServiceInterface
         return \count($this->productRepository->findListedCategories());
     }
 
-    // Narrows the listing on what the filter row asks. All three read the items, which no WHERE can reach without collapsing the rows the joined medias and items spread a product over, so they are applied here as the price ordering already is
+    // Applies the filter row on items in PHP, as no WHERE can reach them without collapsing the joined rows, like price ordering
     private function filter(array $products, array $filters): array
     {
         if (null === $filters['price'] && null === $filters['format'] && null === $filters['stock']) {

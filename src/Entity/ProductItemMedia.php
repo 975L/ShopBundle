@@ -25,7 +25,7 @@ class ProductItemMedia extends Media implements VichImageResizableInterface, Vic
     #[Vich\UploadableField(mapping: 'block_media', fileNameProperty: 'name', size: 'size')]
     protected ?File $file = null;
 
-    // The item this media belongs to: a collection holding one at most, the unique column of ProductItem::$media seeing to it, because an inverse one-to-one cannot be lazy and would cost a query for every media hydrated - read through getProductItem()
+    // Media's item, a collection of at most one since an inverse one-to-one cannot be lazy, via getProductItem()
     /** @var Collection<int, ProductItem> */
     #[ORM\OneToMany(targetEntity: ProductItem::class, mappedBy: 'media', cascade: ['persist', 'remove'])]
     private Collection $productItems;

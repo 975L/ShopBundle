@@ -30,12 +30,12 @@ use Symfony\Component\DependencyInjection\Attribute\Autowire;
 use Symfony\Component\Filesystem\Filesystem;
 use Vich\UploaderBundle\FileAbstraction\ReplacingFile;
 
-// Imports a "shop_product" content export (see ProductExportProvider), products matched by slug and items by slug within their product, never by id, dev and prod ids never matching - an item or a file the archive doesn't carry is left where it is rather than deleted, being what a customer has paid for, where a product's pictures are mirrored
+// Imports "shop_product" by slugs, never ids, keeping absent items and files customers paid for, mirroring pictures
 class ProductImportProvider implements ImportProviderInterface
 {
     public const string KIND = 'shop_product';
 
-    // Where this bundle's uploads live, under public/ for the pictures and under private/ for the paid files (see ProductMedia/ProductItemFile::getVichMediaPath) - the one prefix an archived name is honoured under
+    // Upload folders under public/ and private/, the only prefix an archived name is honoured under
     private const string MEDIA_DIRECTORY = 'medias/shop/';
 
     private readonly Filesystem $filesystem;
@@ -89,7 +89,7 @@ class ProductImportProvider implements ImportProviderInterface
     }
 
     // Everything one sheet of the archive says about its product, each collection replaced whole
-    // @param array<string, \c975L\ShopBundle\Entity\ProductCategory> $categories
+    /** @param array<string, ProductCategory> $categories */
     private function writeProduct(Product $product, array $item, ?string $filesDir, array &$categories): void
     {
         $this->fillProduct($product, $item);
@@ -128,8 +128,7 @@ class ProductImportProvider implements ImportProviderInterface
             ->setGiftCardScratch($item['giftCardScratch'] ?? true);
     }
 
-    // Template first, hidden second, trashed third: a template and a trashed product are both kept hidden (see Product::setTemplate and Product::setIsDeleted), and a template turned back into a product must be one before its switch is read
-    // An archive written before the switch was turned round carries "isPublished" instead, and is read the same way rather than landing every product in the catalogue
+    // Applies template, then hidden, then trashed, reading old "isPublished" archives the same way
     private function fillProductPublication(Product $product, array $item): void
     {
         $product
@@ -138,7 +137,8 @@ class ProductImportProvider implements ImportProviderInterface
             ->setIsDeleted($item['isDeleted'] ?? false);
     }
 
-    // The link table is written from the product's side, so the whole set is replaced - a category the archive names and this environment doesn't hold yet is created on the fly, exactly as CollectionItemImportProvider creates a collection it is handed
+    // Replaces the whole category link set, creating unknown categories on the fly
+    /** @param array<string, ProductCategory> $categories */
     private function replaceCategories(Product $product, array $categoriesData, array &$categories): void
     {
         foreach ($product->getCategories()->toArray() as $existingCategory) {
@@ -150,6 +150,11 @@ class ProductImportProvider implements ImportProviderInterface
         }
     }
 
+    // The category a slug names, read once per import and created when unknown
+    /**
+     * @param array{slug: string, name?: string|null} $categoryData
+     * @param array<string, ProductCategory>          $categories
+     */
     private function resolveCategory(array $categoryData, array &$categories): ProductCategory
     {
         $slug = $categoryData['slug'];
@@ -159,7 +164,7 @@ class ProductImportProvider implements ImportProviderInterface
 
         $category = $this->productCategoryRepository->findOneBySlug($slug);
         if (null === $category) {
-            // Named after the archive, and after its own slug for an archive that carries no name - the category section of the same manifest writes the real one over it whichever order the two were imported in (see ProductCategoryImportProvider)
+            // Name from the archive or slug, the category section overwriting with the real one in either order
             $category = new ProductCategory()
                 ->setSlug($slug)
                 ->setName($categoryData['name'] ?? $slug);
@@ -169,7 +174,7 @@ class ProductImportProvider implements ImportProviderInterface
         return $categories[$slug] = $category;
     }
 
-    // Existing Blocks have no natural key to match the imported ones against, so the whole collection is replaced - BlockRemovalListener removes the orphaned rows (and their Medias) on flush, same as PageImportProvider
+    // Blocks have no natural key, so the collection is replaced, BlockRemovalListener removing orphans on flush
     private function replaceBlocks(Product $product, array $blocksData, ?string $filesDir): void
     {
         foreach ($product->getBlocks()->toArray() as $existingBlock) {
@@ -181,7 +186,7 @@ class ProductImportProvider implements ImportProviderInterface
         }
     }
 
-    // The product's own pictures, matched by the name they are served under: what the archive doesn't carry is dropped (orphanRemoval takes the row, Vich the file), a picture being the one thing here an admin puts back in a drag
+    // Product pictures mirrored by served name, absent ones dropped since admins can re-add them easily
     private function importMedias(Product $product, array $mediasData, ?string $filesDir): void
     {
         $existing = [];
@@ -243,7 +248,7 @@ class ProductImportProvider implements ImportProviderInterface
         $this->fillItemPricing($item, $itemData);
         $this->fillItemStock($item, $itemData);
 
-        // An archive written before the column existed carries items that were all on sale, which is what they come back as - and one written before the switch was turned round carries "isPublished", read the same way
+        // Old archives without the column import items as on sale, and "isPublished" is read the same way
         $item->setHidden($itemData['hidden'] ?? !($itemData['isPublished'] ?? true));
     }
 
@@ -279,7 +284,7 @@ class ProductImportProvider implements ImportProviderInterface
             ->setOrderedQuantity($itemData['orderedQuantity'] ?? null);
     }
 
-    // The item's picture and the file it is bought for, each written only when the archive carries one: a placeholder holding nothing (see ProductItemListener::prePersist) must not erase what this environment already serves
+    // Item picture and file written only when archived, so empty placeholders never erase existing ones
     private function importItemMedia(ProductItem $item, array $itemData, ?string $filesDir): void
     {
         $mediaData = $itemData['media'] ?? null;
@@ -316,7 +321,7 @@ class ProductImportProvider implements ImportProviderInterface
         }
     }
 
-    // The two ways of putting a media's file back, decided by whether the archive names it - named, it is laid straight back under that name, Vich never seeing one, which keeps the image urls and spares the resizing; unnamed, Vich stores and names it anew, on the ReplacingFile technique a plain File would leave silently ignored. The manifest is untrusted: its path goes through ArchivePath, anything outside the extracted folder being ignored, and the archive's copy is left where it is, Vich removing nothing on success or on error
+    // Puts a media's file back under its archived name if named, else Vich renames it anew; the manifest path is untrusted and goes through ArchivePath
     private function attachFile(Media $media, array $mediaData, ?string $filesDir, string $root): void
     {
         if (null === $filesDir) {
@@ -346,7 +351,7 @@ class ProductImportProvider implements ImportProviderInterface
             ->setUpdatedAt(isset($mediaData['updatedAt']) ? new \DateTimeImmutable($mediaData['updatedAt']) : new \DateTimeImmutable());
     }
 
-    // Whether the archived name can be written as is - the column is unique site-wide, so a name another media already holds (a product resliced under a different slug, an archive imported twice over a renamed catalogue) falls back on Vich naming the file itself rather than failing the whole import on a constraint
+    // Writes the archived name as is unless another media holds it, the column being unique site-wide, then Vich names the file instead of failing the import
     private function isNameFree(string $name, Media $media): bool
     {
         if ($name === $media->getName()) {
@@ -356,7 +361,7 @@ class ProductImportProvider implements ImportProviderInterface
         return null === $this->mediaRepository->findOneBy(['name' => $name]);
     }
 
-    // The name an archive says a file was served under, or null for anything this bundle would refuse to write. What comes out of an archive is a path an admin uploaded, so it is only honoured under this bundle's own media directory, and only as a plain relative name: a "../" or an absolute path would have an import lay files anywhere the process can write, and a null byte would have PHP stop reading the name where C does
+    // Accepts only a plain relative name under this bundle's media directory, null otherwise, so an archive can write nowhere else
     private function archivedName(?string $name, string $root): ?string
     {
         if (null === $name || !str_starts_with($name, self::MEDIA_DIRECTORY) || str_contains($name, "\0") || \in_array('..', explode('/', $name), true)) {
@@ -366,7 +371,7 @@ class ProductImportProvider implements ImportProviderInterface
         return $this->hasAllowedExtension($name, $root) ? $name : null;
     }
 
-    // Under public/ only what AllowedUploadExtension lets through bar SVG, never a page a browser would open on the site's origin nor a script a server would run; under private/, which neither ever reads, any plain extension a paid file carries - the same rule as UiMediaNamer's
+    // Under public/ only AllowedUploadExtension types bar SVG, never a page or script; under private/ any plain extension, same rule as UiMediaNamer
     private function hasAllowedExtension(string $name, string $root): bool
     {
         $extension = strtolower(pathinfo($name, \PATHINFO_EXTENSION));
@@ -378,7 +383,7 @@ class ProductImportProvider implements ImportProviderInterface
         return 1 === preg_match('/^[a-z0-9]{1,10}$/', $extension);
     }
 
-    // A product's pictures are what its upload field accepts (ProductItemMediaType::IMAGE_TYPES), read off the bytes rather than the name: never an SVG, which runs its scripts on the site's origin when opened directly, nor a page dressed as a picture
+    // Product pictures are limited to ProductItemMediaType::IMAGE_TYPES, read off the bytes: never an SVG, which runs scripts on the site's origin, nor a disguised page
     private function isPicture(string $path): bool
     {
         return \in_array(mime_content_type($path), ProductItemMediaType::IMAGE_TYPES, true);

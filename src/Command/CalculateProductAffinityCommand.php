@@ -83,8 +83,7 @@ class CalculateProductAffinityCommand extends Command
         return Command::SUCCESS;
     }
 
-    // Analyze baskets and extract product pairs, along with how many orders each product took part in
-    // @return array{0: array<string, array{product1: mixed, product2: mixed, count: int}>, 1: array<mixed, int>}
+    // Extracts product pairs and order counts per product, returns array{0: pairs of product1, product2, count, 1: counts}
     private function analyseBaskets(array $baskets): array
     {
         $productPairs = [];
@@ -180,8 +179,7 @@ class CalculateProductAffinityCommand extends Command
 
     private function getProductIdsFromBasket($basket): array
     {
-        // Only get 'product' items, NOT 'crowdfunding', 'lottery', etc.
-        // The line's key is the ProductItem id, which is all this reads of the basket
+        // Only get 'product' items, NOT 'crowdfunding', 'lottery', etc. The line's key is the ProductItem id, which is all this reads of the basket
         $productItemIds = array_keys($basket->getItems()['product'] ?? []);
 
         if (empty($productItemIds)) {

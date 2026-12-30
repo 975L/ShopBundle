@@ -12,7 +12,7 @@ namespace c975L\ShopBundle\Tests\Template;
 
 use PHPUnit\Framework\TestCase;
 
-// A product's medias rarely carry an alternative text of their own, so the slider is told what they show: without it every gallery image publishes an empty alt. Nothing renders here, so the call is read where it is written
+// Product medias rarely have alt text, so the slider is told what they show, else images publish an empty alt
 class ProductGalleryAltTest extends TestCase
 {
     // The sheet's own gallery, written when no slider block took it over

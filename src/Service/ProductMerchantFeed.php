@@ -15,7 +15,7 @@ use c975L\ConfigBundle\Service\SiteLocales;
 use c975L\ShopBundle\Entity\Product;
 use c975L\ShopBundle\Entity\ProductItem;
 
-// The product feed Google Merchant Center fetches on schedule, in its RSS 2.0 dialect: built from the very graph ProductSnippetBuilder publishes on each sheet rather than read again from the entities, so the feed and the page can never state two prices. One feed per language the products are written in, a feed declaring a single "content language" - no translation is laid over the texts, which stay the ones the product was written with (see Product::$language)
+// Google Merchant Center RSS 2.0 feed built from ProductSnippetBuilder's graph so page and feed prices agree, one per product writing language
 class ProductMerchantFeed
 {
     public const string XML_NAMESPACE = 'http://base.google.com/ns/1.0';

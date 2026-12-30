@@ -29,7 +29,7 @@ use Symfony\Component\Filesystem\Filesystem;
 use Symfony\Component\String\Slugger\SluggerInterface;
 use Symfony\Contracts\Translation\TranslatorInterface;
 
-// Copies a whole product - its pictures, its items with their picture and file, its categories and the blocks composing its sheet - the files copied on the disk rather than handed back to Vich, whose storage would move the original's away and re-run the resizing
+// Copies a whole product and its files on disk, not through Vich which would move and resize originals
 class ProductDuplicator
 {
     // What the columns hold, the suffix being appended within that budget rather than overflowing it
@@ -52,7 +52,7 @@ class ProductDuplicator
         $this->projectDir = (string) $parameterBag->get('kernel.project_dir');
     }
 
-    // Persists the copy and returns it, hidden and a template or a product as asked - the position, the dates and the author are left to the listeners, which fill them on the flush as they do for a product created by hand
+    // Persists the copy hidden, as template or product, listeners filling position, dates and author
     public function duplicate(Product $product, bool $template = false): Product
     {
         $suffix = ' ' . $this->translator->trans('label.copy_suffix', [], 'shop');
@@ -271,7 +271,7 @@ class ProductDuplicator
             return null;
         }
 
-        // In the original's own folder, whatever folder the entity would pick today: a namer may have put it elsewhere - a site sorting its uploads, a sandbox keeping its own apart - and the copy belongs beside it
+        // Copies beside the original file, whatever folder a namer would pick today
         $extension = strtolower(pathinfo($name, \PATHINFO_EXTENSION));
         $folder = \dirname($name);
         $copyName = ('.' !== $folder ? $folder . '/' : '') . basename($basePath) . '-' . uniqid() . ('' !== $extension ? '.' . $extension : '');

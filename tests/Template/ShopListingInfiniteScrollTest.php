@@ -12,7 +12,7 @@ namespace c975L\ShopBundle\Tests\Template;
 
 use PHPUnit\Framework\TestCase;
 
-// The listing grows through UiBundle's infiniteScroll controller, which finds the cards and the next link by those attributes alone - in the fetched page as well as in this one, where Stimulus has connected nothing. Nothing renders the templates here, so the contract is read where it is written
+// infiniteScroll finds cards and next link by these attributes alone, also in the fetched page, so the contract is read from templates
 class ShopListingInfiniteScrollTest extends TestCase
 {
     private const string INDEX = 'templates/shop/index.html.twig';

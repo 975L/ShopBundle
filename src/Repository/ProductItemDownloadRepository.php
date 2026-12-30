@@ -83,9 +83,8 @@ class ProductItemDownloadRepository extends ServiceEntityRepository
             ->execute();
     }
 
+    // Of those baskets, the ones a copy was ever made for - expiry not read, a basket whose links ran out having been delivered all the same.
     /**
-     * Of those baskets, the ones a copy was ever made for - expiry not read, a basket whose links ran out having been delivered all the same.
-     *
      * @param list<int> $basketIds
      *
      * @return list<int>

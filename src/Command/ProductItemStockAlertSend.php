@@ -24,7 +24,7 @@ use Symfony\Component\Console\Style\SymfonyStyle;
 )]
 class ProductItemStockAlertSend extends Command
 {
-    // How many alerts one run sends at most. A restocked best-seller can carry thousands of subscriptions, and sending them in one pass would hold the mailer for as long as it takes; the hourly run walks the queue instead
+    // Maximum alerts per run, since a restocked best-seller has thousands and the hourly run walks the queue
     private const int DEFAULT_LIMIT = 50;
 
     public function __construct(

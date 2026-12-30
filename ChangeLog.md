@@ -1,5 +1,13 @@
 # Changelog
 
+## v2.34.14
+
+License headers and shorter comments
+
+- Shop settings: list restricted to administrators (30/12/2026)
+- License header on every source file (30/12/2026)
+- Comments: shortened, one line each, in English (30/12/2026)
+
 ## v2.34.13
 
 CI no longer failing on an outage of Codacy

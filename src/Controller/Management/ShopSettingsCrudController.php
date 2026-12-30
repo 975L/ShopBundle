@@ -40,7 +40,7 @@ use Symfony\Component\Intl\Locales;
 
 use function Symfony\Component\Translation\t;
 
-// The shop's index composed in the back-office: one screen editing one row, which holds the blocks the index prints above its listing. There is nothing to list, so the index action never shows a table - it opens that row, creating it the first time anyone comes here
+// Single-row screen for the shop index blocks, the index action opening and creating it instead of a table
 class ShopSettingsCrudController extends AbstractCrudController
 {
     public function __construct(
@@ -99,7 +99,7 @@ class ShopSettingsCrudController extends AbstractCrudController
                 // Opt-in marker read by the block form theme, which is what puts Donovan under a plain textarea
                 ->setFormTypeOption('attr', ['data-ai-rephrase' => true]),
 
-            // Blocks: what the shop's index says above its listing, composed with UiBundle's kinds - the same collection a product sheet and a category page hold, minus the context that offers the two sheet-only kinds, which have no product to read here
+            // Shop index blocks with UiBundle kinds, excluding the two sheet-only ones which need a product
             FormField::addFieldset(t('label.blocks', [], 'shop')),
             CollectionField::new('blocks')
                 ->setLabel(t('label.blocks', [], 'shop'))
@@ -110,7 +110,7 @@ class ShopSettingsCrudController extends AbstractCrudController
                 ->allowAdd()
                 ->allowDelete()
                 ->setFormTypeOption('by_reference', false)
-                // The sortable's own attributes, plus the one the guided project points at when it walks the user down to the blocks: the entries are numbered by the collection, so no id inside is stable enough to name (see ShopGuidedProjectProvider)
+                // Sortable attributes plus the guided project's target, as collection entry ids are not stable
                 ->setFormTypeOption('row_attr', ['data-shop-settings-blocks' => '1', ...$this->blockMoveRowAttrBuilder->build(ShopBlockOwnerResolver::TYPE_SHOP, $entity instanceof ShopSettings ? $entity->getId() : null)]),
         ];
     }
@@ -127,6 +127,7 @@ class ShopSettingsCrudController extends AbstractCrudController
 
         return $actions
             ->add(Crud::PAGE_EDIT, $viewOnSiteAction)
+            ->setPermission(Action::INDEX, $role)
             ->setPermission(Action::EDIT, $role)
             ->setPermission('viewOnSite', $role)
             // A single row, created by index() and never listed: nothing to add, nothing to delete, and no detail beyond what edit already shows
@@ -152,7 +153,7 @@ class ShopSettingsCrudController extends AbstractCrudController
         return $this->contentLocaleScreen->locale($this->shopTranslator->getTranslatableLocales());
     }
 
-    // The shop's own line, holding what that language already says or the source between brackets where it says nothing yet - unmapped, what is written here belonging to the translation table and mapped back overwriting the text the shop was written in
+    // Shop intro filled with translation or bracketed source, unmapped so it never overwrites the original
     /** @return list<FieldInterface> */
     private function translationFields(string $locale): array
     {

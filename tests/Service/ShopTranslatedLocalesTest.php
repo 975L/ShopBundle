@@ -24,7 +24,7 @@ class ShopTranslatedLocalesTest extends TestCase
         $this->assertSame(['fr', 'en', 'es'], $this->locales()->forShop());
     }
 
-    // A product sheet answers in every language the site declares: "/en" is the language the shop is read in, not a claim about the row - a name still in French under an English interface is a page half translated, not another page
+    // Product sheets answer in every declared language: "/en" is the reading language, not a claim about the row
     public function testAProductSheetAnswersInEveryLanguageTheSiteDeclares(): void
     {
         $this->assertSame(['fr', 'en', 'es'], $this->locales()->forProduct(new Product()));

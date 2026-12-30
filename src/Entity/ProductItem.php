@@ -62,7 +62,7 @@ class ProductItem implements \Stringable, TranslatedRowInterface
     #[Assert\PositiveOrZero]
     private ?int $price = null;
 
-    // What the item was sold for before the current price, struck through beside it - null when it is not on offer. Read by ProductStateService, which ignores anything not above the price, so a leftover value never publishes a discount of zero or less
+    // Former price struck through, null off offer, ignored by ProductStateService unless above the price
     #[ORM\Column(nullable: true)]
     #[Assert\PositiveOrZero]
     private ?int $priceBefore = null;
@@ -85,7 +85,7 @@ class ProductItem implements \Stringable, TranslatedRowInterface
     #[Assert\Range(min: 0, max: 100)]
     private float $vat = 0;
 
-    // Three states in one column: null is an unlimited stock, a cap the orders have not reached is what is left to sell, a cap they have reached is a shortage the shop expects to end, and 0 is an item withdrawn for good. Null by default, so a shop publishing without touching the field is not read as having withdrawn everything
+    // Stock: null unlimited, unreached cap left to sell, reached cap a temporary shortage, 0 withdrawn
     #[ORM\Column(nullable: true, type: 'smallint')]
     #[Assert\Range(min: 0, max: 32767)]
     private ?int $limitedQuantity = null;
@@ -98,7 +98,7 @@ class ProductItem implements \Stringable, TranslatedRowInterface
     #[ORM\Column(nullable: true)]
     private ?bool $service = null;
 
-    // Whether the item is set aside, one hidden keeping its file and its stock rather than being deleted - no recycle bin beside it, unlike Product: what has no url of its own has no address to answer 410 for
+    // Hides an item, keeping file and stock, with no recycle bin since it has no url to answer 410
     #[ORM\Column(type: Types::BOOLEAN, options: ['default' => false])]
     private bool $hidden = false;
 
@@ -116,7 +116,7 @@ class ProductItem implements \Stringable, TranslatedRowInterface
     #[Assert\Length(max: 16)]
     private ?string $itemCondition = null;
 
-    // What the item weighs once packed, in grams, whole - as prices are held in cents, a tenth of a gram changing no tariff. Null on anything not weighed, which the basket adds up as nothing rather than as zero: half a catalogue weighed would price a parcel as if the rest of it were feathers. Read by PaymentBundle through WeighableBasketItemProviderInterface, the tariff grid and the zones being its business, not this catalogue's
+    // Packed weight in whole grams, null adding nothing, read by PaymentBundle via WeighableBasketItemProviderInterface
     #[ORM\Column(nullable: true)]
     #[Assert\PositiveOrZero]
     private ?int $weight = null;
@@ -135,7 +135,7 @@ class ProductItem implements \Stringable, TranslatedRowInterface
     #[ORM\JoinColumn(nullable: true)]
     private ?Product $product = null;
 
-    // What this row says in the language being rendered, laid over the texts below and stored nowhere on the row: unmapped on purpose, Doctrine computing its changeset from the mapped properties and never from these getters, so a screen rendered in English cannot write English over the text the row was written in (see ShopTranslator, the only thing that sets it)
+    // Unmapped translation laid over texts at render so a translated screen cannot save it over the original
     /** @var array<string, string|null>|null */
     private ?array $translated = null;
 
@@ -433,14 +433,14 @@ class ProductItem implements \Stringable, TranslatedRowInterface
         return null !== $this->giftCardValue && $this->giftCardValue > 0;
     }
 
-    // Lays what a language says over the texts this row was written with, for the render being built and no longer than that - only ShopTranslator calls it, and only on the front, a form screen having to go on reading the row
+    // Lays translated texts over written ones for one front render, only ShopTranslator calling it
     /** @param array<string, string|null> $values field => value */
     public function setTranslated(array $values): void
     {
         $this->translated = $values;
     }
 
-    // The text the row itself carries, whatever language is being rendered - what a language screen offers as the thing to translate, and what tells an untouched field from a written one (see ShopTranslator)
+    // The row's own text whatever the language, offered for translation and used to detect untouched fields
     public function getUntranslated(string $field): ?string
     {
         return match ($field) {

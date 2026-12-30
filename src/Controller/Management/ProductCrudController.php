@@ -93,7 +93,7 @@ class ProductCrudController extends AbstractCrudController
 
     private const string TABLE = 'shop_product';
 
-    // The row actions are links like every other one of the index, so their token rides in the url rather than in a form - a GET an <img> on a third-party page would otherwise fire on a logged-in admin (same pattern as SiteBundle's own trash actions)
+    // Row action links carry the token in the url, else an <img> on another site could fire them for a logged admin
     public const string DUPLICATE_CSRF_TOKEN = 'shop_product_duplicate';
     public const string RESTORE_CSRF_TOKEN = 'shop_product_restore';
     public const string DELETE_PERMANENTLY_CSRF_TOKEN = 'shop_product_delete_permanently';
@@ -149,7 +149,7 @@ class ProductCrudController extends AbstractCrudController
 
     public function configureFields(string $pageName): iterable
     {
-        // The very same edit screen, opened on another language: what that language says of this row, and nothing else. A price, a stock, a slug and a reference are the same in every language and are written on the screen the row was written on (see ContentLocaleScreen)
+        // Edit screen in another language holds only translatable text, shared values staying on the writing screen
         $contentLocale = Crud::PAGE_EDIT === $pageName ? $this->contentLocale() : null;
         if (null !== $contentLocale) {
             return $this->translationFields($contentLocale);
@@ -177,7 +177,7 @@ class ProductCrudController extends AbstractCrudController
     // The "hidden" switch, taken off where it would say nothing
     private function hiddenField(mixed $entity): BooleanField
     {
-        // Trashed products and templates are hidden by definition (see Product::setIsDeleted() and Product::setTemplate()), so the column would hold "yes" for every row of those views - taken off rather than left there saying nothing, and off a template's form, where it would change nothing
+        // Hidden column removed for trashed and template views and template forms, where it says or changes nothing
         $hiddenField = BooleanField::new('hidden')
             ->setLabel(t('label.hidden', [], 'shop'))
             ->setHelp(t('text.hidden', [], 'shop'));
@@ -254,7 +254,7 @@ class ProductCrudController extends AbstractCrudController
         ];
     }
 
-    // The card this product sells, if it sells one: what is printed on it beside the amount its items carry (see ProductItem::$giftCardValue). Left alone on an ordinary product, whose sheet the fieldset simply says nothing about
+    // Gift card settings of the product (printed text beside ProductItem::$giftCardValue), ignored on ordinary products
     private function giftCardFields(): array
     {
         return [
@@ -295,7 +295,7 @@ class ProductCrudController extends AbstractCrudController
                 ->setLabel(t('label.items', [], 'shop'))
                 ->hideOnIndex()
                 ->setEntryType(ProductItemType::class)
-                // What the guided projects point at when they walk the user down to the prices: the entries themselves are numbered by the collection, so no id inside is stable enough to name (see ShopGuidedProjectProvider)
+                // Target for guided projects walking to prices, as collection entry ids are not stable (ShopGuidedProjectProvider)
                 ->setFormTypeOption('row_attr', ['data-shop-product-items' => '1']),
 
             // Blocks: what the product sheet says around its items, composed with UiBundle's kinds
@@ -310,7 +310,7 @@ class ProductCrudController extends AbstractCrudController
                 ->allowAdd()
                 ->allowDelete()
                 ->setFormTypeOption('by_reference', false)
-                // The context the two sheet-only kinds declare (see config/services.yaml): it adds them to the picker here, and keeps them out of every other blocks collection of the site, where they would have no product to read
+                // Context declared by the two sheet-only kinds (config/services.yaml), offering them only here
                 ->setFormTypeOption('entry_options.context', 'shop_product')
                 ->setFormTypeOption('row_attr', $this->blockMoveRowAttrBuilder->build(ShopBlockOwnerResolver::TYPE_PRODUCT, $entity instanceof Product ? $entity->getId() : null)),
         ];
@@ -320,7 +320,7 @@ class ProductCrudController extends AbstractCrudController
     {
         $role = $this->configService->get('site-role-admin');
 
-        // Same "export selection" as SiteBundle's PageCrudController::exportSelection() - the archive that carries a product whole (its pictures, its items and their files, its blocks and its categories) and can be uploaded back elsewhere, where the export group dumps the raw table
+        // Like PageCrudController::exportSelection(), a re-uploadable archive of whole products, unlike the raw table dump
         $actions->add(Crud::PAGE_INDEX, Action::new('exportSelection', t('action.export_selection', [], 'shop'), 'fa fa-file-export')
             ->createAsBatchAction()
             ->linkToCrudAction('exportSelection'));
@@ -335,11 +335,11 @@ class ProductCrudController extends AbstractCrudController
         $this->labelProductActions($actions);
         $this->restrictProductActions($actions, $role);
 
-        // The batch "Delete" runs deleteEntity() below, which trashes from the catalogue and removes for good from the bin - worded for each, EasyAdmin's own "Delete" saying neither. The bin posts its batch with "trash=1", which deleteEntity() and TrashBatchDeleteTrait decide on
+        // Batch delete trashes or removes from the bin, labelled for each, the bin posting "trash=1"
         return EasyAdminActionHelper::trashBatchDelete($actions, $this->isTrash(), $this->adminUrlGenerator);
     }
 
-    // The catalogue leaves the site as a flat table dump (see ConfigBundle's TableExporter), the same way the baskets and the payments do: a product's categories and blocks live in their own link tables, which c975l:config:export-tables carries when a whole catalogue has to be replayed elsewhere
+    // Flat catalogue table dump (TableExporter), link tables carried by c975l:config:export-tables for full replay
     private function exportGroup(): ActionGroup
     {
         return ActionGroup::new('export', t('label.export', [], 'shop'), 'fa fa-download')
@@ -364,7 +364,7 @@ class ProductCrudController extends AbstractCrudController
                 ->linkToUrl(fn (Product $product): string => $this->generateUrl('product_preview', ['slug' => $product->getSlug()]))
                 ->setHtmlAttributes(['target' => '_blank'])
                 ->displayIf(static fn (Product $product): bool => $product->isHidden() && !$product->isDeleted() && '' !== (string) $product->getSlug()),
-            // Copies the product with its pictures, its items and its blocks, then opens the copy - what a catalogue of near-identical sheets is written with, rather than by retyping each one. A template is copied as a template
+            // Copies product with pictures, items and blocks and opens it, a template copying as a template
             Action::new('duplicate', t('action.duplicate', [], 'shop'), 'fa fa-copy')
                 ->linkToUrl(fn (Product $product): string => $this->tokenizedUrl('duplicate', $product, self::DUPLICATE_CSRF_TOKEN, query: ['template' => (int) $product->isTemplate()]))
                 ->displayIf(static fn (Product $product): bool => !$product->isDeleted())
@@ -404,7 +404,7 @@ class ProductCrudController extends AbstractCrudController
     {
         $sheetActions = $this->sheetActions();
 
-        // Opens the first language screen straight from the list, the way SiteBundle's pages are translated - the tabs above a sheet already opened are the only other way in, and a translation screen nobody finds translates nothing
+        // Opens the first language screen from the list, as translation tabs inside sheets would go unfound
         $translateAction = $this->contentLocaleScreen
             ->action('translate', t('action.translate', [], 'shop'), 'fa fa-language', $this->shopTranslator->getTranslatableLocales())
             ->displayIf(fn (Product $product): bool => !$product->isDeleted() && $this->shopTranslator->isActive())
@@ -631,7 +631,7 @@ class ProductCrudController extends AbstractCrudController
             return;
         }
 
-        // Decided by the screen the delete came from, never by the row alone: a replayed "Move to the recycle bin" on a product already there, or a stale bin selection holding one restored meanwhile, is left alone
+        // Action decided by the source screen, so replayed or stale bin selections leave restored products alone
         if ($entityInstance->isDeleted() !== $this->isTrash()) {
             return;
         }
@@ -648,7 +648,7 @@ class ProductCrudController extends AbstractCrudController
         $entityManager->flush();
     }
 
-    // A renamed product leaves its old url behind, which visitors have bookmarked and search engines have indexed - a 301 sends both to the new one rather than to a 404 (see ProductUpdater, shared with the agents' edits)
+    // 301 from a renamed product's old url, bookmarked and indexed, instead of 404 (ProductUpdater, shared with agents)
     #[\Override]
     public function updateEntity(EntityManagerInterface $entityManager, mixed $entityInstance): void
     {
@@ -743,7 +743,7 @@ class ProductCrudController extends AbstractCrudController
 
         $ids = array_map(intval(...), (array) ($payload['ids'] ?? []));
 
-        // Read-only, so the catalogue never enters the unit of work: a flush() would run ProductListener on every managed product, not only on the reordered ones, and restamp the whole shop's modification date and author
+        // Read-only so flush() does not run ProductListener on every product and restamp modification date and author
         $products = $productRepository->createQueryBuilder('p')
             ->orderBy('p.position', \SortDirection::Ascending)
             ->addOrderBy('p.id', \SortDirection::Ascending)
@@ -765,7 +765,7 @@ class ProductCrudController extends AbstractCrudController
         return new JsonResponse(['positions' => $positions]);
     }
 
-    // The new slots are written one by one rather than flushed, applyOrder() renumbering the whole catalogue while only the rows that actually moved need an update - and a DQL update firing no Doctrine event, the listings ordered by position are dropped here rather than by ShopCacheInvalidationListener
+    // Writes only moved positions with DQL, so ordered listings are dropped here as no Doctrine event fires
     /**
      * @param list<Product>    $products
      * @param array<int, ?int> $before
@@ -790,7 +790,7 @@ class ProductCrudController extends AbstractCrudController
         }
     }
 
-    // The dropped rows take back the slots they held among the whole catalogue, which is then renumbered from 0 - the index is paginated and unfiltered, unlike SiteBundle's collection items, so numbering the dropped page from 0 would collide with every other page. Returns the new position of each product the payload named, the only ones the browser has a row for.
+    // Reorders dropped rows within the whole paginated catalogue renumbered from 0, returning new positions of named ones
     private function applyOrder(array $products, array $ids): array
     {
         $dropped = array_values(array_filter($products, fn (Product $product) => in_array($product->getId(), $ids, true)));
@@ -820,7 +820,7 @@ class ProductCrudController extends AbstractCrudController
         return $positions;
     }
 
-    // Copies the product the action was clicked on and opens the copy, which is the screen it has to be named and priced on before it is left in the catalogue: the copy is hidden, so nothing of it is on sale before that screen is filled in. The query says whether the copy is a template (see ProductDuplicator)
+    // Duplicates a product hidden and opens it to be named and priced, the query saying if it is a template
     #[AdminRoute(options: ['methods' => ['GET']])]
     public function duplicate(Request $request, ProductRepository $productRepository, ProductDuplicator $productDuplicator): Response
     {
@@ -848,7 +848,7 @@ class ProductCrudController extends AbstractCrudController
         return $this->redirect($this->editUrl($copy));
     }
 
-    // Exports the checked products (with their pictures, their items and the files those are bought for, their blocks and their categories) as a downloadable zip, meant to be re-uploaded elsewhere via ConfigBundle's ContentImportController (see ProductImportProvider) - restricted to the site's admin role, see configureActions()
+    // Exports checked products with pictures, items, files, blocks and categories as a zip for re-upload, admin only
     #[AdminRoute]
     public function exportSelection(AdminContext $context, BatchActionDto $batchActionDto, ProductRepository $productRepository): Response
     {
@@ -903,7 +903,7 @@ class ProductCrudController extends AbstractCrudController
         return $this->contentLocaleScreen->locale($this->shopTranslator->getTranslatableLocales());
     }
 
-    // Each translatable text, holding what that language already says or the source between brackets where it says nothing yet - unmapped, all of them, what is written here belonging to the translation table and mapped back overwriting the text the shop was written in
+    // Translatable texts filled with translation or bracketed source, unmapped so they never overwrite the original
     /** @return list<FieldInterface> */
     private function translationFields(string $locale): array
     {
@@ -919,7 +919,7 @@ class ProductCrudController extends AbstractCrudController
                 ->setRequired(false)
                 ->setFormTypeOption('mapped', false)
                 ->setFormTypeOption('data', $values['title']),
-            // The very type the writing screen declares: a description is rich text there, and translating it through a plain textarea showed the markup as source and stored the answer stripped of it - the translated sheet then rendering as one block where the original has paragraphs. Donovan goes with the textarea, the form theme only ever putting it under one
+            // Same rich text type as writing since a textarea stripped markup, Donovan being offered only under a textarea
             TextEditorField::new('description')
                 ->setLabel(t('label.description', [], 'shop'))
                 ->setRequired(false)
@@ -934,7 +934,7 @@ class ProductCrudController extends AbstractCrudController
         ];
     }
 
-    // Each variant's name and description, under a fieldset named after it - three variants would otherwise read as three identical pairs, told apart by their bracketed prompt alone. A textarea, as on the writing screen (see ProductItemType)
+    // Each variant's texts under its own fieldset so identical-looking pairs are told apart, textarea as when writing
     /** @return list<FieldInterface> */
     private function itemTranslationFields(Product $product, string $locale): array
     {
@@ -1037,7 +1037,7 @@ class ProductCrudController extends AbstractCrudController
         };
     }
 
-    // Each variant's texts handed over the same way, filed under the variant rather than the product - only the fields the form really carries, a key missing from what stage() is given leaving that translation alone where a null would erase it
+    // Variant texts filed under the variant, only fields the form carries since a null would erase a translation
     private function stageItemsOnSubmit(FormBuilderInterface $formBuilder, Product $product, ?string $contentLocale): void
     {
         foreach ($this->translatableItems($product) as $id => $item) {

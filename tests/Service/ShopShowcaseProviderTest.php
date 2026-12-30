@@ -115,7 +115,7 @@ class ShopShowcaseProviderTest extends TestCase
         $this->assertContainsOnlyInstancesOf(Media::class, $this->contextOf('@c975LUi/components/Slider/Slider.html.twig')['media']);
     }
 
-    // A product slider leafs through the photographs of one article, so it asks for the first sample product's own, keyed by the site under its slug - not the generic pool, which is a row of unrelated landscapes
+    // The product slider uses the first sample product's own photos by slug, not the generic landscape pool
     public function testTheSliderLeafsThroughTheFirstProductsOwnPhotographs(): void
     {
         $slug = new ShopSampleCatalog()->getProducts()[0]['slug'];

@@ -1,7 +1,11 @@
+// (c) 2026: 975L <contact@975l.com>
+// (c) 2026: Laurent Marquet <laurent.marquet@laposte.net>
+//
+// This source file is subject to the MIT license that is bundled
+// with this source code in the file LICENSE.
+
 /* RECOMMENDATIONS */
-// Rows and not cards: what follows a product sheet is a reminder, read in one glance, and it must not compete with the sheet's own items
-// Each row carries the color and the section takes the page's own ground: what is picked out is what can be clicked, where a full-width flat painted the reminder louder than the sheet it follows
-// The room above only, as UiBundle's page sections do, and read through the same token so a site retuning its rhythm moves this band with the rest
+// Recommendations are quiet rows on the page ground, only clickable rows coloured, with top spacing from UiBundle's section token
 .recommendations {
     margin-block-start: var(--section-space, 40px);
 }

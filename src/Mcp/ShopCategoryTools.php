@@ -19,7 +19,7 @@ use c975L\ShopBundle\Service\ProductUpdater;
 use Doctrine\ORM\EntityManagerInterface;
 use Mcp\Server\Exception\ToolCallException;
 
-// The product categories on the site's MCP endpoint, as on their back office screen (see ProductCategoryCrudController): listed with their products, read, an empty one added and its texts and slug written, their order and blocks left to a human
+// Product categories on the MCP endpoint: listed with products, read, added empty with texts and slug, their order and blocks left to a human
 class ShopCategoryTools
 {
     // Categories a list gives at most

@@ -22,7 +22,7 @@ use EasyCorp\Bundle\EasyAdminBundle\Config\Action;
 use EasyCorp\Bundle\EasyAdminBundle\Router\AdminUrlGeneratorInterface;
 use Symfony\Contracts\Translation\TranslatorInterface;
 
-// Checks that a product sheet really serves the Product graph this bundle builds for it, for ConfigBundle's "Health check" dashboard page (see HealthCheckProviderInterface, run only from c975l:health-check:run). The check belongs here rather than in ConfigBundle: it is only a defect from the moment something is supposed to write that markup
+// Checks a product sheet really serves this bundle's Product graph, for ConfigBundle's "Health check" page, run only from c975l:health-check:run
 class ProductStructuredDataHealthCheckProvider implements HealthCheckProviderInterface
 {
     public function __construct(

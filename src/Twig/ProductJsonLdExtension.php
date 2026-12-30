@@ -17,7 +17,7 @@ use c975L\ShopBundle\Service\ShopBreadcrumbBuilder;
 use Symfony\Component\Routing\Generator\UrlGeneratorInterface;
 use Twig\Attribute\AsTwigFunction;
 
-// A Twig function rather than a template of the bundle, on the model of UiBundle's contact_json_ld() and BookBundle's book_json_ld(): the markup belongs to the bundle, the theme to the site, and a site overriding product/display.html.twig keeps its structured data by calling the same function
+// A Twig function rather than a template, so sites overriding product/display.html.twig keep structured data by calling it
 class ProductJsonLdExtension
 {
     public function __construct(
@@ -34,13 +34,8 @@ class ProductJsonLdExtension
         return $this->snippetBuilder->buildJson($this->snippetBuilder->buildProduct($product, $imageUrl, $url, $withRating));
     }
 
-    /**
-     * Returns the <script type="application/ld+json"> payload of a listing - the shop's index or a category page - empty when it prints no card.
-     *
-     * $offset is what the pages before this one already listed, the shop's index paginating: the template hands over the paginator's own figures rather than letting this guess at them.
-     *
-     * @param iterable<Product> $products the products the page shows, in the order it shows them
-     */
+    // Returns a listing's JSON-LD script, empty without cards; $offset is the count already listed on earlier pages
+    /** @param iterable<Product> $products the products the page shows, in the order it shows them */
     #[AsTwigFunction('shop_products_json_ld', isSafe: ['html'])]
     public function productsJsonLd(iterable $products, int $offset = 0): string
     {
@@ -63,7 +58,7 @@ class ProductJsonLdExtension
         return $subject instanceof Product ? $this->breadcrumbBuilder->forProduct($subject) : $this->breadcrumbBuilder->forCategory($subject);
     }
 
-    // Returns the <script type="application/ld+json"> payload of that same trail, in its own tag rather than merged into the product's graph: two separate nodes is what a search engine reads, and it leaves product_json_ld() as it was
+    // Returns the trail's JSON-LD script in its own tag, so search engines read two separate nodes and product_json_ld() is unchanged
     #[AsTwigFunction('shop_breadcrumb_json_ld', isSafe: ['html'])]
     public function breadcrumbJsonLd(Product | ProductCategory $subject): string
     {

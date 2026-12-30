@@ -23,7 +23,7 @@ use c975L\ShopBundle\Service\ProductItemDownloadService;
 use c975L\ShopBundle\Service\ProductItemDownloadServiceInterface;
 use Symfony\Contracts\Translation\TranslatorInterface;
 
-// What the catalogue and the deliveries hide from every screen - a file paid for and never handed over, an article sold past its stock, an article on sale for nothing: the catalogue-side counterpart of PaymentBundle's BasketIntegrityHealthCheckProvider, which reads the orders themselves. Exhaustive, so the "#missing-files" row of an earlier version leaves the dashboard rather than standing at whatever status it last had - a file that left the server is ShopFilesHealthCheckProvider's business
+// Catalogue health checks no screen shows: undelivered paid files, oversold or free articles; exhaustive, so an old "#missing-files" row leaves the dashboard
 class ShopIntegrityHealthCheckProvider implements HealthCheckExhaustiveInterface
 {
     public const string KIND = 'shop-integrity';
@@ -71,7 +71,7 @@ class ShopIntegrityHealthCheckProvider implements HealthCheckExhaustiveInterface
         ];
     }
 
-    // The orders holding a file whose copy was never made, read no further back than a link lives - past that the nightly purge has taken every order's copies away (see ProductItemDownloadService::purgeExpired())
+    // Orders holding a file whose copy was never made, only as far back as a link lives since the nightly purge then removes every copy
     private function undeliveredDownloads(): array
     {
         $orders = $this->recentDigitalOrders();
@@ -121,7 +121,7 @@ class ShopIntegrityHealthCheckProvider implements HealthCheckExhaustiveInterface
         return \array_slice($offenders, 0, self::MAX_OFFENDERS);
     }
 
-    // An article on sale for nothing: a story given away and a price cleared by an edit look alike, hence a warning - and reported only as the exception it is, a catalogue giving away more than it sells being a business decision
+    // A free article may be a gift or a price cleared by mistake, hence a warning, reported only while free items stay the exception
     private function freeItems(): ?array
     {
         $offenders = [];
@@ -155,7 +155,7 @@ class ShopIntegrityHealthCheckProvider implements HealthCheckExhaustiveInterface
         ];
     }
 
-    // Runs one check and turns what it found into its row, one that blows up saying so rather than taking the others with it: HealthCheckRunner drops every row of a provider that throws, and a dashboard left with no row at all reads as "no problem"
+    // Runs one check, a failing one saying so in its row: HealthCheckRunner drops all rows of a throwing provider, and an empty dashboard reads as "no problem"
     private function guard(string $url, string $labelId, string $failedStatus, callable $check): array
     {
         $label = $this->translator->trans($labelId, [], 'shop');

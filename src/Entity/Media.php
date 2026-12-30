@@ -46,7 +46,7 @@ abstract class Media
         return $this;
     }
 
-    // What UiBundle's Image and Slider components read on a media besides its file, answered here rather than stored: a product picture has no caption, no credits and no css of its own to set, and duplicating the media library's columns to say "nothing" would be a schema for no content
+    // Caption, credits and css expected by UiBundle's Image and Slider answered here as products have none
     public function getMimeType(): string
     {
         $extension = strtolower(pathinfo((string) $this->getName(), \PATHINFO_EXTENSION));

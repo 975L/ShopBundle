@@ -247,7 +247,7 @@ class ProductImportProviderTest extends TestCase
         $this->assertSame('cadre-bois', $products[0]->getRelatedProducts()->first()->getSlug());
     }
 
-    // The upsert path: a product this environment already holds is written over rather than doubled, its item and its picture matched by their own keys - and a picture the archive dropped goes with it, being one drag to upload again
+    // Upsert path: existing products are overwritten by key, and pictures dropped by the archive are deleted
     public function testImportWritesOverTheProductAlreadyHeldUnderThatSlug(): void
     {
         $projectDir = $this->createDir();

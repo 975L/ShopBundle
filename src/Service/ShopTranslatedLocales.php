@@ -14,7 +14,7 @@ use c975L\ConfigBundle\Service\SiteLocales;
 use c975L\ShopBundle\Entity\Product;
 use c975L\ShopBundle\Entity\ProductCategory;
 
-// Which languages each screen of the shop really says something in - the one thing every localised url of this bundle is gated on (see LocalizedRouteNegotiator). The whole answer lives here rather than in three controllers, so translating the catalogue is a change to this file and to nothing else
+// Which languages each shop screen really says something in, gating every localised url (LocalizedRouteNegotiator), in this one file
 class ShopTranslatedLocales
 {
     public function __construct(private readonly SiteLocales $siteLocales)
@@ -28,7 +28,7 @@ class ShopTranslatedLocales
         return $this->siteLocales->all();
     }
 
-    // A product sheet answers in every language the site declares, translated or not: "/en" is the language the shop is read in and not a claim about the row, a name still in the writing language being a page half translated rather than another page - what a row really says is ShopTranslator::translatedLocales(), which an hreflang group may name
+    // Product sheets answer in every declared language, translated or not; ShopTranslator::translatedLocales() tells what hreflang may name
     /** @return list<string> */
     public function forProduct(Product $product): array
     {

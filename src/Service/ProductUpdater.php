@@ -31,7 +31,7 @@ class ProductUpdater
     ) {
     }
 
-    // Dates the edit, the items and pictures being rows of their own whose changes leave the product's change set empty (what the sitemap's lastmod reads), and redirects a changed slug, before the flush that saves it
+    // Stamps the edit since item and picture changes leave the product change set empty (sitemap lastmod), and redirects a changed slug before flush
     public function update(Product $product): void
     {
         $product->setModification(new \DateTimeImmutable());

@@ -22,7 +22,7 @@ use Symfony\Component\HttpFoundation\RequestStack;
 use Symfony\Contracts\Service\ResetInterface;
 use Twig\Attribute\AsTwigFunction;
 
-// What the shop's listings read, called from inside their cached fragments (see shop/index.html.twig, category/display.html.twig) rather than by the controllers: a hit then queries nothing. Each is read once per request, the listing and its structured data being two fragments of the same page
+// Listing data read inside cached template fragments, so a cache hit queries nothing, each read once per request
 class ShopListingExtension implements ResetInterface
 {
     // The query parameters the listing reads, any other one being a stranger's (utm_*, fbclid...)
@@ -56,7 +56,7 @@ class ShopListingExtension implements ResetInterface
         return $this->listing;
     }
 
-    // What the index's fragments are keyed on: the whole query, sorted - the "next page" link carries it over as it came (see Paginator), so two queries differing in anything at all print two different links
+    // Index fragments are keyed on the sorted whole query, as the "next page" link carries it over as is
     #[AsTwigFunction('shop_listing_key')]
     public function getListingKey(): string
     {
@@ -66,7 +66,7 @@ class ShopListingExtension implements ResetInterface
         return hash('xxh128', (string) json_encode($query));
     }
 
-    // How long the index's fragments live: for ever on a query the listing reads, an hour when it carries anything else - each such query being its own entry, one a crawler could otherwise multiply without end
+    // Index fragments live for ever on queries the listing reads, an hour otherwise, so crawlers cannot multiply entries endlessly
     #[AsTwigFunction('shop_listing_ttl')]
     public function getListingTtl(): ?int
     {
@@ -88,7 +88,7 @@ class ShopListingExtension implements ResetInterface
         return $this->shopService->getPriceBrackets();
     }
 
-    // The products filed under a category, in the language being read - through the repository rather than off the association: a category holds its hidden and its trashed products too, which the page would otherwise card up and link to a 404
+    // Category products in the current language, via the repository since the association also holds hidden and trashed ones
     /** @return list<Product> */
     #[AsTwigFunction('shop_category_products')]
     public function getCategoryProducts(ProductCategory $category): array

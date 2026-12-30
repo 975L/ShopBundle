@@ -27,11 +27,8 @@ class ProductItemRepository extends ServiceEntityRepository
         parent::__construct($registry, ProductItem::class);
     }
 
-    /**
-     * Every item a customer can be shown and charged for right now, its product and its file loaded with it.
-     *
-     * @return list<ProductItem>
-     */
+    // Every item a customer can be shown and charged for right now, its product and its file loaded with it.
+    /** @return list<ProductItem> */
     public function findSellable(): array
     {
         return $this->createQueryBuilder('i')
@@ -65,11 +62,8 @@ class ProductItemRepository extends ServiceEntityRepository
             ->getScalarResult();
     }
 
-    /**
-     * Every item whose file has a name, its file and its product loaded with it - whether the file is still on disk is the caller's to check.
-     *
-     * @return list<ProductItem>
-     */
+    // Every item whose file has a name, its file and its product loaded with it - whether the file is still on disk is the caller's to check.
+    /** @return list<ProductItem> */
     public function findWithFile(): array
     {
         return $this->createQueryBuilder('i')
@@ -82,7 +76,7 @@ class ProductItemRepository extends ServiceEntityRepository
             ->getResult();
     }
 
-    // Counts an order against the stock, and says whether the stock still held it: a single statement, for two payments at the same second both read the same count. A null cap is no stock to run out of, and one at 0 a withdrawal this order was validated before
+    // Counts an order against stock in one statement, since concurrent payments read the same count; null cap means unlimited, 0 a withdrawal
     public function claimOrdered(ProductItem $item, int $quantity): bool
     {
         return 1 === (int) $this->getEntityManager()->getConnection()->executeStatement(
@@ -131,11 +125,8 @@ class ProductItemRepository extends ServiceEntityRepository
             ->getSingleScalarResult();
     }
 
-    /**
-     * The titles of the items sold past their stock, for the shop to know which to restock or refund.
-     *
-     * @return list<array{product: ?string, item: ?string}>
-     */
+    // The titles of the items sold past their stock, for the shop to know which to restock or refund.
+    /** @return list<array{product: ?string, item: ?string}> */
     public function findOversoldTitles(int $limit): array
     {
         return $this->createQueryBuilder('i')

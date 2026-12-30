@@ -27,7 +27,7 @@ use Doctrine\ORM\Event\PreRemoveEventArgs;
 use Doctrine\ORM\Events;
 use Symfony\Contracts\Cache\TagAwareCacheInterface;
 
-// Drops the cached renders of this bundle's blocks whenever the catalog they read changes - a product edited, any of its medias, an item a paid basket raised the ordered quantity of, an affinity recomputed, the currency the prices are printed in - postPersist as much as postUpdate, a brand new item on a cached product being an INSERT. The tags are gathered during the flush and dropped once it is committed (see UiBundle's PostFlushTagInvalidationTrait): dropped inside it, a concurrent request would cache the old state again
+// Drops this bundle's cached blocks after flush when the catalogue changes, inserts included, to avoid recaching old state
 #[AsDoctrineListener(event: Events::postPersist)]
 #[AsDoctrineListener(event: Events::postUpdate)]
 #[AsDoctrineListener(event: Events::preRemove)]

@@ -26,9 +26,8 @@ interface ProductServiceInterface
      */
     public function findAllSorted();
 
+    // The sorted products, 9 per page.
     /**
-     * The sorted products, 9 per page.
-     *
      * @param InputBag $query the request's query bag, its "p" parameter holding the 1-based page number
      *
      * @return Pagination<Product>

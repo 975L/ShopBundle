@@ -12,7 +12,7 @@ namespace c975L\ShopBundle\Tests\Template;
 
 use PHPUnit\Framework\TestCase;
 
-// The sheet hands the fragment the age the product declares, and the fragment decides whether there is anything to say - a shop has no language of its own to ask the sentence in, so the visitor's own is used. Nothing renders here, so the call is read where it is written
+// The sheet passes the product's declared age to the fragment, which uses the visitor's language; checked by reading the source
 class ProductAgeWarningTest extends TestCase
 {
     private const string SHEET = 'templates/product/display.html.twig';

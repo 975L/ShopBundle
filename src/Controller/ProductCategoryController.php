@@ -52,14 +52,14 @@ class ProductCategoryController extends AbstractController
         ProductCategory $category,
         Request $request,
     ): Response {
-        // A category holding no available product is a page with nothing on it, which a search engine files as a soft 404: answered 404 until its first product. Read through the listing's own memo, so the template reuses the same query (see ShopListingExtension::getCategoryProducts)
+        // Empty category answers 404 until its first product to avoid soft 404, sharing the listing query memo
         if ([] === $this->shopListing->getCategoryProducts($category)) {
             throw $this->createNotFoundException();
         }
 
         $locales = $this->translatedLocales->forCategory($category);
 
-        // A localised url answers for every language the site declares: the guard stays as the one place that would refuse one, and refuses nothing while these screens are read in all of them (see ShopTranslatedLocales)
+        // Guard refusing undeclared localised urls, currently refusing none (ShopTranslatedLocales)
         if (!$this->negotiator->isTranslated($request, $locales)) {
             throw $this->createNotFoundException();
         }
@@ -69,7 +69,7 @@ class ProductCategoryController extends AbstractController
             return $this->negotiator->vary($request, $askedLanguage);
         }
 
-        // The category in the language being read (see ShopTranslator::apply) - its cards are read and translated by the template, inside the fragment caching them (see ShopListingExtension::getCategoryProducts)
+        // Category translated (ShopTranslator::apply), cards read and translated by the template in their cached fragment
         $this->shopTranslator->apply([$category]);
 
         return $this->negotiator->vary($request, $this->render(

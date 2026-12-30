@@ -27,10 +27,10 @@ use Twig\Attribute\AsTwigFunction;
 
 use function Symfony\Component\Clock\now;
 
-// Resolves, at render time, what the block templates of this bundle display - a Block only ever stores what to show (a category slug, a maximum), never the products themselves, so a block never goes stale against the catalog. Same split as BookBundle's BookBlockExtension and GalleryBundle's GalleryBlockExtension
+// Resolves block template data at render time, as a Block stores only what to show, never products, so it cannot go stale
 class ShopBlockExtension implements ResetInterface
 {
-    // The two routes a product sheet is served under, and the ones a block left without a slug reads its product from - the preview joins the public one so a hidden product's sheet is composed and read before it is shown
+    // The two product sheet routes a slugless block reads its product from, preview included so hidden products can be composed
     private const array PRODUCT_ROUTES = ['product_display', 'product_preview'];
 
     /** @var ?list<Product> */
@@ -51,7 +51,7 @@ class ShopBlockExtension implements ResetInterface
     ) {
     }
 
-    // The language being read laid over whatever a block is about to show, for this render and no longer: every accessor below goes through it rather than the two loaders alone, a block naming a category querying on its own and one asking for a single product too (see ShopTranslator::apply)
+    // Lays the current language over block data for this render only, used by every accessor (see ShopTranslator::apply)
     /**
      * @template T of Product|ProductCategory
      *
@@ -66,7 +66,7 @@ class ShopBlockExtension implements ResetInterface
         return $rows;
     }
 
-    // A null category is the whole shop, which is what the block form's empty choice stores; shuffling happens before the maximum applies, so "4 products at random" draws from the whole catalog and a block asking for it declines its own cache entry (see ShopBlockCacheTagProvider)
+    // Null category means the whole shop; shuffling precedes the maximum, so random blocks draw from the whole catalog and skip caching
     /** @return list<Product> */
     #[AsTwigFunction('shop_block_products')]
     public function getProducts(?string $categorySlug = null, ?int $max = null, bool $random = false): array
@@ -87,7 +87,7 @@ class ShopBlockExtension implements ResetInterface
         return $this->translated(null !== $max ? \array_slice($products, 0, $max) : $products);
     }
 
-    // The visuals a card can be bought on, the products at least one item of which is money bought in advance (see Product::isGiftCard()) - filtered off the catalogue already read for this request rather than queried again, findAllSorted() reading the items
+    // Products with at least one gift card item (Product::isGiftCard()), filtered from the catalogue already read by findAllSorted()
     /** @return list<Product> */
     #[AsTwigFunction('shop_block_gift_cards')]
     public function getGiftCards(?int $max = null): array
@@ -108,7 +108,7 @@ class ShopBlockExtension implements ResetInterface
         return $this->translated(null !== $max ? \array_slice($categories, 0, $max) : $categories);
     }
 
-    // An empty slug is what the kinds composing a product sheet store: they show the product the sheet is about, read from the request, and render nothing anywhere else. A slug pointing at a deleted or renamed product answers null the same way, its template then rendering nothing rather than half a card
+    // Empty slug shows the sheet's own product from the request, else nothing; a deleted or renamed slug also renders nothing
     #[AsTwigFunction('shop_block_product')]
     public function getProduct(?string $slug = null): ?Product
     {
@@ -119,7 +119,7 @@ class ShopBlockExtension implements ResetInterface
             return null;
         }
 
-        // A product named by a block has to stand on its own, a hidden or a trashed one rendering nothing, where the sheet's own product is read whatever its state so a hidden product's preview shows its blocks - the key says which reading it was, both being cached under the same slug
+        // A named hidden or trashed product renders nothing, unlike the sheet's own, read in any state for previews; the key records which reading
         $key = ($named ? 'published:' : 'any:') . $slug;
 
         $product = $this->bySlug[$key] ??= $named
@@ -134,11 +134,8 @@ class ShopBlockExtension implements ResetInterface
         return $product;
     }
 
-    /**
-     * The affinity already computed by c975l:shop:affinity:calculate, read through the same service the product sheet uses.
-     *
-     * @return list<Product>
-     */
+    // The affinity already computed by c975l:shop:affinity:calculate, read through the same service the product sheet uses.
+    /** @return list<Product> */
     #[AsTwigFunction('shop_block_recommendations')]
     public function getRecommendations(?string $slug = null, int $max = 4): array
     {
@@ -172,7 +169,7 @@ class ShopBlockExtension implements ResetInterface
         return $this->translated($this->recommendationService->getSimilarProducts($product, $max));
     }
 
-    // What a sheet reads off its medias and its blocks before drawing anything - its share image and the kinds its blocks hold (see getSheetKinds()) - kept as plain values so a hit loads neither. Emptied with the products (a media saved), with the sheet's own run of blocks (see UiBundle's OwnedBlocksCacheListener) and with each of its blocks, a slot added to or taken from a container reaching the top block's "block_{id}" (see UiBundle's BlockCacheInvalidationListener)
+    // Sheet share image and block kinds cached as plain values, emptied with products, the sheet's blocks and each block, container slots included
     /** @return array{ogImage: ?string, ogImageAlt: ?string, sheetKinds: list<string>} */
     #[AsTwigFunction('shop_product_sheet_data')]
     public function getSheetData(Product $product): array
@@ -200,7 +197,7 @@ class ShopBlockExtension implements ResetInterface
         });
     }
 
-    // Every kind a visitor sees on a sheet right now, its containers' slots included, over two levels - as deep as a container of a container goes: what a hardcoded section of product/display.html.twig reads to step aside when the editor has placed the block taking it over. A hidden block or one out of its dates leaves the section in place, $nextSwitch receiving the earliest moment one of them appears or goes
+    // Kinds visitors see now, two container levels deep, so hardcoded sections step aside; $nextSwitch gets the next appearance or removal time
     /**
      * @param iterable<Block> $blocks
      *

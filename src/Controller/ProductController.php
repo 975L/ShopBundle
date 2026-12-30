@@ -55,7 +55,7 @@ class ProductController extends AbstractController
         Product $product,
         Request $request,
     ): Response {
-        // A trashed product is gone rather than missing, and a search engine acts on a 410 far faster than on the 404 the same url would otherwise answer - for as long as the product can still be restored, a Redirect taking over once it is deleted for good (see ProductCrudController::deletePermanently())
+        // Trashed products answer 410, acted on faster than 404, until permanent deletion adds a Redirect
         if ($product->isDeleted()) {
             throw new GoneHttpException();
         }
@@ -67,7 +67,7 @@ class ProductController extends AbstractController
 
         $locales = $this->translatedLocales->forProduct($product);
 
-        // A localised url answers for every language the site declares: the guard stays as the one place that would refuse one, and refuses nothing while these screens are read in all of them (see ShopTranslatedLocales)
+        // Guard refusing undeclared localised urls, currently refusing none (ShopTranslatedLocales)
         if (!$this->negotiator->isTranslated($request, $locales)) {
             throw $this->createNotFoundException();
         }

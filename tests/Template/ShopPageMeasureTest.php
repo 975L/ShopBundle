@@ -12,7 +12,7 @@ namespace c975L\ShopBundle\Tests\Template;
 
 use PHPUnit\Framework\TestCase;
 
-// The shop's layout drops the wrapper an app puts around a page's content and leaves the measure to each template, so that a block composed on a shop page carries the one gutter it already has. Nothing renders the templates here, so the contract is read where it is written
+// The shop layout drops the app's content wrapper so composed blocks keep a single gutter; read from the templates
 class ShopPageMeasureTest extends TestCase
 {
     private const string LAYOUT = 'templates/layout.html.twig';
@@ -48,7 +48,7 @@ class ShopPageMeasureTest extends TestCase
         }
     }
 
-    // A block carries its own ".section-wrap", so the two pages composing blocks beside their own content render them outside of theirs - the product sheet excepted, its blocks sitting in the grid column beside the gallery
+    // Blocks carry their own ".section-wrap", so pages render them outside theirs, except the product sheet's grid column
     public function testTheComposedBlocksAreRenderedBare(): void
     {
         foreach (['templates/shop/index.html.twig', 'templates/category/display.html.twig'] as $page) {
@@ -65,7 +65,7 @@ class ShopPageMeasureTest extends TestCase
         }
     }
 
-    // A shop block hangs straight under UiBundle's ".blocks", which is "display: contents", so nothing above it measures it: each of them states the measure and the vertical step for itself, as every UiBundle kind does
+    // Shop blocks hang under ".blocks" (display: contents), so each states its own measure and vertical step
     public function testEveryBlockStatesItsOwnMeasure(): void
     {
         // The listing writes its own frame through the component (prop "framed"), and the slider is laid out on --reading-max-width by UiBundle's own sass

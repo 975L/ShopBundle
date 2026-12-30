@@ -12,7 +12,7 @@ namespace c975L\ShopBundle\Tests\Template;
 
 use PHPUnit\Framework\TestCase;
 
-// A json_ld() function marks its payload html-safe, but a template assigning it to a variable first ({% set x = … %}) drops that marking: Twig then escapes the quotes of the graph into &quot;, the tag serves something no parser reads, and nothing on the page looks wrong - only Google and the health check see it. The templates capture it instead ({% set x %}…{% endset %}), which keeps it safe without "raw", and this reads that they still do
+// Assigning json_ld() with {% set x = … %} loses html-safety and escapes quotes, so templates must capture it, which this checks
 class StructuredDataMarkupTest extends TestCase
 {
     // Every printed variable inside a <script type="application/ld+json"> tag of the bundle's templates
@@ -43,11 +43,8 @@ class StructuredDataMarkupTest extends TestCase
         $this->assertGreaterThan(0, $printed, 'No structured data block found at all: the pattern no longer matches the templates.');
     }
 
-    /**
-     * Every Twig template of the bundle.
-     *
-     * @return iterable<string>
-     */
+    // Every Twig template of the bundle.
+    /** @return iterable<string> */
     private function templates(): iterable
     {
         $directory = new \RecursiveDirectoryIterator(\dirname(__DIR__, 2) . '/templates');

@@ -17,7 +17,7 @@ use c975L\UiBundle\Contract\BlockOwnerResolverInterface;
 use c975L\UiBundle\Contract\BlockOwnerScreenInterface;
 use c975L\UiBundle\Contract\HasBlocksInterface;
 
-// Lets BlockMoveController relocate a Block of this bundle without depending on the classes themselves - the three places the shop is composed in the back-office: a product sheet, a category page and the shop's index
+// Lets BlockMoveController move this bundle's Blocks between product sheet, category page and shop index without depending on those classes
 class ShopBlockOwnerResolver implements BlockOwnerResolverInterface, BlockOwnerScreenInterface
 {
     // Shared with each CRUD's own blockMoveRowAttr() call, so the owner-type strings only ever exist in one place

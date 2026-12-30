@@ -27,7 +27,7 @@ use Symfony\Component\DependencyInjection\Attribute\Autowire;
 use Symfony\Component\String\Slugger\SluggerInterface;
 use Vich\UploaderBundle\FileAbstraction\ReplacingFile;
 
-// The shop's side of ProductCatalogWriterInterface: another bundle's catalog writes its products here, each found again under the key it was written with. The files are copied in through Vich, the source left where it is (see ReplacingFile), so the shop keeps a file of its own
+// Shop side of ProductCatalogWriterInterface: writes another bundle's products under their key, copying files through Vich and leaving the source
 #[AsAlias(ProductCatalogWriterInterface::class)]
 class ProductCatalogWriter implements ProductCatalogWriterInterface
 {
@@ -133,7 +133,7 @@ class ProductCatalogWriter implements ProductCatalogWriterInterface
         $this->entityManager->flush();
     }
 
-    // A product the catalog writes for the first time, its title, its text and its picture its own from then on - hidden as any new product is until the editor shows it, unless it comes out today or later: its day then shows it, listings leaving it out until that day
+    // First write of a catalog product: hidden until the editor shows it, unless released today or later, in which case its date reveals it
     private function create(CatalogProduct $catalogProduct): Product
     {
         $product = new Product()
@@ -154,10 +154,10 @@ class ProductCatalogWriter implements ProductCatalogWriterInterface
         return $product;
     }
 
-    // The item written under the catalog's key, created when missing, moved here when another product holds it: its title, its text and its price follow the catalog's, its file is copied in again only when it changed - in size, or since it was copied. Its visibility stays the editor's, unless the catalog itself had set it aside
+    // Creates or moves the item under the catalog's key, updating title, text, price and a changed file; visibility stays the editor's unless set aside
     private function writeItem(Product $product, CatalogProductItem $catalogItem): ProductItem
     {
-        // The key is unique over the whole table, so it is looked for there: a product key the catalog changed brings its items along rather than writing them twice. addItem() only, as removeItem() would delete the row (orphanRemoval)
+        // The key is unique table-wide, so lookup spans it and a renamed product key brings its items; only addItem(), since removeItem() would delete the row
         $item = $this->productItemRepository->findOneBy(['catalogKey' => $catalogItem->key]);
         if (null !== $item) {
             $product->addItem($item);
@@ -195,7 +195,7 @@ class ProductCatalogWriter implements ProductCatalogWriterInterface
     // An item already written: its title, its text, its price and its barcode taken again from the catalog, its file copied in again only when it changed
     private function updateItem(ProductItem $item, CatalogProductItem $catalogItem): void
     {
-        // Its title follows the catalog's, which says what the file is (an EPUB read aloud, an earlier version), and its text only when the catalog gives one, the editor's kept otherwise; its slug stays, being in the links already given out
+        // Title follows the catalog, text only if the catalog gives one, and the slug stays since it is in links already handed out
         $item
             ->setTitle(mb_substr($catalogItem->title, 0, 50))
             ->setCurrency(strtolower($catalogItem->currency));

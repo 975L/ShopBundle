@@ -13,11 +13,8 @@ namespace c975L\ShopBundle\Service;
 // The made-up catalog held as plain data, read by ShopShowcaseProvider for the block showcase and by ShopDemoFixtureProvider for a demo site - titles are "shop" keys, prices in cents
 class ShopSampleCatalog
 {
-    /**
-     * Slug => name key, the three of them splitting the products the way the "format" filter does.
-     *
-     * @return array<string, string>
-     */
+    // Slug => name key, the three splitting products as the "format" filter does
+    /** @return array<string, string> */
     public function getCategories(): array
     {
         return [
@@ -89,13 +86,8 @@ class ShopSampleCatalog
         ];
     }
 
-    /**
-     * Item titles are shared rather than written per product, the way a catalog repeats them from one sheet to the next.
-     *
-     * The slug is what the showcase carries: a persisted item has its own rewritten from its title by ProductItemListener.
-     *
-     * @return array{slug: string, title: string, description: string, price: int, priceBefore: int|null, limitedQuantity: int|null, service: bool, file: string|null}
-     */
+    // Item titles are shared across products; the showcase carries the slug since ProductItemListener rewrites a persisted item's from its title
+    /** @return array{slug: string, title: string, description: string, price: int, priceBefore: int|null, limitedQuantity: int|null, service: bool, file: string|null} */
     private function item(
         string $slug,
         string $kind,

@@ -5,7 +5,7 @@
 {# The price is on the button rather than only above it: it is the last thing read before the click #}
 {% set label = 'label.add'|trans({}, 'shop') ~ ' — ' ~ (productItem.price == 0 ? 'label.free'|trans({}, 'shop') : productItem.price|payment_short_price(shop_currency())) %}
 
-{# Out of stock rather than withdrawn: what is expected back is worth waiting for, where an item capped at 0 was taken off sale and promises nothing. Read from the service rather than compared here, the badge and the alerts answering the same question #}
+{# Out of stock rather than withdrawn (capped at 0 promises nothing), read from the service like badge and alerts #}
 {% set soldOut = shop_item_sold_out(productItem) %}
 
 {% if productItem.limitedQuantity is same as 0 %}

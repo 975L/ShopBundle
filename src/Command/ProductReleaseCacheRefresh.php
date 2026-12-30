@@ -18,7 +18,7 @@ use Symfony\Component\Console\Input\InputInterface;
 use Symfony\Component\Console\Output\OutputInterface;
 use Symfony\Component\Console\Style\SymfonyStyle;
 
-// A release date fires no Doctrine event: run right after midnight, this drops the cached product blocks on the day a product comes out, so a card, a button or an items table saying "not yet available" is cached again rather than rendered live while a release waits (see ShopBlockCacheTagProvider)
+// Run after midnight to drop cached product blocks on release day, as a release date fires no Doctrine event
 #[AsCommand(
     name: 'c975l:shop:releases:refresh',
     description: 'Drops the cached product blocks on the day a product comes out',

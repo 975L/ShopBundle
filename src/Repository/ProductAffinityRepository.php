@@ -37,7 +37,7 @@ class ProductAffinityRepository extends ServiceEntityRepository
             ->getResult();
     }
 
-    // Every score involving one of these products, read in one query and keyed "minId_maxId" the way the pairs are stored (see getAffinityScore()) - what a page scoring a whole catalogue against a basket reads once rather than once per pair
+    // All affinity scores involving a product, in one query keyed "minId_maxId" as pairs are stored, so scoring a catalogue reads once rather than per pair
     /**
      * @param list<int> $productIds
      *

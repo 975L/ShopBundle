@@ -53,7 +53,7 @@ class ProductSocialContentSource implements BrowsableSocialContentSourceInterfac
         return [] === $products ? null : $this->toContent($products[0]);
     }
 
-    // What a post's product is chosen among: what the shop lists, the latest added first - the shop has no groups, so a scope given changes nothing. A product without a public url never takes a place, and none past the limit is turned into a post
+    // Products a post can pick: listed ones, latest first (scope ignored), skipping those without a public url and turning at most the limit into posts
     public function findContents(array $excludedIds, array $scopeIds, int $limit): array
     {
         $contents = [];

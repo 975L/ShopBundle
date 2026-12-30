@@ -77,7 +77,7 @@ class ProductRecommendationService implements ProductRecommendationServiceInterf
 
     public function getSimilarProducts(Product $product, int $limit = 4): array
     {
-        // What an editor picked comes before what the affinities computed, and replaces it rather than being merged into it: the calculation reads a sales history, which is exactly what a catalogue just filled in does not have yet
+        // The editor's picks replace computed affinities rather than merge, since a freshly filled catalogue has no sales history to compute from
         $picked = $this->getPickedProducts($product, $limit);
         if ([] !== $picked) {
             return $picked;
@@ -145,7 +145,7 @@ class ProductRecommendationService implements ProductRecommendationServiceInterf
         return round($score, 2);
     }
 
-    // The products the editor attached to this one, minus the ones the shop is not standing behind - a hidden product is not shown, a trashed one answers 410 and one not out yet is not sold, and none belongs in a block naming it
+    // Editor-attached products, excluding hidden, trashed (410) and unreleased ones, which no block should name
     private function getPickedProducts(Product $product, int $limit): array
     {
         $picked = [];

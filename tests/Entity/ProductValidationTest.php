@@ -66,8 +66,7 @@ class ProductValidationTest extends TestCase
         $this->assertSame(0, $this->rangeViolations(null));
     }
 
-    // The callback is written on the class, where validateProperty() does not reach it
-    // Two items titled alike would share their anchor and their sku: the second title is refused where it was typed
+    // The callback is written on the class, where validateProperty() does not reach it: two items titled alike would share anchor and sku, so the second title is refused
     public function testTwoItemsUnderOneSlugAreRefusedOnTheSecondTitle(): void
     {
         $product = new Product()

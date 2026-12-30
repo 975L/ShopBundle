@@ -71,7 +71,7 @@ class ProductCategory implements \Stringable, HasBlocksInterface, TranslatedRowI
         return (string) $this->name;
     }
 
-    // What this row says in the language being rendered, laid over the texts below and stored nowhere on the row: unmapped on purpose, Doctrine computing its changeset from the mapped properties and never from these getters, so a screen rendered in English cannot write English over the text the row was written in (see ShopTranslator, the only thing that sets it)
+    // Unmapped translation laid over texts at render so a translated screen cannot save it over the original
     /** @var array<string, string|null>|null */
     private ?array $translated = null;
 
@@ -155,14 +155,14 @@ class ProductCategory implements \Stringable, HasBlocksInterface, TranslatedRowI
         return $this;
     }
 
-    // Lays what a language says over the texts this row was written with, for the render being built and no longer than that - only ShopTranslator calls it, and only on the front, a form screen having to go on reading the row
+    // Lays translated texts over written ones for one front render, only ShopTranslator calling it
     /** @param array<string, string|null> $values field => value */
     public function setTranslated(array $values): void
     {
         $this->translated = $values;
     }
 
-    // The text the row itself carries, whatever language is being rendered - what a language screen offers as the thing to translate, and what tells an untouched field from a written one (see ShopTranslator)
+    // The row's own text whatever the language, offered for translation and used to detect untouched fields
     public function getUntranslated(string $field): ?string
     {
         return match ($field) {

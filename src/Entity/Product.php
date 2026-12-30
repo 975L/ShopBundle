@@ -57,22 +57,22 @@ class Product implements \Stringable, HasBlocksInterface, TranslatedRowInterface
     #[Assert\Length(max: 100)]
     private ?string $catalogKey = null;
 
-    // Required on the entity, the editor's textarea being hidden behind Trix where the browser cannot check it: the column is NOT NULL, and a form submitted without it fails as a 500 rather than as a field the back-office can point at
+    // Required on the entity since Trix hides the textarea and a NOT NULL column would 500 on empty submit
     #[ORM\Column(type: Types::TEXT)]
     #[Assert\NotBlank]
     private ?string $description = null;
 
-    // The maker of the product, published as the graph's Brand node - Google Merchant Center declines a branded offer that names none. On anything made in-house it is the shop's own name, a publisher's on a book
+    // Product maker as Brand node, required by Google Merchant Center, the shop's name for in-house goods
     #[ORM\Column(length: 100, nullable: true)]
     #[Assert\Length(max: 100)]
     private ?string $brand = null;
 
-    // The language the product is written in, null for the site's own writing language - a translation lays another language over its texts, this says which one they were written in, which is what the merchant feed is split on (see ProductMerchantFeed)
+    // Language the product is written in, null for the site's, used to split the merchant feed
     #[Assert\Length(max: 5)]
     #[ORM\Column(length: 5, nullable: true)]
     private ?string $language = null;
 
-    // The age the product is meant for, written as a range ("3-8", "15-"), published as the graph's PeopleAudience. A string and not two columns: it is typed as it is printed, and schema.org's own two ages are read off it (see ProductSnippetBuilder), which is why the very format that builder reads is asked of the editor rather than accepted and then dropped in silence - the length being the column's own, which a free text field would overrun into a database error
+    // Age range as typed ("3-8", "15-") for PeopleAudience, format validated for ProductSnippetBuilder, column length capped
     #[Assert\Length(max: 20)]
     #[Assert\Regex(pattern: '/^\s*\d{1,3}\s*(?:-\s*\d{0,3})?\s*$/', message: 'label.age_invalid')]
     #[ORM\Column(length: 20, nullable: true)]
@@ -84,7 +84,7 @@ class Product implements \Stringable, HasBlocksInterface, TranslatedRowInterface
     #[ORM\Column(nullable: true)]
     private ?int $position = null;
 
-    // A product is written before it is sold: hidden, it stays out of the catalogue, of the sitemap, of the search and of every block, its sheet answering 404 in the meantime - an editor reads it through the preview action. The column defaults to false so an existing catalogue stays online the day it is created, the property to true so a product written from now on starts hidden
+    // Products start hidden (404, absent from listings), column default false keeping existing catalogues online
     #[ORM\Column(type: Types::BOOLEAN, options: ['default' => false])]
     private bool $hidden = true;
 
@@ -96,12 +96,12 @@ class Product implements \Stringable, HasBlocksInterface, TranslatedRowInterface
     #[ORM\Column(type: Types::BOOLEAN, options: ['default' => false])]
     private bool $template = false;
 
-    // The words printed on the recto of the card this product sells, beside its picture and the amount, i.e. what makes it a birthday card rather than a voucher. Held on the product and not on its items: the visual is what a customer picks, the amounts under it being that very card at three prices (see ProductItem::$giftCardValue). Null on everything that is not a gift card
+    // Words printed on the card front, held on the product as items are the same card at different prices, else null
     #[ORM\Column(length: 100, nullable: true)]
     #[Assert\Length(max: 100)]
     private ?string $giftCardText = null;
 
-    // Whether the code is hidden under a panel to be scratched off, the way a card on a rack is. Not decoration alone: scratched, the code is not written in the page at all and is asked for only once the panel is rubbed off, where a card sold without one prints it as it stands - and a page pasted into a chat is unfurled by a robot that fetches it and runs no script (see PaymentBundle's GiftCardController)
+    // Whether the code is scratch-hidden, then absent from the page until rubbed off, safe from preview robots
     #[ORM\Column(type: Types::BOOLEAN, options: ['default' => true])]
     private bool $giftCardScratch = true;
 
@@ -125,7 +125,7 @@ class Product implements \Stringable, HasBlocksInterface, TranslatedRowInterface
     #[ORM\OrderBy(['position' => \SortDirection::Ascending])]
     private Collection $blocks;
 
-    // The products an editor picked to go with this one, which the affinity calculation cannot know before anything has been sold. Deliberately one-way: "goes with" is not always mutual, a case going with a phone where the phone leads on its own
+    // Editor-picked companions, one-way on purpose and unlike affinity available before any sale
     #[ORM\ManyToMany(targetEntity: self::class)]
     #[ORM\JoinTable(name: 'shop_product_related')]
     #[ORM\OrderBy(['position' => \SortDirection::Ascending])]
@@ -145,7 +145,7 @@ class Product implements \Stringable, HasBlocksInterface, TranslatedRowInterface
         return (string) $this->title;
     }
 
-    // What this row says in the language being rendered, laid over the texts below and stored nowhere on the row: unmapped on purpose, Doctrine computing its changeset from the mapped properties and never from these getters, so a screen rendered in English cannot write English over the text the row was written in (see ShopTranslator, the only thing that sets it)
+    // Unmapped translation laid over texts at render so a translated screen cannot save it over the original
     /** @var array<string, string|null>|null */
     private ?array $translated = null;
 
@@ -237,7 +237,7 @@ class Product implements \Stringable, HasBlocksInterface, TranslatedRowInterface
         return $this->availableAt;
     }
 
-    // Whether the product is out, i.e. dated no later than today - the one reading of the release date the sheet, the graph, the basket and the recommendations share, ProductRepository::available() saying the same in DQL
+    // Released if dated no later than today, the single reading shared, like ProductRepository::available() in DQL
     public function isReleased(): bool
     {
         return null === $this->availableAt || $this->availableAt->format('Ymd') <= date('Ymd');
@@ -287,7 +287,7 @@ class Product implements \Stringable, HasBlocksInterface, TranslatedRowInterface
         return $this;
     }
 
-    // Whether this product is a card and not an article: answered off its items rather than stored twice, the amount being what makes one (see ProductItem::isGiftCard()). What the "gift card" fieldset of the back-office and the shop_gift_cards block both read
+    // Whether this is a gift card, derived from items (ProductItem::isGiftCard()) for back office and shop block
     public function isGiftCard(): bool
     {
         foreach ($this->items as $item) {
@@ -354,11 +354,8 @@ class Product implements \Stringable, HasBlocksInterface, TranslatedRowInterface
         return $this->items;
     }
 
-    /**
-     * The items the shop is standing behind, which is what the sheet lists and what the price, the badge and the offers of the graph are read from - getItems() above keeps holding them all, being what the back-office edits and what an export carries.
-     *
-     * @return Collection<int, ProductItem>
-     */
+    // Items the shop offers, used by sheet, price, badge and graph, getItems() keeping all for editing and export
+    /** @return Collection<int, ProductItem> */
     public function getVisibleItems(): Collection
     {
         return $this->items->filter(static fn (ProductItem $item): bool => !$item->isHidden());
@@ -422,7 +419,7 @@ class Product implements \Stringable, HasBlocksInterface, TranslatedRowInterface
         return $this;
     }
 
-    // A range written backwards is refused here rather than dropped by ProductSnippetBuilder::audience(), which is the very silence the format asked of the editor exists to avoid. Only reached once the pattern above matched, or a single value would raise two violations for the one mistake
+    // Rejects reversed age ranges that ProductSnippetBuilder::audience() would drop silently, after the pattern matched
     #[Assert\Callback]
     public function validateAgeRange(ExecutionContextInterface $context): void
     {
@@ -437,7 +434,7 @@ class Product implements \Stringable, HasBlocksInterface, TranslatedRowInterface
         }
     }
 
-    // Two items under one slug would share their anchor on the sheet, their sku in the graph and their row in an archive, so a new item whose title would give a slug already taken is refused where the editor typed it. Only a new one: an item keeps the slug it was given, so two saved items sharing one from before this check cannot be told apart by a rename, and must not lock the product
+    // New item slugs must be unique in the product (anchor, sku, archive), old duplicates not locking it
     #[Assert\Callback]
     public function validateItemSlugs(ExecutionContextInterface $context): void
     {
@@ -514,14 +511,14 @@ class Product implements \Stringable, HasBlocksInterface, TranslatedRowInterface
         return $this;
     }
 
-    // Lays what a language says over the texts this row was written with, for the render being built and no longer than that - only ShopTranslator calls it, and only on the front, a form screen having to go on reading the row
+    // Lays translated texts over written ones for one front render, only ShopTranslator calling it
     /** @param array<string, string|null> $values field => value */
     public function setTranslated(array $values): void
     {
         $this->translated = $values;
     }
 
-    // The text the row itself carries, whatever language is being rendered - what a language screen offers as the thing to translate, and what tells an untouched field from a written one (see ShopTranslator)
+    // The row's own text whatever the language, offered for translation and used to detect untouched fields
     public function getUntranslated(string $field): ?string
     {
         return match ($field) {

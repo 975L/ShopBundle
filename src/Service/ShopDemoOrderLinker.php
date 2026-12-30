@@ -18,14 +18,14 @@ use c975L\PaymentBundle\Enum\BasketStatus;
 use c975L\ShopBundle\Repository\ProductRepository;
 use c975L\UiBundle\Contract\DemoFixtureLinkerInterface;
 
-// The orders a demo shop has already taken, written once its catalogue is flushed: one posted and left unshipped for the guided project, one for a service, one charged below its total for the basket integrity check to catch
+// Orders a demo shop already took: one unshipped for the guided project, one for a service, one undercharged for the integrity check
 class ShopDemoOrderLinker implements DemoFixtureLinkerInterface
 {
     // Written down rather than taken from the clock: a demo is reloaded often, and "ordered yesterday" would say something else in every take of the same recorded sequence
     private const string ORDERED_PHYSICAL = '2026-02-24 10:34:00';
     private const string ORDERED_SERVICE = '2026-02-27 21:06:00';
 
-    // Relative, unlike the two above: the basket integrity check reads the last twelve months only, and a date written down would have this order drop out of it a year on. The first day of last month holds still for a whole month of takes
+    // Relative date, as the integrity check reads only twelve months; the first day of last month holds for a whole month of takes
     private const string ORDERED_MISMATCH = 'first day of last month 14:52';
 
     // In cents, what a promotional code took off the charge without ever being written onto the order
@@ -34,7 +34,7 @@ class ShopDemoOrderLinker implements DemoFixtureLinkerInterface
     // What a gateway hands back, made up here - no payment provider has been called, and none may be from a demo
     private const string GATEWAY = 'stripe';
 
-    // What an order is written in when the shop has not been told yet, which is where a demo starts: the guided project fills the setting in on camera, and an order placed before it still has to say what it was paid in
+    // Order currency when the shop setting is not yet filled, as the demo starts that way and the guided project fills it on camera
     private const string FALLBACK_CURRENCY = 'EUR';
 
     public function __construct(
@@ -71,7 +71,7 @@ class ShopDemoOrderLinker implements DemoFixtureLinkerInterface
             0,
         );
 
-        // Charged below what it adds up to, which the basket integrity check reports (a promotional code left off the order). A service, so the shipping screen still holds the one parcel its guided project marks as sent
+        // Charged below its total so the integrity check reports it; a service, so shipping still holds only the guided project's parcel
         $mismatch = $this->order(
             '2026-0116',
             self::ORDERED_MISMATCH,
@@ -95,11 +95,8 @@ class ShopDemoOrderLinker implements DemoFixtureLinkerInterface
         }
     }
 
-    /**
-     * One paid order, its lines copied off the catalogue the way a checkout copies them.
-     *
-     * @param array<string, int> $quantities product slug => how many of its first item
-     */
+    // One paid order, its lines copied from the catalogue as checkout does
+    /** @param array<string, int> $quantities product slug => how many of its first item */
     private function order(
         string $number,
         string $orderedAt,

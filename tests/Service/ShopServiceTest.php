@@ -202,7 +202,7 @@ class ShopServiceTest extends TestCase
         $this->assertSame(['cheap', 'medium', 'dear'], $this->titles());
     }
 
-    // Runs the listing and keeps the page it produced, which titles() reads. Every case below holds fewer products than a page, so the page is the whole listing and the order asserted on it is the order the service put it in
+    // Runs the listing and keeps the page for titles(); fixtures fit one page, so its order is the service's order
     private function paginate(ShopService $service, InputBag $query): void
     {
         $this->paginated = iterator_to_array($service->findAllProductsPaginated($query));

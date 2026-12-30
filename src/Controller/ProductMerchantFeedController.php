@@ -17,7 +17,7 @@ use Symfony\Component\HttpFoundation\Response;
 use Symfony\Component\HttpKernel\Exception\NotFoundHttpException;
 use Symfony\Component\Routing\Attribute\Route;
 
-// Serves the feed Google Merchant Center fetches on schedule (see ProductMerchantFeed) - rendered on request rather than written under public/ like the sitemaps, so a book added in the morning is in the next fetch without waiting for a deployment
+// Google Merchant Center feed (ProductMerchantFeed) rendered on request so new books need no deployment
 class ProductMerchantFeedController extends AbstractController
 {
     public function __construct(

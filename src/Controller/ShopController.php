@@ -34,7 +34,7 @@ class ShopController extends AbstractController
     ) {
     }
 
-    // INDEX - the same index in another language, the writing language keeping "/shop" byte for byte: the pattern holds the languages the site declares beside the one it is written in and matches nothing while there are none (see c975LConfigBundle::declareLocalesPattern), so a single-language shop only ever answers on the bare route
+    // Localised shop index, the writing language keeping "/shop" exactly, matching nothing on single-language shops
     #[Route(
         '/{_locale}/shop',
         name: 'shop_index_localized',
@@ -56,7 +56,7 @@ class ShopController extends AbstractController
         // Read once for the two things the index takes from it, the row being absent on a shop that never opened the back-office screen
         $settings = $this->shopSettingsRepository->findSingle();
 
-        // The language being read laid over the settings' intro, for this render and no longer: called here rather than on postLoad, the back office having to go on showing the text a row was written in (see ShopTranslator::apply). The listing, its count and its price bands are read by the template, inside the fragments caching them (see ShopListingExtension)
+        // Translated intro applied for this render only, not postLoad, so back office keeps the written text
         $this->shopTranslator->apply(null === $settings ? [] : [$settings]);
 
         return $this->negotiator->vary($request, $this->render(
@@ -80,7 +80,7 @@ class ShopController extends AbstractController
     )]
     public function termsOfSales(): Response
     {
-        // Steps aside for the page SiteBundle's default import already creates: that one renders the model through its block, carrying whatever the client customized, this one renders it as the bundle ships it - a site serving both would publish two different contracts. Read on the registered bundles rather than with class_exists(): what matters is what the app booted, not what happens to sit in vendor/
+        // Steps aside for SiteBundle's imported page to avoid two contracts, checking registered bundles not class_exists()
         if (array_key_exists(self::SITE_BUNDLE, (array) $this->getParameter('kernel.bundles'))) {
             throw $this->createNotFoundException();
         }

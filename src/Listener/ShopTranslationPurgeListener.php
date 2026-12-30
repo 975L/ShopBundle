@@ -21,7 +21,7 @@ use Doctrine\ORM\Event\PostRemoveEventArgs;
 use Doctrine\ORM\Event\PreRemoveEventArgs;
 use Doctrine\ORM\Events;
 
-// Takes a row's translations away with the row, the way SiteBundle's PageTranslationPurgeListener does for a page: translations name their owner rather than pointing at it (see UiBundle's Translation), so no foreign key takes them along and a new row landing on a deleted one's id would inherit its translated name - a variant taken out of its product's collection reaching this through orphanRemoval like any other removal
+// Removes a row's translations with it, else a reused id would inherit them since no foreign key links them
 #[AsDoctrineListener(event: Events::preRemove)]
 #[AsDoctrineListener(event: Events::postRemove)]
 class ShopTranslationPurgeListener

@@ -16,7 +16,7 @@ use Symfony\Component\Routing\Exception\ExceptionInterface;
 use Symfony\Component\Routing\RouterInterface;
 use Twig\Environment;
 
-// Draws a product the site search answered from as the shop's own card, with its price and, when it is sold as a single item, its basket button - the product urls told apart by the router itself, so a localized one is recognised like the others
+// Draws a product found by site search as the shop's card, with price and basket button when single-item; the router tells localized urls apart
 class ShopAiSearchCardProvider implements AiSearchCardProviderInterface
 {
     public function __construct(

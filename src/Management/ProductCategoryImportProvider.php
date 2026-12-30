@@ -16,7 +16,7 @@ use c975L\ShopBundle\Repository\ProductCategoryRepository;
 use c975L\UiBundle\Management\BlockDataImporter;
 use Doctrine\ORM\EntityManagerInterface;
 
-// Imports a "shop_product_category" content export (see ProductCategoryExportProvider), matched by slug - deliberately independent of the product section, which creates a named category on the fly, so the two import correctly in either order
+// Imports "shop_product_category" by slug, independent of products which create categories on the fly
 class ProductCategoryImportProvider implements ImportProviderInterface
 {
     public const string KIND = 'shop_product_category';
@@ -61,7 +61,7 @@ class ProductCategoryImportProvider implements ImportProviderInterface
         return ['created' => $created, 'updated' => $updated];
     }
 
-    // Existing Blocks have no natural key to match the imported ones against, so the whole collection is replaced - BlockRemovalListener removes the orphaned rows (and their Medias) on flush, same as ProductImportProvider
+    // Blocks have no natural key, so the collection is replaced, BlockRemovalListener removing orphans and media
     private function replaceBlocks(ProductCategory $category, array $blocksData, ?string $filesDir): void
     {
         foreach ($category->getBlocks()->toArray() as $existingBlock) {

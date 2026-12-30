@@ -19,10 +19,7 @@ interface MediaServiceInterface
      */
     public function findAll(): array;
 
-    /**
-     * Blanks out the row of a media whose file is gone from disk, so the database stops advertising it.
-     *
-     * @param string $file the stored file name to look the media up by
-     */
+    // Blanks out the row of a media whose file is gone from disk, so the database stops advertising it.
+    /** @param string $file the stored file name to look the media up by */
     public function updateDatabaseByName(string $file): void;
 }

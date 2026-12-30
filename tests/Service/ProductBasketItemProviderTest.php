@@ -344,7 +344,7 @@ class ProductBasketItemProviderTest extends TestCase
         $this->assertNull($provider->getWeight(['item' => ['weight' => 400, 'service' => true], 'quantity' => 1]));
     }
 
-    // An order is a snapshot frozen the day it was placed, and one taken before this bundle weighed anything carries no such key - it counts as nothing, never as zero, a catalogue half weighed pricing a parcel as if the rest of it were feathers
+    // Old order snapshots lack weight and count as nothing, never zero, or a half-weighed catalogue would misprice parcels
     public function testAnArticleThatIsNotWeighedCountsAsNothing(): void
     {
         $provider = $this->createProvider();

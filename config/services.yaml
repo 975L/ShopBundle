@@ -13,12 +13,12 @@ services:
             - { name: 'ui.stylesheet', priority: 10 }
             - { name: 'ui.management_stylesheet' }
 
-    # Same reading as UiBundle's own limiters: c975LShopBundle prepends "shop_stock_alert" itself, so the public subscription route is never served unlimited, and a site that took the limiter away still gets a controller rather than a container that refuses to compile
+    # The bundle prepends the "shop_stock_alert" limiter so the route is never unlimited, and a site removing it still compiles
     c975L\ShopBundle\Controller\ProductItemStockAlertController:
         arguments:
             $stockAlertLimiterFactory: '@?limiter.shop_stock_alert'
 
-    # Block kinds registered in UiBundle - every one of them resolves its content live at render time (see ShopBlockExtension), so they are all cached under the catalog tags ShopBlockCacheTagProvider applies and ShopCacheInvalidationListener drops, rather than left uncached
+    # Block kinds resolve content live, so they are cached under catalog tags from ShopBlockCacheTagProvider and dropped by the listener
     shop.block.products:
         class: stdClass
         tags:
@@ -105,7 +105,7 @@ services:
               translatable: 'title'
               template: '@c975LShop/blocks/Search.html.twig'
               pickable: true
-              # The one kind of the eight that is not cached: it renders a Live Component, whose markup carries the props checksum and the csrf token of the current session - the very reason UiBundle's own "form" kind is not cached either
+              # Only uncached kind: its Live Component markup carries the session's props checksum and CSRF token, like UiBundle's "form"
               cacheable: false
 
     shop.block.recommendations:
@@ -123,7 +123,7 @@ services:
               pickable: true
               cacheable: true
 
-    # The two kinds composing a product sheet rather than a page: left without a slug they show the product of the sheet they sit on, which is what "shop_product" - the context ProductCrudController declares - offers them on. The two slot contexts come with it so the buy table can sit in a column of a "flex_columns" placed on that same sheet
+    # Product sheet kinds show the sheet's product without a slug, offered on "shop_product" plus slot contexts for "flex_columns"
     shop.block.product_items:
         class: stdClass
         tags:

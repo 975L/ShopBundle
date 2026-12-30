@@ -15,12 +15,7 @@ use PHPUnit\Framework\TestCase;
 use Symfony\Component\Translation\Loader\XliffFileLoader;
 use Symfony\Component\Translation\Translator;
 
-/**
- * What this bundle seeds into a site's EmailTemplate rows.
- *
- * Built against the real catalogues rather than a stub translator: a mistyped key is not an error anywhere, trans()
- * hands back the key itself, and it would be that string - not the sentence - that gets seeded and then mailed.
- */
+// Checks seeded emails against real catalogues, since a mistyped key would be seeded and mailed as is
 class ShopEmailTemplateProviderTest extends TestCase
 {
     // The one email this bundle sends on its own account, written in the three languages it ships
@@ -49,12 +44,7 @@ class ShopEmailTemplateProviderTest extends TestCase
         }
     }
 
-    /**
-     * The placeholders the sentences carry are exactly the ones the service fills in.
-     *
-     * A "{{ }}" nobody fills is mailed as itself, and a value nobody placed is dropped in silence: both are only
-     * ever noticed by the customer who receives the message.
-     */
+    // Sentence placeholders must match those the service fills, else raw braces are mailed or a value is silently dropped
     public function testEveryPlaceholderIsOneTheServiceFillsIn(): void
     {
         $filled = ['item_title', 'product_url', 'unsubscribe_url'];

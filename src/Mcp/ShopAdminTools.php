@@ -18,7 +18,7 @@ use c975L\ShopBundle\Service\ProductTrash;
 use Doctrine\ORM\EntityManagerInterface;
 use Mcp\Server\Exception\ToolCallException;
 
-// The rest of the catalog's screens, an administrator's like every one of them: a product's items with their prices and stock, its sheet beyond its texts, shown or hidden, the recycle bin, and the shop page's intro
+// The other admin-only catalog screens: item prices and stock, sheet beyond its texts, visibility, recycle bin and the shop page's intro
 class ShopAdminTools
 {
     // The fields of an item an agent writes

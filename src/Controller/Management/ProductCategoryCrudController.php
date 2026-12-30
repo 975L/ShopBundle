@@ -100,7 +100,7 @@ class ProductCategoryCrudController extends AbstractCrudController
 
     public function configureFields(string $pageName): iterable
     {
-        // The very same edit screen, opened on another language: what that language says of this row, and nothing else. A price, a stock, a slug and a reference are the same in every language and are written on the screen the row was written on (see ContentLocaleScreen)
+        // Edit screen in another language holds only translatable text, shared values staying on the writing screen
         $contentLocale = Crud::PAGE_EDIT === $pageName ? $this->contentLocale() : null;
         if (null !== $contentLocale) {
             return $this->translationFields($contentLocale);
@@ -126,7 +126,7 @@ class ProductCategoryCrudController extends AbstractCrudController
                 ->setLabel(t('label.position', [], 'shop'))
                 ->setRequired(false),
 
-            // Blocks: what the category page says around its listing, composed with UiBundle's kinds - the same collection a product sheet holds, minus the context that offers the two sheet-only kinds, which have no product to read here
+            // Category page blocks around the listing, UiBundle kinds without the two sheet-only ones needing a product
             FormField::addFieldset(t('label.blocks', [], 'shop'))
                 ->hideOnIndex(),
             CollectionField::new('blocks')
@@ -160,14 +160,14 @@ class ProductCategoryCrudController extends AbstractCrudController
             ->linkToCrudAction('exportSelection'));
         $actions->setPermission('exportSelection', $role);
 
-        // Opens the public page of the category on the site, in a new tab - hidden while the category has no slug yet or holds no product on sale, either of which would point at a page answering 404 (see ProductCategoryController::display)
+        // Opens the category page in a new tab, hidden without slug or product on sale since it would 404
         $viewOnSiteAction = Action::new('viewOnSite', t('action.view_on_site', [], 'shop'), 'fa fa-external-link-alt')
             ->linkToUrl(fn (ProductCategory $category): string => $this->generateUrl('category_display', ['slug' => $category->getSlug()]))
             ->setHtmlAttributes(['target' => '_blank'])
             ->displayIf(fn (ProductCategory $category): bool => '' !== (string) $category->getSlug() && $this->isListed($category))
         ;
 
-        // Opens the first language screen straight from the list, the way SiteBundle's pages are translated - the tabs above a sheet already opened are the only other way in, and a translation screen nobody finds translates nothing
+        // Opens the first language screen from the list, as translation tabs inside sheets would go unfound
         $translateAction = $this->contentLocaleScreen
             ->action('translate', t('action.translate', [], 'shop'), 'fa fa-language', $this->shopTranslator->getTranslatableLocales())
             ->displayIf(fn (ProductCategory $category): bool => $this->shopTranslator->isActive())
@@ -250,7 +250,7 @@ class ProductCategoryCrudController extends AbstractCrudController
         return $this->tableExporter->export(ExportFormat::Json, self::TABLE, $this->fetchExportRows());
     }
 
-    // Exports the checked categories as a downloadable zip, meant to be re-uploaded elsewhere via ConfigBundle's ContentImportController (see ProductCategoryImportProvider) - restricted to the site's admin role, see configureActions()
+    // Exports checked categories as a zip for ContentImportController re-upload, admin role only
     #[AdminRoute]
     public function exportSelection(AdminContext $context, BatchActionDto $batchActionDto): Response
     {
@@ -281,7 +281,7 @@ class ProductCategoryCrudController extends AbstractCrudController
         return $this->contentLocaleScreen->locale($this->shopTranslator->getTranslatableLocales());
     }
 
-    // Each translatable text, holding what that language already says or the source between brackets where it says nothing yet - unmapped, all of them, what is written here belonging to the translation table and mapped back overwriting the text the shop was written in
+    // Translatable texts filled with translation or bracketed source, unmapped so they never overwrite the original
     /** @return list<FieldInterface> */
     private function translationFields(string $locale): array
     {
@@ -297,7 +297,7 @@ class ProductCategoryCrudController extends AbstractCrudController
                 ->setRequired(false)
                 ->setFormTypeOption('mapped', false)
                 ->setFormTypeOption('data', $values['name']),
-            // The very type the writing screen declares: a description is rich text there, and translating it through a plain textarea showed the markup as source and stored the answer stripped of it. Donovan goes with the textarea, the form theme only ever putting it under one
+            // Same rich text type as writing since a textarea stripped markup, Donovan being offered only under a textarea
             TextEditorField::new('description')
                 ->setLabel(t('label.description', [], 'shop'))
                 ->setRequired(false)

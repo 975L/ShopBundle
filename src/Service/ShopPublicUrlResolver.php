@@ -16,7 +16,7 @@ use c975L\ConfigBundle\Service\SiteLocales;
 use Symfony\Component\Routing\Exception\ExceptionInterface as RoutingExceptionInterface;
 use Symfony\Component\Routing\Generator\UrlGeneratorInterface;
 
-// Builds the public urls of the three screens this bundle answers - the single place they are spelled, so a breadcrumb, a sitemap and a hreflang group can never drift from one another. Same shape as SiteBundle's PagePublicUrlResolver and BookBundle's BookPublicUrlResolver: the host comes from "site-url" rather than from the request context, since the sitemap is written from a cron command where there is no request to carry it
+// Single place building public urls of the three screens, host taken from "site-url" since cron writes the sitemap without a request
 class ShopPublicUrlResolver
 {
     public function __construct(
@@ -36,7 +36,7 @@ class ShopPublicUrlResolver
         return null === $siteUrl ? null : $siteUrl . $this->urlGenerator->generate($route, $parameters);
     }
 
-    // The same screen absolute, in the language the page around it is being read in - what a breadcrumb prints and what the BreadcrumbList declares, falling back on the router's own absolute url while "site-url" isn't configured
+    // Absolute url in the current language for breadcrumb and BreadcrumbList, falling back to the router's when "site-url" is unset
     /** @param array<string, mixed> $parameters */
     public function resolveLocalizedUrl(string $route, array $parameters = []): string
     {
@@ -47,7 +47,7 @@ class ShopPublicUrlResolver
             : $siteUrl . $this->localizedUrlGenerator->path($route, $parameters);
     }
 
-    // One absolute url per language the screen answers in, for a sitemap's alternates - empty below two languages, while "site-url" is unconfigured, and where the writing language is missing, a group naming itself alone repeating the canonical and one not naming itself being invalid (the contract of PagePublicUrlResolver::alternatesFor())
+    // One absolute url per language for sitemap alternates, empty below two languages, without "site-url" or without the writing language
     /**
      * @param array<string, mixed> $parameters
      * @param list<string>         $locales
@@ -74,7 +74,7 @@ class ShopPublicUrlResolver
         return $alternates;
     }
 
-    // A named language rather than the one being read: the sitemap is written without a request, so the localised twin is asked of the router directly - the suffix being the generator's own, a renamed pair stays one thing to change
+    // Takes a named language, since the sitemap is written without a request and the router is asked for the localised route directly
     /** @param array<string, mixed> $parameters */
     private function pathFor(string $route, array $parameters, string $locale): string
     {

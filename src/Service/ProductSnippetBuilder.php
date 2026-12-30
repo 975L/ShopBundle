@@ -16,10 +16,10 @@ use c975L\ShopBundle\Entity\ProductItem;
 use c975L\UiBundle\Service\JsonLdBuilder;
 use c975L\UiBundle\Service\RatingSnippetBuilder;
 
-// Builds the schema.org graph a product sheet publishes as JSON-LD, assembled here rather than as microdata, which leaves an empty node behind on an empty field - the one place of the ecosystem emitting an "offers" node, BookBundle leaving it out of its Book graph so the two never publish a price twice
+// Builds a product sheet's JSON-LD (microdata would leave empty nodes), the only place emitting "offers" so prices are never published twice
 class ProductSnippetBuilder
 {
-    // The state an item is sold in, as the column stores it and as schema.org names it - Google reads it for its merchant listings, and it is stated per item because the same product can be sold new and second-hand
+    // Item condition, as stored and as schema.org names it, stated per item since a product can be sold new and second-hand
     public const CONDITIONS = [
         'new' => 'https://schema.org/NewCondition',
         'used' => 'https://schema.org/UsedCondition',
@@ -33,7 +33,7 @@ class ProductSnippetBuilder
     private const string PRE_ORDER = 'https://schema.org/PreOrder';
     private const string IN_STOCK = 'https://schema.org/InStock';
 
-    // Shipping and returns are PaymentBundle's configuration, this bundle only publishing what the sheet displays - the state service being the one the cards and the sheet read their prices from, a struck-through price and the graph's list price can never disagree
+    // Shipping and returns come from PaymentBundle; prices come from the state service so struck-through and graph list prices never disagree
     public function __construct(
         private readonly ProductStateServiceInterface $productStateService,
         private readonly RatingSnippetBuilder $ratingSnippetBuilder,
@@ -42,7 +42,7 @@ class ProductSnippetBuilder
     ) {
     }
 
-    // $imageUrl and $url are resolved by the caller, only a template turning an attached media into an absolute url; $withRating is the sheet's own condition, so a rich result never shows stars a visitor cannot find on the page
+    // $imageUrl and $url are resolved by the caller; $withRating follows the sheet so rich results never show stars the page lacks
     public function buildProduct(Product $product, ?string $imageUrl = null, ?string $url = null, bool $withRating = false): array
     {
         $name = trim((string) $product->getTitle());
@@ -59,14 +59,14 @@ class ProductSnippetBuilder
             'url' => trim((string) $url),
             'description' => $this->jsonLdBuilder->plainText($product->getDescription()),
             'image' => trim((string) $imageUrl),
-            // What Google Merchant Center declines a branded offer for not naming, and what stands for a global identifier on an item without a barcode. A product naming no maker carries the shop's own name, PaymentBundle's node as on a gallery print
+            // Brand node Merchant Center requires, standing in for a global identifier when there is no barcode; defaults to the shop's name
             'brand' => $this->offerSnippetBuilder->brand($product->getBrand()),
             'category' => $this->category($product),
-            // Who the product is meant for, which schema.org says of a Product through an audience and never through the typicalAgeRange a book carries - that property belongs to a CreativeWork, and Google reads this one on a merchant listing
+            // Target audience expressed as schema.org audience, not typicalAgeRange, which belongs to CreativeWork and Google reads this one
             'audience' => $this->audience($product),
             // What the sheet prints above the description, said where a search engine reads it - the node is UiBundle's, which owns the votes and knows the scale they were cast on
             'aggregateRating' => $withRating ? $this->ratingSnippetBuilder->build('shop_product', (int) $product->getId()) : [],
-            // One Offer per purchasable item rather than a single AggregateOffer: the items of one product are free to be priced in different currencies, which no aggregate can express, and each carries its own availability
+            // One Offer per purchasable item rather than AggregateOffer, since items may use different currencies and each has its own availability
             'offers' => $this->offers($product, $url),
         ]);
     }
@@ -78,7 +78,7 @@ class ProductSnippetBuilder
         return $this->jsonLdBuilder->breadcrumb($trail);
     }
 
-    // The products a listing prints, as the ItemList a search engine reads a catalog page through: each element points at the sheet holding the product's own Product node, so a price is published once (see UiBundle's JsonLdBuilder)
+    // Listing as an ItemList pointing at product sheets, so each price is published once (see UiBundle's JsonLdBuilder)
     /**
      * @param list<array{name: string, url: string}> $products the cards in the order the page shows them
      * @param int                                    $offset   how many products the pages before this one already listed
@@ -94,7 +94,7 @@ class ProductSnippetBuilder
         return $this->jsonLdBuilder->encode($snippet);
     }
 
-    // The two ages schema.org reads, off the one range an editor types ("3-8", "15-" from 15 up): a bare minimum is a range of its own, an empty or unreadable one publishes no node at all rather than a node saying nothing
+    // Splits the editor's age range ("3-8", "15-") into schema.org's two ages; an empty or unreadable value publishes no node
     private function audience(Product $product): array
     {
         if (1 !== preg_match('/^\s*(\d{1,3})\s*-?\s*(\d{1,3})?\s*$/', (string) $product->getAge(), $ages)) {
@@ -143,7 +143,7 @@ class ProductSnippetBuilder
                 'url' => '' === trim((string) $url) ? '' : trim((string) $url) . '#' . $slug,
                 // The shop's own reference when it states one, the slug otherwise - which is what every offer of this graph carried before the column existed
                 'sku' => '' === trim((string) $item->getSku()) ? $slug : trim((string) $item->getSku()),
-                // The barcode number, which is what lets a comparison engine recognize the same product sold by someone else. A product made in-house carries none, and claiming one it does not have is worse than publishing nothing
+                // Barcode for comparison engines; in-house products have none, and claiming a false one is worse than publishing nothing
                 'gtin' => trim((string) $item->getGtin()),
                 // What the item's card says under its title, carried as the words only, like the product's own description
                 'description' => $this->jsonLdBuilder->plainText($item->getDescription()),
@@ -164,7 +164,7 @@ class ProductSnippetBuilder
         return $offers;
     }
 
-    // The price the item was sold for before the current one, empty unless the state service holds it to be a real one - the sheet and the graph then say the same thing or say nothing, rather than one of them publishing an offer the other does not show
+    // Former price, empty unless the state service holds it real, so sheet and graph agree
     private function listPrice(ProductItem $item): array
     {
         $before = $this->productStateService->getItemPriceBefore($item);
@@ -181,7 +181,7 @@ class ProductSnippetBuilder
         ];
     }
 
-    // What the Shipping component of the sheet already states, said again where a search engine reads it - the node is PaymentBundle's, which owns the grid and the destination. A service is rendered, never posted: the rule is ProductBasketItemProvider's, so a graph and a delivery note never disagree. The price tells it whether the article alone ships free
+    // Restates the sheet's Shipping component for search engines using PaymentBundle's node; services are never posted, price tells free shipping
     private function shippingDetails(ProductItem $item): array
     {
         return true === $item->isService() ? [] : $this->offerSnippetBuilder->shippingDetails($item->getWeight(), $this->isDownloaded($item), $item->getPrice());

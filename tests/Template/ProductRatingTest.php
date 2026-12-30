@@ -12,7 +12,7 @@ namespace c975L\ShopBundle\Tests\Template;
 
 use PHPUnit\Framework\TestCase;
 
-// What the sheet asks UiBundle's rating widget for, and what a deletion owes it back - a rating names its owner (see c975L\UiBundle\Entity\Rating) rather than relating to it, so nothing cascades it. Nothing renders or runs here, so both contracts are read where they are written
+// Checks by reading sources what the sheet asks of UiBundle's rating widget and that deletion cleans ratings, which nothing cascades
 class ProductRatingTest extends TestCase
 {
     private const string SHEET = 'templates/product/display.html.twig';
@@ -62,7 +62,7 @@ class ProductRatingTest extends TestCase
         $this->assertSame('true', $entry[0]['value']);
     }
 
-    // The votes, the wishlists and the reviews are dropped where the product is removed for good - the one method the row button and the batch action of the bin share - and nowhere else: one sitting in the trash can still be restored, and it must find all three where it left them
+    // Votes, wishlists and reviews are dropped only on permanent removal, so a trashed product restores with all three
     public function testTheRatingsAreDroppedOnThePermanentDeletionAlone(): void
     {
         $crud = $this->read(self::TRASH);

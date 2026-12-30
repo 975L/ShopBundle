@@ -12,7 +12,7 @@ namespace c975L\ShopBundle\Tests\Template;
 
 use PHPUnit\Framework\TestCase;
 
-// A template is compiled by the first request that renders it and by nothing here, so a syntax dropped by Twig 3 goes unnoticed until a page is opened - and a block kind is opened on a consuming site, never in this repository
+// Templates compile only on first render, so syntax Twig 3 dropped goes unnoticed, block kinds being opened only on consuming sites
 class TwigSyntaxTest extends TestCase
 {
     // "{% for x in y if condition %}" was dropped in Twig 3: it is a SyntaxError now, not a deprecation, and "|filter()" is what replaces it

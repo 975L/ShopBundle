@@ -17,7 +17,7 @@ use c975L\ShopBundle\Service\ShopBlockCacheInvalidator;
 use c975L\ShopBundle\Service\ShopTranslatedLocales;
 use Symfony\Contracts\Translation\TranslatorInterface;
 
-// Exposes the shop's public pages as SiteBundle Menu targets: the catalog itself, and one entry per category - only the target is stored, the url being generated at render time, so a renamed route prefix or slug leaves no menu item behind
+// Menu targets for catalogue and categories, only the target stored so renamed urls leave nothing behind
 class LinkableRouteProvider implements LinkableRouteProviderInterface, LinkableRouteCacheTagsInterface
 {
     // What a category entry is keyed on, its id following - the menu item stores it as "route:shop_category.12"

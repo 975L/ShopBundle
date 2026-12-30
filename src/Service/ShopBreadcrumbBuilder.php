@@ -14,7 +14,7 @@ use c975L\ShopBundle\Entity\Product;
 use c975L\ShopBundle\Entity\ProductCategory;
 use Symfony\Contracts\Translation\TranslatorInterface;
 
-// The trail leading to a shop page, built once and read twice - the nav printed above the page and the BreadcrumbList a search engine shows - so the markup never claims a trail the visitor is not shown. Every level is read in the language the page around it is being read in: a visitor on "/en/shop/products/x" clicking the trail stays in English, and the graph describes the page he really has open
+// Builds the trail once for both the nav and BreadcrumbList, each level in the page's language so markup never claims an unshown trail
 class ShopBreadcrumbBuilder
 {
     public function __construct(
@@ -23,11 +23,8 @@ class ShopBreadcrumbBuilder
     ) {
     }
 
-    /**
-     * The levels leading to a product's sheet, in reading order, the sheet itself last.
-     *
-     * @return list<array{name: string, url: string}>
-     */
+    // The levels leading to a product's sheet, in reading order, the sheet itself last.
+    /** @return list<array{name: string, url: string}> */
     public function forProduct(Product $product): array
     {
         $trail = [$this->shopLevel()];
@@ -46,17 +43,14 @@ class ShopBreadcrumbBuilder
         return $trail;
     }
 
-    /**
-     * The levels leading to a category's page, in reading order, the page itself last.
-     *
-     * @return list<array{name: string, url: string}>
-     */
+    // The levels leading to a category's page, in reading order, the page itself last.
+    /** @return list<array{name: string, url: string}> */
     public function forCategory(ProductCategory $category): array
     {
         return [$this->shopLevel(), $this->categoryLevel($category)];
     }
 
-    // The shop's own front page, which is where every trail of this bundle starts - and not the site's home page, whose route belongs to whichever bundle draws the site, whereas this one runs without any of them
+    // The shop's front page, where every trail starts, not the site home page whose route belongs to another bundle
     private function shopLevel(): array
     {
         return [

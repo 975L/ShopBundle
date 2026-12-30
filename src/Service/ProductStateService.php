@@ -14,7 +14,7 @@ use c975L\ConfigBundle\Service\ConfigServiceInterface;
 use c975L\ShopBundle\Entity\Product;
 use c975L\ShopBundle\Entity\ProductItem;
 
-// Everything a product card shows besides its own columns - price, formats, availability - is read from its items by the listing, the sheet and the "shop_product" block alike, so it is resolved once here, and only over the published items, one taken offline setting neither price nor format
+// Resolves price, formats and availability from published items once, for listing, sheet and "shop_product" block alike
 class ProductStateService implements ProductStateServiceInterface
 {
     // How long a product wears the "new" badge, counted from its creation date
@@ -57,7 +57,7 @@ class ProductStateService implements ProductStateServiceInterface
         ];
     }
 
-    // The price an item was sold for before the current one, null unless it is genuinely above it - a value left behind by an offer that ended, or typed below the price, publishes nothing rather than a discount of zero or less
+    // Former price, null unless genuinely above current, so a leftover or mistyped value never publishes a discount of zero or less
     public function getItemPriceBefore(ProductItem $item): ?int
     {
         $before = $item->getPriceBefore();

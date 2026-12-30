@@ -34,7 +34,7 @@ class ProductsBlockType extends AbstractBlockType
                 'label' => 'label.block_title',
                 'required' => false,
             ])
-            // A category deleted or renamed since simply drops out of the list, and the block has to be re-pointed before its page can be saved again - better than silently rendering the whole shop instead of the one category it was set to
+            // A deleted or renamed category drops out and the block must be re-pointed rather than showing the whole shop
             ->add('categorySlug', ChoiceType::class, [
                 'label' => 'label.block_category',
                 'choices' => $this->choices->categories(),

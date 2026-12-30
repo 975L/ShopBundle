@@ -29,7 +29,7 @@ use Symfony\Component\Filesystem\Filesystem;
 use Symfony\Component\String\Slugger\AsciiSlugger;
 use Symfony\Contracts\Translation\TranslatorInterface;
 
-// Guards what a copy of a product carries: the files are copied on the disk rather than shared with the original, which deleting one product would take from the other, and what points back at the product itself is repointed at the copy
+// Guards product copies: files are copied on disk, not shared, and back-references to the product are repointed at the copy
 class ProductDuplicatorTest extends TestCase
 {
     private string $projectDir;

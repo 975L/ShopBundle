@@ -15,7 +15,7 @@ use c975L\ShopBundle\Entity\ProductCategory;
 use c975L\ShopBundle\Repository\ProductCategoryRepository;
 use c975L\UiBundle\Management\BlockDataExporter;
 
-// Serializes ProductCategories into the shape ContentExporter/ProductCategoryImportProvider expect, shared by ProductCategoryCrudController::exportSelection() and exportAll() below - the only files a category carries are its blocks', which products belong to it travelling with the products themselves
+// Serialises categories for ContentExporter and ProductCategoryImportProvider, files being only block media
 class ProductCategoryExportProvider implements ExportProviderInterface
 {
     public function __construct(
