@@ -1,0 +1,31 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="no" datatype="plaintext" original="site_config.fr.xlf">
+        <body>
+            <trans-unit id="v7.3IEh">
+                <source>description.shop_favorites</source>
+                <target>Viser et hjerte på produktsiden, og på hvert miniatyrbilde i butikken, for å legge produktet til side. Listen finnes på /favorites, og følger kunden fra enhet til enhet når han eller hun er logget inn</target>
+            </trans-unit>
+            <trans-unit id="L4uaR7U">
+                <source>description.shop_rating</source>
+                <target>Gjør det mulig å gi en vurdering på produktsiden og på hvert miniatyrbilde i butikken. Ikonet og skalaen stilles inn i de generelle innstillingene</target>
+            </trans-unit>
+            <trans-unit id="kbgSvT0">
+                <source>description.shop_test_mode</source>
+                <target>Sett til true for å varsle alle besøkende om at butikken er under oppbygging: ingenting selges eller sendes faktisk</target>
+            </trans-unit>
+            <trans-unit id="qCudWQK">
+                <source>label.shop_favorites</source>
+                <target>Ønskeliste</target>
+            </trans-unit>
+            <trans-unit id="gGpasr_">
+                <source>label.shop_rating</source>
+                <target>Vurderinger fra kunder</target>
+            </trans-unit>
+            <trans-unit id="uGkJUfp">
+                <source>label.shop_test_mode</source>
+                <target>Testmodus for butikken</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

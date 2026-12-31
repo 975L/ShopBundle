@@ -1,0 +1,31 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="pt" datatype="plaintext" original="site_config.fr.xlf">
+        <body>
+            <trans-unit id="v7.3IEh">
+                <source>description.shop_favorites</source>
+                <target>Mostra na ficha de um produto, e em cada miniatura da loja, um coração para o pôr de lado. A lista encontra-se em /favorites, e acompanha o cliente de um dispositivo para outro se este tiver sessão iniciada</target>
+            </trans-unit>
+            <trans-unit id="L4uaR7U">
+                <source>description.shop_rating</source>
+                <target>Mostra na ficha de um produto, e em cada miniatura da loja, a possibilidade de o classificar. O ícone e a escala definem-se nas definições gerais</target>
+            </trans-unit>
+            <trans-unit id="kbgSvT0">
+                <source>description.shop_test_mode</source>
+                <target>Pôr a true para avisar cada visitante de que a loja está em instalação: nada é realmente vendido nem expedido</target>
+            </trans-unit>
+            <trans-unit id="qCudWQK">
+                <source>label.shop_favorites</source>
+                <target>Lista de desejos</target>
+            </trans-unit>
+            <trans-unit id="gGpasr_">
+                <source>label.shop_rating</source>
+                <target>Classificações dos clientes</target>
+            </trans-unit>
+            <trans-unit id="uGkJUfp">
+                <source>label.shop_test_mode</source>
+                <target>Modo de teste da loja</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

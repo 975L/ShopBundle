@@ -1,0 +1,31 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="de" datatype="plaintext" original="site_config.fr.xlf">
+        <body>
+            <trans-unit id="v7.3IEh">
+                <source>description.shop_favorites</source>
+                <target>Zeigt auf der Seite eines Produkts und auf jedem Miniaturbild des Shops ein Herz an, um es zu merken. Die Liste ist unter /favorites zu finden und folgt eingeloggten Kunden von einem Gerät zum anderen</target>
+            </trans-unit>
+            <trans-unit id="L4uaR7U">
+                <source>description.shop_rating</source>
+                <target>Zeigt auf der Seite eines Produkts und auf jedem Miniaturbild des Shops die Möglichkeit an, es zu bewerten. Symbol und Skala werden in den allgemeinen Einstellungen festgelegt</target>
+            </trans-unit>
+            <trans-unit id="kbgSvT0">
+                <source>description.shop_test_mode</source>
+                <target>Auf true setzen, um alle Besucher darauf hinzuweisen, dass der Shop noch eingerichtet wird: Es wird nichts wirklich verkauft oder versendet</target>
+            </trans-unit>
+            <trans-unit id="qCudWQK">
+                <source>label.shop_favorites</source>
+                <target>Wunschliste</target>
+            </trans-unit>
+            <trans-unit id="gGpasr_">
+                <source>label.shop_rating</source>
+                <target>Kundenbewertungen</target>
+            </trans-unit>
+            <trans-unit id="uGkJUfp">
+                <source>label.shop_test_mode</source>
+                <target>Testmodus des Shops</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

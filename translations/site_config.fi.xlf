@@ -1,0 +1,31 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="fi" datatype="plaintext" original="site_config.fr.xlf">
+        <body>
+            <trans-unit id="v7.3IEh">
+                <source>description.shop_favorites</source>
+                <target>Näyttää tuotesivulla ja kaupan jokaisessa pikkukuvassa sydämen, jolla tuotteen voi panna talteen. Luettelo löytyy osoitteesta /favorites, ja se seuraa asiakasta laitteelta toiselle, jos hän on kirjautunut</target>
+            </trans-unit>
+            <trans-unit id="L4uaR7U">
+                <source>description.shop_rating</source>
+                <target>Näyttää tuotesivulla ja kaupan jokaisessa pikkukuvassa mahdollisuuden arvostella tuotteen. Kuvake ja asteikko määritetään yleisissä asetuksissa</target>
+            </trans-unit>
+            <trans-unit id="kbgSvT0">
+                <source>description.shop_test_mode</source>
+                <target>Aseta arvoksi true, kun haluat kertoa jokaiselle kävijälle, että kauppaa ollaan vasta rakentamassa: mitään ei todellisuudessa myydä eikä lähetetä</target>
+            </trans-unit>
+            <trans-unit id="qCudWQK">
+                <source>label.shop_favorites</source>
+                <target>Toivelista</target>
+            </trans-unit>
+            <trans-unit id="gGpasr_">
+                <source>label.shop_rating</source>
+                <target>Asiakkaiden arvosanat</target>
+            </trans-unit>
+            <trans-unit id="uGkJUfp">
+                <source>label.shop_test_mode</source>
+                <target>Kaupan testitila</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

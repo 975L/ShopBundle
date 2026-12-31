@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="nl" datatype="plaintext" original="validators.en.xlf">
+        <body>
+            <trans-unit id="zyiGivt">
+                <source>label.age_invalid</source>
+                <target>Schrijf de leeftijd als een bereik van cijfers, “3-8” of “15-” vanaf 15 jaar</target>
+            </trans-unit>
+            <trans-unit id="3L1S05t">
+                <source>label.age_range_reversed</source>
+                <target>De laagste leeftijd komt eerst: schrijf “3-8” en niet “8-3”</target>
+            </trans-unit>
+            <trans-unit id="_AT6Ggl">
+                <source>label.item_slug_taken</source>
+                <target>Een ander artikel van dit product heeft deze titel al: geef het een andere titel</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

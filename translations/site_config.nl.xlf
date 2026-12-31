@@ -1,0 +1,31 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="nl" datatype="plaintext" original="site_config.fr.xlf">
+        <body>
+            <trans-unit id="v7.3IEh">
+                <source>description.shop_favorites</source>
+                <target>Toont op de fiche van een product, en op elke miniatuur van de winkel, een hartje om het te bewaren. De lijst staat op /favorites en volgt de klant van het ene apparaat naar het andere als hij is ingelogd</target>
+            </trans-unit>
+            <trans-unit id="L4uaR7U">
+                <source>description.shop_rating</source>
+                <target>Toont op de fiche van een product, en op elke miniatuur van de winkel, de mogelijkheid om het te beoordelen. Het pictogram en de schaal stelt u in de algemene instellingen in</target>
+            </trans-unit>
+            <trans-unit id="kbgSvT0">
+                <source>description.shop_test_mode</source>
+                <target>Zet dit op true om elke bezoeker te waarschuwen dat de winkel nog wordt opgezet: er wordt niets echt verkocht of verzonden</target>
+            </trans-unit>
+            <trans-unit id="qCudWQK">
+                <source>label.shop_favorites</source>
+                <target>Verlanglijst</target>
+            </trans-unit>
+            <trans-unit id="gGpasr_">
+                <source>label.shop_rating</source>
+                <target>Beoordelingen van klanten</target>
+            </trans-unit>
+            <trans-unit id="uGkJUfp">
+                <source>label.shop_test_mode</source>
+                <target>Testmodus van de winkel</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

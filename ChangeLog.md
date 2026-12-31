@@ -1,5 +1,12 @@
 # Changelog
 
+## v2.35.0
+
+Interface in seven more languages
+
+- Interface in Italian, German, Portuguese, Dutch, Swedish, Norwegian and Finnish, the spoken narrations staying in English, French and Spanish (31/12/2026)
+- Guided projects: export group quoted under its real name (31/12/2026)
+
 ## v2.34.15
 
 Seeded e-mails in the site's languages, empty shop not indexed

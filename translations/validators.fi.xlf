@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="fi" datatype="plaintext" original="validators.en.xlf">
+        <body>
+            <trans-unit id="zyiGivt">
+                <source>label.age_invalid</source>
+                <target>Kirjoita ikä lukuvälinä: ”3-8” tai ”15-” 15 vuodesta alkaen</target>
+            </trans-unit>
+            <trans-unit id="3L1S05t">
+                <source>label.age_range_reversed</source>
+                <target>Alin ikä kirjoitetaan ensin: ”3-8” eikä ”8-3”</target>
+            </trans-unit>
+            <trans-unit id="_AT6Ggl">
+                <source>label.item_slug_taken</source>
+                <target>Tämän tuotteen toisella artikkelilla on jo tämä otsikko: anna artikkelille eri otsikko</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

@@ -20,19 +20,21 @@ use Symfony\Component\Translation\Translator;
 // Checks seeded emails against real catalogues, since a mistyped key would be seeded and mailed as is
 class ShopEmailTemplateProviderTest extends TestCase
 {
-    // The one email this bundle sends on its own account, written in the three languages it ships
+    private const array LOCALES = ['fr', 'en', 'es', 'it', 'no', 'pt', 'sv', 'nl', 'de', 'fi'];
+
+    // The one email this bundle sends on its own account, written in every language it ships
     public function testTheAlertIsDeclaredInEveryLanguageTheBundleShips(): void
     {
         $templates = $this->provider()->getEmailTemplates();
 
         $this->assertSame([ShopEmailTemplateProvider::BACK_IN_STOCK], array_keys($templates));
-        $this->assertSame(['fr', 'en', 'es'], array_keys($templates[ShopEmailTemplateProvider::BACK_IN_STOCK]));
+        $this->assertSame(self::LOCALES, array_keys($templates[ShopEmailTemplateProvider::BACK_IN_STOCK]));
     }
 
-    // A language the site does not offer is left out, and so is one the bundle has no catalogue for, German here
+    // A language the site does not offer is left out, and so is one the bundle has no catalogue for, Japanese here
     public function testTheAlertFollowsTheLanguagesOfTheSite(): void
     {
-        $templates = $this->provider(['en', 'de'], 'en')->getEmailTemplates();
+        $templates = $this->provider(['en', 'ja'], 'en')->getEmailTemplates();
 
         $this->assertSame(['en'], array_keys($templates[ShopEmailTemplateProvider::BACK_IN_STOCK]));
     }
@@ -87,11 +89,11 @@ class ShopEmailTemplateProviderTest extends TestCase
 
     // Read from translations/, so a catalogue and a declaration cannot drift
     /** @param list<string> $siteLocales */
-    private function provider(array $siteLocales = ['fr', 'en', 'es'], string $defaultLocale = 'fr'): ShopEmailTemplateProvider
+    private function provider(array $siteLocales = self::LOCALES, string $defaultLocale = 'fr'): ShopEmailTemplateProvider
     {
         $translator = new Translator('fr');
         $translator->addLoader('xlf', new XliffFileLoader());
-        foreach (['fr', 'en', 'es'] as $locale) {
+        foreach (self::LOCALES as $locale) {
             $translator->addResource('xlf', __DIR__ . '/../../translations/shop.' . $locale . '.xlf', $locale, 'shop');
         }
 

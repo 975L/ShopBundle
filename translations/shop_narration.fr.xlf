@@ -64,7 +64,7 @@
             </trans-unit>
             <trans-unit id="_ayvGuQ">
                 <source>narration.guided_step_shop_export_import</source>
-                <target>L'écran d'import de l'autre site reprend l'archive telle quelle. Le groupe « Export » voisin, lui, vide la table brute, qu'aucun import ne relit.</target>
+                <target>L'écran d'import de l'autre site reprend l'archive telle quelle. Le groupe « Exporter » voisin, lui, vide la table brute, qu'aucun import ne relit.</target>
             </trans-unit>
             <trans-unit id="rlasIbt">
                 <source>narration.guided_step_shop_export_open</source>
