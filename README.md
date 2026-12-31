@@ -112,6 +112,7 @@ Add ShopBundle on top of the [c975L core](https://github.com/975L/CoreBundle) - 
 - EasyAdmin CRUD for products, written hidden, ordered by dragging the index rows, duplicated with everything they hold, kept as templates new products are drawn from, kept in a recycle bin once deleted, and exported as SQL/CSV/JSON from their index
 - Gift cards sold as an ordinary item, one card issued per unit once the order is paid, its visual built in the
   back-office and copied onto the card (see [gift cards](#gift-cards))
+- A shop with nothing on sale kept out of search engines, `noindex, follow` and no sitemap, until its first product
 - Test mode switched from the dashboard, warning every visitor that nothing is really sold and keeping the shop out of search engines
 - Google Merchant Center feed, one per language the products are written in, built from the sheets' own structured data (see [Google Merchant Center feed](#google-merchant-center-feed))
 - Made-up catalog shipped as data, rendering the block showcase and seeding a demo site's shop (see [the demo catalog](#the-demo-catalog))
@@ -349,7 +350,7 @@ every visitor, and the block's own button already leads there.
 
 The three pages are cached in fragments (`{% cache %}`), so a hit reads the product's row alone, or nothing at all
 on a listing. What they draw is read from inside those fragments rather than handed by the controllers -
-`shop_listing()`, `shop_categories_count()`, `shop_price_brackets()`, `shop_category_products()`,
+`shop_listing()`, `shop_products_count()`, `shop_categories_count()`, `shop_price_brackets()`, `shop_category_products()`,
 `shop_similar_products()`, `shop_product_sheet_data()` - so a template of yours overriding one of them calls those
 functions too. The keys carry the language, the reader (an editor's fragments hold the edit urls) and the day,
 which brings in a product coming out on its date with no save to mark it; the entries are emptied by the catalog
@@ -633,6 +634,8 @@ The translations themselves are UiBundle's `Translation` rows, read back through
 
 `sitemap-shop.xml` declares each screen once per language it answers in, every entry carrying the whole `alternates` group — a language's url is only ever crawled if the sitemap names it. A shop declaring one language keeps the sitemap it has always had, byte for byte.
 
+A shop with no product on sale declares nothing, not even `/shop`, whose page carries `noindex, follow` meanwhile: search engines file an empty listing as a soft 404. Both come back with the first product, the sitemap at its next run.
+
 ---
 
 ## Sitemap, llms.txt and health check
@@ -865,8 +868,9 @@ on sale — an email the visitor cannot act on is worse than none.
 
 The message itself is an **`EmailTemplate` named `back_in_stock`**, declared by `ShopEmailTemplateProvider` and
 seeded by `c975l:ui:email-templates:ensure`, so its wording is rewritten in the back-office rather than in a Twig
-file. Its default sentences are read from the `shop` catalogs, which is also what a translator edits for a
-language this bundle does not ship. It travels from the `shop-email-*` addresses PaymentBundle declares, falling
+file. Its default sentences are read from the `shop` catalogs, in the languages the site offers
+(`framework.enabled_locales`) that have one: a site adds a language this bundle does not ship with its own
+`translations/shop.<locale>.xlf`. It travels from the `shop-email-*` addresses PaymentBundle declares, falling
 back on the site-wide `email-*` when they are blank.
 
 The public route is rate-limited: `c975LShopBundle` declares `shop_stock_alert` (10 an hour per caller) so a site

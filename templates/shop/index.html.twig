@@ -14,6 +14,12 @@
 {% set listingTtl = shop_listing_ttl() %}
 {% set listingTags = ['shop_products', 'shop_categories', ui_rating_type_cache_tag('shop_product')] %}
 
+{# A shop with nothing on sale is a soft 404 for search engines; counted without the filters, in a fragment of its own so a hit queries nothing #}
+{% set productsCount %}{% cache 'shop_index_count_' ~ 'now'|date('Ymd') tags(['shop_products']) %}{{ shop_products_count() }}{% endcache %}{% endset %}
+{% if '0' == productsCount|trim %}
+    {% set robots = 'noindex, follow' %}
+{% endif %}
+
 {% block content %}
     <div data-controller="basket{{ canEdit ? ' blockEditOverlay' : '' }}" class="shop"{% if canEdit %} data-edit-label="{{ 'label.edit'|trans({}, 'ui') }}"{% endif %}>
         {# Page measure stated on the shop's own content, as the layout no longer wraps it and blocks keep their own gutter #}

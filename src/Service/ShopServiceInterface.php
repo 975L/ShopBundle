@@ -44,6 +44,9 @@ interface ShopServiceInterface
     /** @return list<array{value: string, min: int, max: ?int}> empty when the shop has nothing priced, the amounts being in cents */
     public function getPriceBrackets(): array;
 
+    // The number of products on sale, without the filters of the listing, zero keeping the index out of search engines.
+    public function countProducts(): int;
+
     // The number of categories the shop publishes, shown next to the number of products.
     public function countCategories(): int;
 }

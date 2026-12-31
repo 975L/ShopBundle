@@ -151,7 +151,7 @@ deletes them on ConfigBundle's `UserAnonymizedEvent`, reading its `email` (the a
 
 The message is the `back_in_stock` `EmailTemplate` declared by `ShopEmailTemplateProvider`, this bundle's
 only one, seeded by `c975l:ui:email-templates:ensure`. Its sentences are read from the `shop` catalogs,
-its locales are listed in the provider, and it goes out with `wrapLayout: false` — `renderNamed()` has
+in the languages of the site that have one (ConfigBundle's `CatalogueLocalesInterface::shipping('shop')`), and it goes out with `wrapLayout: false` — `renderNamed()` has
 already wrapped it.
 
 Its unsubscribe line is an `html` block, the anchor built in `ShopEmailTemplateProvider::html()` around a

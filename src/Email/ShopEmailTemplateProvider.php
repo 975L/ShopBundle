@@ -10,6 +10,7 @@
 
 namespace c975L\ShopBundle\Email;
 
+use c975L\ConfigBundle\Service\CatalogueLocalesInterface;
 use c975L\UiBundle\Contract\EmailTemplateProviderInterface;
 use Symfony\Contracts\Translation\TranslatorInterface;
 
@@ -19,18 +20,16 @@ class ShopEmailTemplateProvider implements EmailTemplateProviderInterface
     // The name the alert travels under, the one ProductItemStockAlertService asks EmailTemplateRenderer for
     public const string BACK_IN_STOCK = 'back_in_stock';
 
-    // Languages with a shop catalogue, listed since translator fallback would seed Spanish rows with French text
-    private const array LOCALES = ['fr', 'en', 'es'];
-
     public function __construct(
         private readonly TranslatorInterface $translator,
+        private readonly CatalogueLocalesInterface $catalogueLocales,
     ) {
     }
 
     public function getEmailTemplates(): array
     {
         $templates = [];
-        foreach (self::LOCALES as $locale) {
+        foreach ($this->catalogueLocales->shipping('shop') as $locale) {
             foreach ($this->structure($locale) as $name => $blocks) {
                 $templates[$name][$locale] = $blocks;
             }

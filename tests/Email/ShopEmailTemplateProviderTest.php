@@ -10,6 +10,8 @@
 
 namespace c975L\ShopBundle\Tests\Email;
 
+use c975L\ConfigBundle\Service\CatalogueLocales;
+use c975L\ConfigBundle\Service\SiteLocales;
 use c975L\ShopBundle\Email\ShopEmailTemplateProvider;
 use PHPUnit\Framework\TestCase;
 use Symfony\Component\Translation\Loader\XliffFileLoader;
@@ -25,6 +27,14 @@ class ShopEmailTemplateProviderTest extends TestCase
 
         $this->assertSame([ShopEmailTemplateProvider::BACK_IN_STOCK], array_keys($templates));
         $this->assertSame(['fr', 'en', 'es'], array_keys($templates[ShopEmailTemplateProvider::BACK_IN_STOCK]));
+    }
+
+    // A language the site does not offer is left out, and so is one the bundle has no catalogue for, German here
+    public function testTheAlertFollowsTheLanguagesOfTheSite(): void
+    {
+        $templates = $this->provider(['en', 'de'], 'en')->getEmailTemplates();
+
+        $this->assertSame(['en'], array_keys($templates[ShopEmailTemplateProvider::BACK_IN_STOCK]));
     }
 
     public function testNothingComposedIntoTheAlertIsAnUntranslatedKey(): void
@@ -76,7 +86,8 @@ class ShopEmailTemplateProviderTest extends TestCase
     }
 
     // Read from translations/, so a catalogue and a declaration cannot drift
-    private function provider(): ShopEmailTemplateProvider
+    /** @param list<string> $siteLocales */
+    private function provider(array $siteLocales = ['fr', 'en', 'es'], string $defaultLocale = 'fr'): ShopEmailTemplateProvider
     {
         $translator = new Translator('fr');
         $translator->addLoader('xlf', new XliffFileLoader());
@@ -84,6 +95,6 @@ class ShopEmailTemplateProviderTest extends TestCase
             $translator->addResource('xlf', __DIR__ . '/../../translations/shop.' . $locale . '.xlf', $locale, 'shop');
         }
 
-        return new ShopEmailTemplateProvider($translator);
+        return new ShopEmailTemplateProvider($translator, new CatalogueLocales($translator, new SiteLocales($siteLocales, $defaultLocale)));
     }
 }

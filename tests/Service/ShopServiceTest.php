@@ -185,6 +185,18 @@ class ShopServiceTest extends TestCase
         $this->assertSame(2, $pagination->getCurrentPageNumber());
     }
 
+    // Counted in SQL, the catalogue is never loaded to know whether the shop sells anything
+    public function testTheProductsAreCountedWithoutBeingLoaded(): void
+    {
+        $productRepository = $this->createMock(ProductRepository::class);
+        $productRepository->expects($this->never())->method('findAllSorted');
+        $productRepository->expects($this->once())->method('countAvailable')->willReturn(30);
+
+        $service = new ShopService($productRepository, new ProductStateService(), new Paginator(new RequestStack()));
+
+        $this->assertSame(30, $service->countProducts());
+    }
+
     // A page far past the end stops at the one after the last, empty, instead of overflowing the offset
     public function testAPageFarPastTheEndIsEmpty(): void
     {

@@ -1,5 +1,15 @@
 [
     {
+        "date": "2026-12-31",
+        "description": [
+            {
+                "en": "Shop: with no product on sale, the shop page is no longer offered to search engines, and comes back with its first product.",
+                "fr": "Boutique : sans produit en vente, la page de la boutique n'est plus proposée aux moteurs de recherche, et revient avec son premier produit.",
+                "es": "Tienda: sin productos a la venta, la página de la tienda ya no se ofrece a los buscadores, y vuelve con su primer producto."
+            }
+        ]
+    },
+    {
         "date": "2026-12-23",
         "description": [
             {

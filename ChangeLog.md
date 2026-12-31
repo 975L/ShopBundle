@@ -1,5 +1,14 @@
 # Changelog
 
+## v2.34.15
+
+Seeded e-mails in the site's languages, empty shop not indexed
+
+- E-mails: seeded in the languages the site offers and the bundle ships, no longer always in French, English and Spanish (30/12/2026)
+- Requires `c975l/core-bundle` ^1.129.14 (30/12/2026)
+- Empty shop: `noindex` on its index and nothing in the sitemap until a product is on sale (31/12/2026)
+- `shop_products_count()`: Twig function counting the products on sale (31/12/2026)
+
 ## v2.34.14
 
 License headers and shorter comments

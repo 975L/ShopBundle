@@ -104,7 +104,7 @@ class ShopSitemapProviderTest extends TestCase
         $categoryService->expects($this->never())->method('findAll');
 
         $productService = $this->createStub(ProductServiceInterface::class);
-        $productService->method('findAll')->willReturn([]);
+        $productService->method('findAll')->willReturn([$this->createProduct('a-product')]);
 
         $provider = new ShopSitemapProvider(
             $this->createResolver('https://example.com', ['fr']),
@@ -133,6 +133,12 @@ class ShopSitemapProviderTest extends TestCase
             $this->createStub(ConfigServiceInterface::class),
         );
         $provider->getUrls();
+    }
+
+    // A shop with nothing on sale is a soft 404 whose index carries a noindex, so not even its own url is declared
+    public function testDeclaresNothingWithoutAnyProduct(): void
+    {
+        $this->assertSame([], $this->createProvider('https://example.com', [], [], ['fr', 'en'])->getUrls());
     }
 
     // A shop in test mode is kept out of search engines, so its urls are not declared either

@@ -47,6 +47,12 @@ class ShopSitemapProvider implements SitemapProviderInterface
             return [];
         }
 
+        // A shop with nothing on sale carries a noindex (see shop/index.html.twig), and has no product nor listed category to declare
+        $products = $this->productService->findAll();
+        if ([] === $products) {
+            return [];
+        }
+
         // Urls for the shop
         $urls = $this->localized([
             'lastmod' => date('Y-m-d'),
@@ -55,7 +61,7 @@ class ShopSitemapProvider implements SitemapProviderInterface
         ], $shopUrl, $this->shopPublicUrlResolver->resolveAlternates('shop_index', [], $this->shopTranslatedLocales->forShop()));
 
         // Urls for products
-        foreach ($this->productService->findAll() as $product) {
+        foreach ($products as $product) {
             $parameters = ['slug' => $product->getSlug()];
             $url = $this->shopPublicUrlResolver->resolve('product_display', $parameters);
             if (null === $url) {

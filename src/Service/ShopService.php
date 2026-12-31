@@ -108,6 +108,12 @@ class ShopService implements ShopServiceInterface
         return $brackets;
     }
 
+    // Counts the products on sale, whatever the listing was asked for
+    public function countProducts(): int
+    {
+        return $this->productRepository->countAvailable();
+    }
+
     // Counts the categories the shop publishes, the ones its selector offers
     public function countCategories(): int
     {

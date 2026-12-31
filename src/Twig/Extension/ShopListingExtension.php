@@ -75,6 +75,13 @@ class ShopListingExtension implements ResetInterface
         return [] === $foreign ? null : self::FOREIGN_QUERY_TTL;
     }
 
+    // Every product on sale, where shop_listing() counts the ones its filters keep
+    #[AsTwigFunction('shop_products_count')]
+    public function countProducts(): int
+    {
+        return $this->shopService->countProducts();
+    }
+
     #[AsTwigFunction('shop_categories_count')]
     public function countCategories(): int
     {
