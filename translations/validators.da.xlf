@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="da" datatype="plaintext" original="validators.en.xlf">
+        <body>
+            <trans-unit id="zyiGivt">
+                <source>label.age_invalid</source>
+                <target>Skriv alderen som et talinterval, ”3-8” eller ”15-” for fra 15 år</target>
+            </trans-unit>
+            <trans-unit id="3L1S05t">
+                <source>label.age_range_reversed</source>
+                <target>Den laveste alder kommer først: skriv ”3-8” og ikke ”8-3”</target>
+            </trans-unit>
+            <trans-unit id="_AT6Ggl">
+                <source>label.item_slug_taken</source>
+                <target>En anden vare under dette produkt har allerede denne titel: giv den en anden titel</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

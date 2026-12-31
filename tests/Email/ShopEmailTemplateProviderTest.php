@@ -20,7 +20,7 @@ use Symfony\Component\Translation\Translator;
 // Checks seeded emails against real catalogues, since a mistyped key would be seeded and mailed as is
 class ShopEmailTemplateProviderTest extends TestCase
 {
-    private const array LOCALES = ['fr', 'en', 'es', 'it', 'no', 'pt', 'sv', 'nl', 'de', 'fi'];
+    private const array LOCALES = ['fr', 'en', 'es', 'it', 'no', 'pt', 'sv', 'nl', 'de', 'fi', 'da', 'pl'];
 
     // The one email this bundle sends on its own account, written in every language it ships
     public function testTheAlertIsDeclaredInEveryLanguageTheBundleShips(): void

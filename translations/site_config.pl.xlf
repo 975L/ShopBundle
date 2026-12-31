@@ -1,0 +1,31 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="pl" datatype="plaintext" original="site_config.fr.xlf">
+        <body>
+            <trans-unit id="v7.3IEh">
+                <source>description.shop_favorites</source>
+                <target>Wyświetla na karcie produktu i na każdej miniaturze w sklepie serce, które pozwala odłożyć produkt na później. Lista jest dostępna pod /favorites i towarzyszy klientowi na różnych urządzeniach, jeśli jest zalogowany</target>
+            </trans-unit>
+            <trans-unit id="L4uaR7U">
+                <source>description.shop_rating</source>
+                <target>Wyświetla na karcie produktu i na każdej miniaturze w sklepie możliwość wystawienia oceny. Ikonę i skalę ustawia się w ustawieniach ogólnych</target>
+            </trans-unit>
+            <trans-unit id="kbgSvT0">
+                <source>description.shop_test_mode</source>
+                <target>Ustaw na true, aby uprzedzić każdego odwiedzającego, że sklep jest w trakcie przygotowania: nic nie jest naprawdę sprzedawane ani wysyłane</target>
+            </trans-unit>
+            <trans-unit id="qCudWQK">
+                <source>label.shop_favorites</source>
+                <target>Lista życzeń</target>
+            </trans-unit>
+            <trans-unit id="gGpasr_">
+                <source>label.shop_rating</source>
+                <target>Oceny klientów</target>
+            </trans-unit>
+            <trans-unit id="uGkJUfp">
+                <source>label.shop_test_mode</source>
+                <target>Tryb testowy sklepu</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="pl" datatype="plaintext" original="validators.en.xlf">
+        <body>
+            <trans-unit id="zyiGivt">
+                <source>label.age_invalid</source>
+                <target>Wpisz wiek jako zakres liczb: „3-8” lub „15-” od 15 lat</target>
+            </trans-unit>
+            <trans-unit id="3L1S05t">
+                <source>label.age_range_reversed</source>
+                <target>Najniższy wiek jest pierwszy: wpisz „3-8”, a nie „8-3”</target>
+            </trans-unit>
+            <trans-unit id="_AT6Ggl">
+                <source>label.item_slug_taken</source>
+                <target>Inny artykuł tego produktu ma już ten tytuł: nadaj mu inny</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

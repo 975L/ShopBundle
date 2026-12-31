@@ -438,7 +438,7 @@ class ProductCrudControllerTest extends TestCase
         $this->assertSame('label.product_social', $label->getMessage());
         $this->assertSame('shop', $label->getDomain());
         $this->assertSame(ProductSocialContentSource::SOURCE_TYPE, new \ReflectionMethod(ProductCrudController::class, 'socialSourceType')->invoke($controller));
-        foreach (['en', 'fr', 'es', 'it', 'no', 'pt', 'sv', 'nl', 'de', 'fi'] as $locale) {
+        foreach (['en', 'fr', 'es', 'it', 'no', 'pt', 'sv', 'nl', 'de', 'fi', 'da', 'pl'] as $locale) {
             $catalogue = (string) file_get_contents(dirname(__DIR__, 3) . '/translations/shop.' . $locale . '.xlf');
             foreach (['', '_date_format', '_reserved', '_published'] as $suffix) {
                 $this->assertStringContainsString('<source>label.product_social' . $suffix . '</source>', $catalogue, $locale);

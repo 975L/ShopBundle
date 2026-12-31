@@ -381,7 +381,7 @@ the site, and this bundle runs without any of them.
 ## Terms of sales
 
 Selling online means publishing terms of sales, and the document is this bundle's, not the payment layer's.
-UiBundle ships the `france/terms-of-sales` model in ten languages, and there are two ways of
+UiBundle ships the `france/terms-of-sales` model in twelve languages, and there are two ways of
 serving it:
 
 - **With [c975L/SiteBundle](https://github.com/975L/SiteBundle)**: nothing to do.
@@ -614,7 +614,7 @@ to, and the download links of the baskets, which belong to the payments rather t
 
 A shop declaring a single language — which is every shop until it says otherwise — is untouched by everything below: the urls, the sitemap and the back-office are exactly what they have always been. The declaration is Symfony's own, read through ConfigBundle's `SiteLocales` (see SiteBundle's README for the `enabled_locales` details); nothing is filled in here.
 
-The bundle's own interface is in the `shop` domain, its settings in `site_config` and its form errors in `validators`, all three in English, French, Spanish, Italian, German, Portuguese, Dutch, Swedish, Norwegian and Finnish. The spoken narrations of its guided projects, `shop_narration`, are in English, French and Spanish.
+The bundle's own interface is in the `shop` domain, its settings in `site_config` and its form errors in `validators`, all three in English, French, Spanish, Italian, German, Portuguese, Dutch, Swedish, Norwegian, Finnish, Danish and Polish. The spoken narrations of its guided projects, `shop_narration`, are in English, French and Spanish.
 
 ### Urls
 
