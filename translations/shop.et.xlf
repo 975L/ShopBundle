@@ -1,0 +1,1747 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="et" datatype="plaintext" original="shop.en.xlf">
+        <body>
+            <trans-unit id="SKPq7WJ">
+                <source>Product</source>
+                <target>Toode</target>
+            </trans-unit>
+            <trans-unit id="wuRP6Yk">
+                <source>Slug</source>
+                <target>Slug</target>
+            </trans-unit>
+            <trans-unit id="S0BL_.r">
+                <source>action.create_product</source>
+                <target>Loo toode</target>
+            </trans-unit>
+            <trans-unit id="CQ7wnMr">
+                <source>action.create_template</source>
+                <target>Loo mall</target>
+            </trans-unit>
+            <trans-unit id="IzBoXOt">
+                <source>action.duplicate</source>
+                <target>Tee koopia</target>
+            </trans-unit>
+            <trans-unit id="DYrEVzQ">
+                <source>action.export_selection</source>
+                <target>Ekspordi valitud</target>
+            </trans-unit>
+            <trans-unit id="OVrqPFV">
+                <source>action.preview</source>
+                <target>Eelvaade</target>
+            </trans-unit>
+            <trans-unit id="KrzhzB_">
+                <source>action.restore</source>
+                <target>Taasta</target>
+            </trans-unit>
+            <trans-unit id="VOwL1H0">
+                <source>action.translate</source>
+                <target>Tõlgi</target>
+            </trans-unit>
+            <trans-unit id="8w7xgsI">
+                <source>action.trash</source>
+                <target>Prügikast</target>
+            </trans-unit>
+            <trans-unit id="CTyRVpC">
+                <source>action.view_on_site</source>
+                <target>Vaata saidil</target>
+            </trans-unit>
+            <trans-unit id="nm4g0K4">
+                <source>confirm.create_product</source>
+                <target>Kas luua selle malli põhjal uus peidetud toode?</target>
+            </trans-unit>
+            <trans-unit id="P4qZjTI">
+                <source>confirm.create_template</source>
+                <target>Kas luua selle toote põhjal mall? Toode jääb muutmata.</target>
+            </trans-unit>
+            <trans-unit id="X4j.TeG">
+                <source>confirm.delete_permanently</source>
+                <target>Kas kustutada toode „%title%“ koos piltide ja failidega jäädavalt? Seda ei saa tagasi võtta.</target>
+            </trans-unit>
+            <trans-unit id="gtzKxeG">
+                <source>confirm.duplicate</source>
+                <target>Kas kopeerida toode „%title%“ koos piltide, kaupade ja tootelehega? Koopiast saab mustand.</target>
+            </trans-unit>
+            <trans-unit id="dm8sVDz">
+                <source>confirm.move_to_trash</source>
+                <target>Kas teisaldada toode „%title%“ prügikasti? See kaob poest ja selle saab hiljem taastada.</target>
+            </trans-unit>
+            <trans-unit id="tAE83vH">
+                <source>description.guided_project_shop_category</source>
+                <target>Liigitage kataloog enne täitmist: kategooriata tooteni jõuab ainult poe üldloendi kaudu.</target>
+            </trans-unit>
+            <trans-unit id="3DTuJNN">
+                <source>description.guided_project_shop_downloadable</source>
+                <target>Ainus müük, mille puhul ei ole midagi välja saata: fail saadetakse e-postiga aeguvate linkidena.</target>
+            </trans-unit>
+            <trans-unit id="gg0lCtF">
+                <source>description.guided_project_shop_export</source>
+                <target>Viige tooted ühelt saidilt teisele koos piltide, kaupade ja neid liigitavate kategooriatega.</target>
+            </trans-unit>
+            <trans-unit id="9xp.A.m">
+                <source>description.guided_project_shop_gift_card</source>
+                <target>Kaart on toode nagu iga teine, ainult et selle väärtus sisestatakse kauba juures ja välimus valitakse tootelehel.</target>
+            </trans-unit>
+            <trans-unit id="..R2bSj">
+                <source>description.guided_project_shop_index</source>
+                <target>Leht, millega pood avaneb: külastajat tervitav lause ja loendi kohale koostatud plokid.</target>
+            </trans-unit>
+            <trans-unit id="DrD_ZgP">
+                <source>description.guided_project_shop_merchant_feed</source>
+                <target>Andke kataloog Google Merchant Centerile, mis loeb selle iga päev uuesti, et näidata seda Google Shoppingus.</target>
+            </trans-unit>
+            <trans-unit id="ucGRCvp">
+                <source>description.guided_project_shop_product</source>
+                <target>Tooteleht, mida külastaja loeb, ja kaup, millel on makstav hind: üks ilma teiseta ei müü midagi.</target>
+            </trans-unit>
+            <trans-unit id="T4sG0.j">
+                <source>description.guided_project_shop_template</source>
+                <target>Hoidke toode mallina alles ja looge selle põhjal uusi tootelehti, mis võtavad üle selle tekstid, kaubad ja nende tõlked.</target>
+            </trans-unit>
+            <trans-unit id="gC63sPJ">
+                <source>description.guided_project_shop_test_mode</source>
+                <target>Öelge selgelt, et kataloogi alles seatakse üles, et varajane külastaja ei peaks proovi päris tellimuseks.</target>
+            </trans-unit>
+            <trans-unit id="u9i7llf">
+                <source>description.guided_project_shop_translate</source>
+                <target>Sama tooteleht teises keeles: eraldi on ainult tekstid, hind, laoseis ja tootekoodid on kõikjal samad.</target>
+            </trans-unit>
+            <trans-unit id="KJxz0V3">
+                <source>description.guided_project_shop_trash</source>
+                <target>Võtke toode kataloogist välja seda kaotamata, seejärel tooge see tagasi või kustutage jäädavalt.</target>
+            </trans-unit>
+            <trans-unit id="TvAfPjx">
+                <source>description.guided_step_shop_category_description</source>
+                <target>Mõni rida, mida kuvatakse toodete kohal ja mida loevad otsingumootorid.</target>
+            </trans-unit>
+            <trans-unit id="mreiHyk">
+                <source>description.guided_step_shop_category_empty</source>
+                <target>Tühja kategooriat poes ei kuvata: see ilmub kohe, kui selles on vähemalt üks toode.</target>
+            </trans-unit>
+            <trans-unit id="oHqBKmI">
+                <source>description.guided_step_shop_category_name</source>
+                <target>Seda loeb külastaja poe menüüs ja kategooria lehe ülaosas.</target>
+            </trans-unit>
+            <trans-unit id="NUOrSkp">
+                <source>description.guided_step_shop_category_new</source>
+                <target>Nupp avab tühja vormi; enne lõppu ei salvestata midagi.</target>
+            </trans-unit>
+            <trans-unit id="G0ahB0a">
+                <source>description.guided_step_shop_category_open</source>
+                <target>Kõigi kategooriate loend selles järjekorras, milles pood neid kuvab.</target>
+            </trans-unit>
+            <trans-unit id="xFyBYdu">
+                <source>description.guided_step_shop_category_position</source>
+                <target>Kategooriad on järjestatud positsiooni järgi kasvavalt ja seejärel nime järgi.</target>
+            </trans-unit>
+            <trans-unit id="3Rh9fgL">
+                <source>description.guided_step_shop_category_save</source>
+                <target>Salvestamine viib tagasi loendisse, kus uus kategooria ootab oma esimest toodet.</target>
+            </trans-unit>
+            <trans-unit id="q3NKX97">
+                <source>description.guided_step_shop_category_slug</source>
+                <target>Täidetakse nime põhjal ja on osa avalikust URL-ist: hilisem muutmine katkestab juba jagatud lingid.</target>
+            </trans-unit>
+            <trans-unit id="cHZSXTT">
+                <source>description.guided_step_shop_downloadable_delivery</source>
+                <target>E-kiri keeles, milles tellimus esitati, koos aeguvate linkidega; kliendialalt saab samad koopiad, mitte kunagi uusi.</target>
+            </trans-unit>
+            <trans-unit id="ufBWUGN">
+                <source>description.guided_step_shop_downloadable_edit</source>
+                <target>Faili saab müüa iga toode, ka selline, millega kaasneb pakk.</target>
+            </trans-unit>
+            <trans-unit id="8BXVMnX">
+                <source>description.guided_step_shop_downloadable_file</source>
+                <target>Fail laaditakse üles kauba väljale „Fail“; seda ei pakuta kunagi otse avalikult URL-ilt. Raamatukataloogist pärit kaup võtab oma hinna ja faili sealt.</target>
+            </trans-unit>
+            <trans-unit id="DFruAGa">
+                <source>description.guided_step_shop_downloadable_items</source>
+                <target>Fail kuulub kaubale, mitte tootele: kaks kaupa võivad müüa kahte eri faili.</target>
+            </trans-unit>
+            <trans-unit id="MFDyu4k">
+                <source>description.guided_step_shop_downloadable_open</source>
+                <target>Fail on lisatud kaubale, seega tuleb alustada tootest, millele kaup kuulub.</target>
+            </trans-unit>
+            <trans-unit id="T3dWISH">
+                <source>description.guided_step_shop_downloadable_save</source>
+                <target>Salvestamisel paigutatakse fail veebiserveri käeulatusest välja, kus seda saab lugeda ainult makstud tellimus.</target>
+            </trans-unit>
+            <trans-unit id="VQoP6oE">
+                <source>description.guided_step_shop_export_import</source>
+                <target>Teise saidi impordivaade võtab arhiivi vastu muutmata kujul; kõrvalolev rühm „Ekspordi“ väljastab aga toortabeli, mida ükski import tagasi ei loe.</target>
+            </trans-unit>
+            <trans-unit id="aPv8FXq">
+                <source>description.guided_step_shop_export_open</source>
+                <target>Eksportimine toimib valitud ridadega, seega tuleb alustada loendist.</target>
+            </trans-unit>
+            <trans-unit id="JD021RJ">
+                <source>description.guided_step_shop_export_run</source>
+                <target>Allalaaditav arhiiv, milles on tooted, nende pildid, kaubad ja failid, mille pärast neid ostetakse.</target>
+            </trans-unit>
+            <trans-unit id="XFs.It4">
+                <source>description.guided_step_shop_export_select</source>
+                <target>Päise märkeruut valib kogu lehe; väiksema valiku tegemiseks märkige read ükshaaval.</target>
+            </trans-unit>
+            <trans-unit id="XQuxpv1">
+                <source>description.guided_step_shop_gift_card_edit</source>
+                <target>Kaarti müüv toode, olgu see äsja loodud või juba kataloogis.</target>
+            </trans-unit>
+            <trans-unit id="dh1UxTh">
+                <source>description.guided_step_shop_gift_card_issued</source>
+                <target>Siin ei ole rohkem midagi teha: kaart väljastatakse, kui tellimus on makstud, ja seejärel saab seda vaadata moodulis PaymentBundle.</target>
+            </trans-unit>
+            <trans-unit id="6.CjYdD">
+                <source>description.guided_step_shop_gift_card_open</source>
+                <target>Kinkekaart luuakse samast loendist nagu iga teine toode.</target>
+            </trans-unit>
+            <trans-unit id="REIWTm6">
+                <source>description.guided_step_shop_gift_card_save</source>
+                <target>Nüüdsest müüb see tooteleht kaarti, mitte pakki.</target>
+            </trans-unit>
+            <trans-unit id="TttLLhF">
+                <source>description.guided_step_shop_gift_card_scratch</source>
+                <target>Kraabitav kiht katab koodi, kuni kaardi saaja selle maha kraabib.</target>
+            </trans-unit>
+            <trans-unit id="yfgxWWS">
+                <source>description.guided_step_shop_gift_card_text</source>
+                <target>Rida, mis on kaardil summa kõrval: soov, poe nimi, aastaaeg.</target>
+            </trans-unit>
+            <trans-unit id="cWQ11sb">
+                <source>description.guided_step_shop_gift_card_value</source>
+                <target>Summa määratakse kauba juures hinna kõrval: kaarti võib müüa odavamalt, kui see väärt on.</target>
+            </trans-unit>
+            <trans-unit id="n4TpbWF">
+                <source>description.guided_step_shop_index_blocks</source>
+                <target>Kohaletoimetamine, eelised, tervitussõnum: samad plokitüübid nagu saidi lehel.</target>
+            </trans-unit>
+            <trans-unit id="4eggnV7">
+                <source>description.guided_step_shop_index_intro</source>
+                <target>Poe enda lause, mida kuvatakse kõige muu kohal; kui see on tühi, kasutab leht lauset, mis poodi menüüs kirjeldab.</target>
+            </trans-unit>
+            <trans-unit id="4NBCPKA">
+                <source>description.guided_step_shop_index_open</source>
+                <target>Vaade ühe rea jaoks, mis avaneb kohe vormina: siin ei ole midagi loetleda.</target>
+            </trans-unit>
+            <trans-unit id="0i8wul1">
+                <source>description.guided_step_shop_index_save</source>
+                <target>Poe avaleht näitab lauset ja plokke kohe, kui rida on salvestatud.</target>
+            </trans-unit>
+            <trans-unit id="M7X8rir">
+                <source>description.guided_step_shop_merchant_feed_open</source>
+                <target>Voo aadressid on näha poe avalehe vaates.</target>
+            </trans-unit>
+            <trans-unit id="4iQmh5b">
+                <source>description.guided_step_shop_merchant_feed_paste</source>
+                <target>Lisage Merchant Centeris iga aadressi kohta üks ajastatud toomisega tooteallikas koos keelega; kuni pood on testrežiimis, voogu ei edastata. Iga kaup läheb välja koos kõigi oma toote piltidega, kõrge eraldusvõimega, kui need laaditi üles piisavalt suurena; esimene pilt peab olema vähemalt 500 x 500 pikslit.</target>
+            </trans-unit>
+            <trans-unit id="NnPK4u.">
+                <source>description.guided_step_shop_merchant_feed_urls</source>
+                <target>Üks aadress iga keele kohta, milles tooteid on kirjutatud, igaühel oma keele tooted; midagi ei kuvata, kuni saidi aadress on seadistamata.</target>
+            </trans-unit>
+            <trans-unit id="inThwdu">
+                <source>description.guided_step_shop_product_age</source>
+                <target>Vanus numbrivahemikuna, „3-8“ või alates 15. eluaastast „15-“: tooteleht võtab sealt hoiatuse ja otsingumootorid sihtrühma. Alates 18. eluaastast nõuab toode go.cam-i vanusekontrolli kohe, kui selle võtmed on sisestatud.</target>
+            </trans-unit>
+            <trans-unit id="U6WlC77">
+                <source>description.guided_step_shop_product_available_at</source>
+                <target>Kuupäev, mille pood teatavaks teeb. Seni näitab leht ainult pealkirja ja seda päeva, ilma tekstide ja piltideta, ning jääb otsingumootoritest välja; eelvaade näitab teile kogu lehte.</target>
+            </trans-unit>
+            <trans-unit id="ydurPgw">
+                <source>description.guided_step_shop_product_brand</source>
+                <target>Valikuline: bränd või kirjastus, mida otsingumootorid toote kõrval kuvavad.</target>
+            </trans-unit>
+            <trans-unit id="j00fYqU">
+                <source>description.guided_step_shop_product_categories</source>
+                <target>Toode võib kuuluda mitmesse kategooriasse ja on näha neist igaühes.</target>
+            </trans-unit>
+            <trans-unit id="rBwASX8">
+                <source>description.guided_step_shop_product_description</source>
+                <target>Tootelehe tekst pealkirja all: see on kohustuslik ja just seda loevad otsingumootorid.</target>
+            </trans-unit>
+            <trans-unit id="hvGjmhN">
+                <source>description.guided_step_shop_product_hidden</source>
+                <target>Peidetud toode on näha ainult siin ja mitte kusagil mujal.</target>
+            </trans-unit>
+            <trans-unit id="vJ_8wza">
+                <source>description.guided_step_shop_product_item_add</source>
+                <target>Ilma kaubata tootel ei ole hinda ja seda ei saa ostukorvi lisada.</target>
+            </trans-unit>
+            <trans-unit id="ZPjQILJ">
+                <source>description.guided_step_shop_product_items</source>
+                <target>Toode ütleb, mis see on; kaubad ütlevad, mida ostetakse, mis hinnaga ja mis seisukorras. Saatmiskulud arvutatakse iga kauba kaalu järgi: kaup, mille kaal on null, saadetakse tasuta.</target>
+            </trans-unit>
+            <trans-unit id="7J2LAac">
+                <source>description.guided_step_shop_product_language</source>
+                <target>Valikuline: keel, milles toode on kirjutatud; tühjana kasutatakse saidi keelt. Selle järgi satub toode oma keele Google Merchant Centeri voogu.</target>
+            </trans-unit>
+            <trans-unit id=".QC10dg">
+                <source>description.guided_step_shop_product_medias</source>
+                <target>Tootelehe pildid, esimene neist on kataloogis pisipilt.</target>
+            </trans-unit>
+            <trans-unit id="rAyhDoU">
+                <source>description.guided_step_shop_product_new</source>
+                <target>Üks vorm tootelehe, selle meediafailide, hindade ja neid ümbritsevate plokkide jaoks.</target>
+            </trans-unit>
+            <trans-unit id="s3JavaW">
+                <source>description.guided_step_shop_product_open</source>
+                <target>Kataloog sellisena, nagu pood seda loeb, ilma prügikastis olevate toodeteta.</target>
+            </trans-unit>
+            <trans-unit id="pZNb0_8">
+                <source>description.guided_step_shop_product_price</source>
+                <target>Hind poe valuutas, käibemaksumäär, kaal, mille järgi arvutatakse paki hind, ja läbikriipsutatud hind ainult siis, kui see on viimase kolmekümne päeva jooksul tõesti kehtinud. Raamatukataloogist pärit kaup võtab oma hinna ja faili sealt.</target>
+            </trans-unit>
+            <trans-unit id="nYg2UQS">
+                <source>description.guided_step_shop_product_related_products</source>
+                <target>Valikuline: koos selle tootega pakutavad tooted, mis valitakse käsitsi, kuni müük neid ise ei soovita.</target>
+            </trans-unit>
+            <trans-unit id=".f2bl.0">
+                <source>description.guided_step_shop_product_report</source>
+                <target>Kui probleemiteated on avatud, saavad külastajad toote lehel probleemist teada anda. Üldise seadistuse korral järgib toode probleemiteadete seadeid, mis on toodete jaoks suletud, kuni te need avate.</target>
+            </trans-unit>
+            <trans-unit id="rBwfZj2">
+                <source>description.guided_step_shop_product_save</source>
+                <target>Tooteleht on veebis kohe, kui see salvestatakse peitmata.</target>
+            </trans-unit>
+            <trans-unit id="S_Dijee">
+                <source>description.guided_step_shop_product_social</source>
+                <target>Veerg „Sotsiaalvõrgustikud“ näitab iga toote kohta, kas mõni postituse mustand on selle reserveerinud või mis kuupäeval see postitati.</target>
+            </trans-unit>
+            <trans-unit id="TL1nzmE">
+                <source>description.guided_step_shop_product_title</source>
+                <target>Seda loeb külastaja esimesena ja selle põhjal koostatakse aadress.</target>
+            </trans-unit>
+            <trans-unit id="uwottfS">
+                <source>description.guided_step_shop_template_create_product</source>
+                <target>Uus toode, mis on kopeeritud mallist koos tekstide, kaupade ja nende tõlgetega.</target>
+            </trans-unit>
+            <trans-unit id="XLUKR4d">
+                <source>description.guided_step_shop_template_create_template</source>
+                <target>Toode jääb selliseks, nagu see on: malliks saab koopia, mis on peidetud ja mida saidil kunagi ei kuvata.</target>
+            </trans-unit>
+            <trans-unit id="jtzc1P2">
+                <source>description.guided_step_shop_template_hidden</source>
+                <target>Loodud toode on peidetud: andke sellele nimi ja hinnad ning seejärel avaldage.</target>
+            </trans-unit>
+            <trans-unit id="0YJ3gDM">
+                <source>description.guided_step_shop_template_open</source>
+                <target>Mall luuakse olemasoleva toote põhjal, mitte kunagi tühjast vormist.</target>
+            </trans-unit>
+            <trans-unit id="IwyRZoZ">
+                <source>description.guided_step_shop_template_save</source>
+                <target>Mall avaneb kohe pärast loomist: salvestage see ja jõuate mallide loendisse.</target>
+            </trans-unit>
+            <trans-unit id="aYdC96C">
+                <source>description.guided_step_shop_template_templates</source>
+                <target>Mallidel on oma loend. Sama nupp, mis kataloogis on „Mallid“, on siin „Tooted“ ja toob teid tagasi.</target>
+            </trans-unit>
+            <trans-unit id="2_nEywQ">
+                <source>description.guided_step_shop_test_mode_banner</source>
+                <target>Riba poe igal lehel teatab, et poodi alles seatakse üles, ja otsingumootorid hoitakse eemal, kuni see on valmis; maksetel on oma testrežiim ja need kaks on teineteisest sõltumatud.</target>
+            </trans-unit>
+            <trans-unit id="gMRdMfy">
+                <source>description.guided_step_shop_test_mode_disable</source>
+                <target>Sama nupp päeval, mil kataloog on lugemiseks valmis: otsingumootorid saavad poodi jälle lugeda.</target>
+            </trans-unit>
+            <trans-unit id="JvkgUAk">
+                <source>description.guided_step_shop_test_mode_enable</source>
+                <target>Üks klõps, ilma kinnituseta: pood on testrežiimis alates lehe järgmisest laadimisest.</target>
+            </trans-unit>
+            <trans-unit id="C3SshWm">
+                <source>description.guided_step_shop_test_mode_open</source>
+                <target>Otsetee on teiste seas jaotiste kohal.</target>
+            </trans-unit>
+            <trans-unit id="5ftpjF_">
+                <source>description.guided_step_shop_translate_action</source>
+                <target>Nupp avab tootelehe kohe esimeses tõlgitavas keeles. See on näha ainult siis, kui saidil on rohkem kui üks keel.</target>
+            </trans-unit>
+            <trans-unit id="TuGVnPb">
+                <source>description.guided_step_shop_translate_categories</source>
+                <target>Kategooriad tõlgitakse sama nupuga nende oma vaates: nimi ja kirjeldus; poe lehe tervituslause tõlgitakse selle oma vaates keelte vahekaartide abil.</target>
+            </trans-unit>
+            <trans-unit id="Ufjm5Cj">
+                <source>description.guided_step_shop_translate_description</source>
+                <target>Sama redaktor mis kirjutamisvaates: lõigud ja lingid jäävad alles.</target>
+            </trans-unit>
+            <trans-unit id="U.6BPK7">
+                <source>description.guided_step_shop_translate_gift_card_text</source>
+                <target>Kinkekaardile trükitav lause, kui toode sellist müüb: tavalisel tootel on see tühi ja tõlkida ei ole midagi.</target>
+            </trans-unit>
+            <trans-unit id="m99s1WP">
+                <source>description.guided_step_shop_translate_items</source>
+                <target>Kui tootel on variandid, on igaühel tootelehe väljade all oma pealkiri ja kirjeldus: variantideta tootel neid ei kuvata.</target>
+            </trans-unit>
+            <trans-unit id="aaEQErZ">
+                <source>description.guided_step_shop_translate_open</source>
+                <target>Kataloog sellisena, nagu pood seda loeb, ilma prügikastis olevate toodeteta.</target>
+            </trans-unit>
+            <trans-unit id="PKr0.Yx">
+                <source>description.guided_step_shop_translate_save</source>
+                <target>Tõlge on veebis kohe pärast salvestamist, selle keele aadressil.</target>
+            </trans-unit>
+            <trans-unit id="jvGtokx">
+                <source>description.guided_step_shop_translate_tabs</source>
+                <target>Vahekaardid viivad ühest keelest teise, esimene on see, milles tooteleht kirjutati.</target>
+            </trans-unit>
+            <trans-unit id="eYMlYQ0">
+                <source>description.guided_step_shop_translate_title</source>
+                <target>Nurksulgudes pealkiri on kirjutamiskeele oma: see jääb nähtavale, kuni midagi sisestatakse.</target>
+            </trans-unit>
+            <trans-unit id="9inURXg">
+                <source>description.guided_step_shop_trash_delete</source>
+                <target>Siin eemaldab „Teisalda prügikasti“ toote poest midagi kaotamata; mitme toote korraga teisaldamiseks märkige need.</target>
+            </trans-unit>
+            <trans-unit id="H1.2khY">
+                <source>description.guided_step_shop_trash_delete_permanently</source>
+                <target>Ainus toiming, mis midagi hävitab: toode, selle pildid ja failid kaovad ning ükski tellimus neid enam ei näita. Prügikasti korraga tühjendamiseks märkige mitu toodet.</target>
+            </trans-unit>
+            <trans-unit id="qsvJO9b">
+                <source>description.guided_step_shop_trash_hidden</source>
+                <target>Juba müüdud toode on parem prügikasti jätta kui kustutada: seda sisaldavad tellimused loevad endiselt selle tootelehte.</target>
+            </trans-unit>
+            <trans-unit id="8IkkMgb">
+                <source>description.guided_step_shop_trash_open</source>
+                <target>Prügikasti pääseb kataloogi loendist ja samast saab sinna ka tooteid teisaldada.</target>
+            </trans-unit>
+            <trans-unit id="YFUVmZB">
+                <source>description.guided_step_shop_trash_open_bin</source>
+                <target>Sama nupp näitab kataloogist prügikasti ja on prügikastis „Tooted“, mis toob teid tagasi.</target>
+            </trans-unit>
+            <trans-unit id="QE39moN">
+                <source>description.guided_step_shop_trash_restore</source>
+                <target>Toode tuleb kataloogi tagasi koos piltide, kaupade ja plokkidega, poes peidetuna.</target>
+            </trans-unit>
+            <trans-unit id="GSsAj1F">
+                <source>description.items_oversold</source>
+                <target>Üle laoseisu makstud kaupu: %count% (%items%), sest kaks makset saabusid korraga. Kliendid on maksnud: täiendage ladu või tagastage raha ja suurendage seejärel kauba piirmäära.</target>
+            </trans-unit>
+            <trans-unit id="ZFRC0kd">
+                <source>flash.product_created_from_template</source>
+                <target>Toode on malli põhjal loodud. See on peidetud, kuni te selle avaldate.</target>
+            </trans-unit>
+            <trans-unit id="O4ItfqQ">
+                <source>flash.product_deleted_permanently</source>
+                <target>Toode on koos piltide ja failidega jäädavalt kustutatud.</target>
+            </trans-unit>
+            <trans-unit id="JDH5ZtI">
+                <source>flash.product_duplicated</source>
+                <target>Toode on kopeeritud: koopia on mustand, mille saab avaldada, kui see on valmis.</target>
+            </trans-unit>
+            <trans-unit id="sX6Y83S">
+                <source>flash.product_restored</source>
+                <target>Toode on taastatud: see on jälle mustand.</target>
+            </trans-unit>
+            <trans-unit id="4q5Xdl5">
+                <source>flash.shop_test_mode_disabled</source>
+                <target>Pood ei ole enam testrežiimis: hoiatusriba on selle lehtedelt kadunud.</target>
+            </trans-unit>
+            <trans-unit id="KUXhXBZ">
+                <source>flash.shop_test_mode_enabled</source>
+                <target>Pood on testrežiimis: iga leht hoiatab külastajat, et midagi päriselt ei müüda.</target>
+            </trans-unit>
+            <trans-unit id="3cn7PB1">
+                <source>flash.template_created</source>
+                <target>Mall on loodud. See jääb peidetuks ja on näha ainult mallide loendis.</target>
+            </trans-unit>
+            <trans-unit id="icfsMlU">
+                <source>label.add</source>
+                <target>Lisa</target>
+            </trans-unit>
+            <trans-unit id="4jca4DY">
+                <source>label.added</source>
+                <target>lisatud!</target>
+            </trans-unit>
+            <trans-unit id="dnzVgba">
+                <source>label.age</source>
+                <target>Vanus</target>
+            </trans-unit>
+            <trans-unit id="z7fVVbq">
+                <source>label.age_help</source>
+                <target>Vanus, millele toode on mõeldud, ainult numbritega: „3-8“ või alates 15. eluaastast „15-“. Avaldatakse struktureeritud andmetes, kus otsingumootorid loevad seda kahe vanusena. Alates 18. eluaastast nõuavad ost ja allalaadimine go.cam-i vanusekontrolli.</target>
+            </trans-unit>
+            <trans-unit id="DV7pCcB">
+                <source>label.age_verification_required</source>
+                <target>See kaup on mõeldud ainult täisealistele: teie vanust kontrollitakse enne maksmist anonüümselt.</target>
+            </trans-unit>
+            <trans-unit id="Ie8AVhj">
+                <source>label.age_verification_required_title</source>
+                <target>Vanusekontroll</target>
+            </trans-unit>
+            <trans-unit id="5bnbli8">
+                <source>label.all_our_items</source>
+                <target>Kõik meie kaubad</target>
+            </trans-unit>
+            <trans-unit id="nxr_6H5">
+                <source>label.alt</source>
+                <target>Alternatiivtekst</target>
+            </trans-unit>
+            <trans-unit id="UeTGqSs">
+                <source>label.available_at</source>
+                <target>Saadaval alates</target>
+            </trans-unit>
+            <trans-unit id="XrZvAsk">
+                <source>label.back_in_stock_buy</source>
+                <target>Vaata kaupa</target>
+            </trans-unit>
+            <trans-unit id="WxB5Tgi">
+                <source>label.back_in_stock_hurry</source>
+                <target>Kogus on piiratud ja te ei pruugi olla ainus ootaja.</target>
+            </trans-unit>
+            <trans-unit id="DIPbXuM">
+                <source>label.back_in_stock_intro</source>
+                <target>Hea uudis: %item% on jälle saadaval.</target>
+            </trans-unit>
+            <trans-unit id="TLMbvEy">
+                <source>label.back_in_stock_subject</source>
+                <target>Teie oodatud kaup on tagasi</target>
+            </trans-unit>
+            <trans-unit id="lkLY3G1">
+                <source>label.back_in_stock_unsubscribe</source>
+                <target>Saite selle sõnumi, sest palusite endale teada anda. Kui te seda enam ei soovi: %url%</target>
+            </trans-unit>
+            <trans-unit id="TljQEOV">
+                <source>label.block_all_categories</source>
+                <target>Kõik kategooriad</target>
+            </trans-unit>
+            <trans-unit id="T1dbw2.">
+                <source>label.block_button_type</source>
+                <target>Nupu stiil</target>
+            </trans-unit>
+            <trans-unit id="8T9Q76Z">
+                <source>label.block_categories</source>
+                <target>Tootekategooriad</target>
+            </trans-unit>
+            <trans-unit id="g7.CWul">
+                <source>label.block_categories_description</source>
+                <target>Lingid poe kategooriatele</target>
+            </trans-unit>
+            <trans-unit id="xzaPeIL">
+                <source>label.block_category</source>
+                <target>Kategooria</target>
+            </trans-unit>
+            <trans-unit id="jBqMGEW">
+                <source>label.block_current_product</source>
+                <target>Selle tootelehe toode</target>
+            </trans-unit>
+            <trans-unit id="M1RweXW">
+                <source>label.block_display_more</source>
+                <target>Kuva link poodi</target>
+            </trans-unit>
+            <trans-unit id="cP2CsoT">
+                <source>label.block_gift_cards</source>
+                <target>Kinkekaardid</target>
+            </trans-unit>
+            <trans-unit id="mjalnkx">
+                <source>label.block_gift_cards_description</source>
+                <target>Poe kinkekaardid: iga kaardi kohta üks pilt ja selle all summad, millega seda osta saab.</target>
+            </trans-unit>
+            <trans-unit id="AvLaFXa">
+                <source>label.block_max_categories</source>
+                <target>Kategooriate arv (tühi = kõik)</target>
+            </trans-unit>
+            <trans-unit id="wgQu.La">
+                <source>label.block_max_gift_cards</source>
+                <target>Kaartide suurim arv</target>
+            </trans-unit>
+            <trans-unit id="FFJPcCX">
+                <source>label.block_max_products</source>
+                <target>Toodete arv (tühi = kõik)</target>
+            </trans-unit>
+            <trans-unit id="U5gqEF2">
+                <source>label.block_product</source>
+                <target>Toode</target>
+            </trans-unit>
+            <trans-unit id="ZtuPw0_">
+                <source>label.block_product_button</source>
+                <target>Tootenupp</target>
+            </trans-unit>
+            <trans-unit id="buEhDpE">
+                <source>label.block_product_button_description</source>
+                <target>Nupp, mille silt ja link järgivad toodet</target>
+            </trans-unit>
+            <trans-unit id="3LW4Kah">
+                <source>label.block_product_card</source>
+                <target>Tootekaart</target>
+            </trans-unit>
+            <trans-unit id="1m83wTE">
+                <source>label.block_product_card_description</source>
+                <target>Üks toode klõpsatava kaardina, mis viib tootelehele</target>
+            </trans-unit>
+            <trans-unit id=".ZS668G">
+                <source>label.block_product_items</source>
+                <target>Müügil olevad kaubad</target>
+            </trans-unit>
+            <trans-unit id="qF0bkue">
+                <source>label.block_product_items_description</source>
+                <target>Toote ostutabel, mille saate tootelehel paigutada, kuhu soovite</target>
+            </trans-unit>
+            <trans-unit id="M2HJM9A">
+                <source>label.block_product_placeholder</source>
+                <target>Valige toode</target>
+            </trans-unit>
+            <trans-unit id="wvDp88C">
+                <source>label.block_product_slider</source>
+                <target>Toote slaidiseanss</target>
+            </trans-unit>
+            <trans-unit id="KP8ygtO">
+                <source>label.block_product_slider_description</source>
+                <target>Toote meediafailid slaidiseansina</target>
+            </trans-unit>
+            <trans-unit id="MIGNXDd">
+                <source>label.block_products</source>
+                <target>Tooted</target>
+            </trans-unit>
+            <trans-unit id="R6y5MiJ">
+                <source>label.block_products_description</source>
+                <target>Poe toodete ruudustik, soovi korral ainult ühest kategooriast</target>
+            </trans-unit>
+            <trans-unit id="LUKicrM">
+                <source>label.block_random</source>
+                <target>Vali juhuslikult</target>
+            </trans-unit>
+            <trans-unit id="4NOZSN2">
+                <source>label.block_recommendations</source>
+                <target>Soovitused</target>
+            </trans-unit>
+            <trans-unit id="FktY3PT">
+                <source>label.block_recommendations_description</source>
+                <target>Selle tootega koos ostetud tooted arvutatud seoste põhjal</target>
+            </trans-unit>
+            <trans-unit id="GIo47B4">
+                <source>label.block_search</source>
+                <target>Toodete otsing</target>
+            </trans-unit>
+            <trans-unit id="lxoEvbJ">
+                <source>label.block_search_description</source>
+                <target>Poe kiirotsing, soovi korral ainult ühes kategoorias</target>
+            </trans-unit>
+            <trans-unit id="SN2n7ci">
+                <source>label.block_slide_duration</source>
+                <target>Slaidide vaheline aeg (ms, 0 = käsitsi)</target>
+            </trans-unit>
+            <trans-unit id="t9d9.Qz">
+                <source>label.block_title</source>
+                <target>Pealkiri (valikuline)</target>
+            </trans-unit>
+            <trans-unit id="OncQEBy">
+                <source>label.blocks</source>
+                <target>Plokid</target>
+            </trans-unit>
+            <trans-unit id="Ee8zzIz">
+                <source>label.brand</source>
+                <target>Bränd</target>
+            </trans-unit>
+            <trans-unit id="8jIsWJl">
+                <source>label.brand_help</source>
+                <target>Toote valmistaja, mis avaldatakse struktureeritud andmetes. Kui valmistate toote ise, jätke tühjaks: selle asemel avaldatakse poe nimi.</target>
+            </trans-unit>
+            <trans-unit id="eCcX0_G">
+                <source>label.breadcrumb</source>
+                <target>Lingirada</target>
+            </trans-unit>
+            <trans-unit id="7qqvm2o">
+                <source>label.categories</source>
+                <target>Kategooriad</target>
+            </trans-unit>
+            <trans-unit id="xS4pB3k">
+                <source>label.category</source>
+                <target>Kategooria</target>
+            </trans-unit>
+            <trans-unit id="pVZ2WV6">
+                <source>label.category_shop</source>
+                <target>Pood</target>
+            </trans-unit>
+            <trans-unit id="YdNIBMP">
+                <source>label.coming_soon</source>
+                <target>Peagi saadaval</target>
+            </trans-unit>
+            <trans-unit id="eyjXZ2b">
+                <source>label.copy_suffix</source>
+                <target>(koopia)</target>
+            </trans-unit>
+            <trans-unit id="emPIlPf">
+                <source>label.creation</source>
+                <target>Loomine</target>
+            </trans-unit>
+            <trans-unit id="N05sbUe">
+                <source>label.danger</source>
+                <target>Oht</target>
+            </trans-unit>
+            <trans-unit id="Zb4xuOb">
+                <source>label.description</source>
+                <target>Kirjeldus</target>
+            </trans-unit>
+            <trans-unit id="1wB4t69">
+                <source>label.digital</source>
+                <target>Digitaalne</target>
+            </trans-unit>
+            <trans-unit id="SEjSKCY">
+                <source>label.discount</source>
+                <target>-%discount%%</target>
+            </trans-unit>
+            <trans-unit id="tLGn0en">
+                <source>label.download</source>
+                <target>Laadi alla</target>
+            </trans-unit>
+            <trans-unit id="_Z0psnt">
+                <source>label.download_information</source>
+                <target>Allalaadimisteave</target>
+            </trans-unit>
+            <trans-unit id="geEr8ry">
+                <source>label.download_link_expired</source>
+                <target>Allalaadimislink on aegunud</target>
+            </trans-unit>
+            <trans-unit id="J2sBc_e">
+                <source>label.export</source>
+                <target>Ekspordi</target>
+            </trans-unit>
+            <trans-unit id="LHpZe.c">
+                <source>label.fieldset_this_language</source>
+                <target>Selles keeles (%language%)</target>
+            </trans-unit>
+            <trans-unit id="p8XUdUk">
+                <source>label.fieldset_this_language_help</source>
+                <target>Need tekstid kuuluvad ainult sellele keelele. Ülejäänud väljad (hind, laoseis, slug, tootekoodid) on kõikjal samad ja neid muudetakse kirjutamiskeele vaates.</target>
+            </trans-unit>
+            <trans-unit id="DmcAvc0">
+                <source>label.file</source>
+                <target>Fail</target>
+            </trans-unit>
+            <trans-unit id="1J381v2">
+                <source>label.filter</source>
+                <target>Filtreeri</target>
+            </trans-unit>
+            <trans-unit id="ap5KV_I">
+                <source>label.filter_all</source>
+                <target>Kõik</target>
+            </trans-unit>
+            <trans-unit id="jOstOiY">
+                <source>label.filter_format</source>
+                <target>Vorming</target>
+            </trans-unit>
+            <trans-unit id="ufhAi57">
+                <source>label.filter_price</source>
+                <target>Hind</target>
+            </trans-unit>
+            <trans-unit id="fwFmRBN">
+                <source>label.filter_price_from</source>
+                <target>%price% ja rohkem</target>
+            </trans-unit>
+            <trans-unit id="KARfNTn">
+                <source>label.filter_reset</source>
+                <target>Näita kõiki</target>
+            </trans-unit>
+            <trans-unit id="NZdbUrp">
+                <source>label.filter_stock</source>
+                <target>Saadavus</target>
+            </trans-unit>
+            <trans-unit id="5fKBYyp">
+                <source>label.filter_stock_available</source>
+                <target>Ainult laos olevad</target>
+            </trans-unit>
+            <trans-unit id="LZ7Ha2O">
+                <source>label.free</source>
+                <target>Tasuta</target>
+            </trans-unit>
+            <trans-unit id="7YaoZJJ">
+                <source>label.from_price</source>
+                <target>Alates</target>
+            </trans-unit>
+            <trans-unit id="r5welbx">
+                <source>label.gift_card_design</source>
+                <target>Kinkekaart</target>
+            </trans-unit>
+            <trans-unit id="EDgPVIX">
+                <source>label.gift_card_design_help</source>
+                <target>See, mis trükitakse selle toote kaudu müüdavale kaardile: esimene pilt on kaardi kujundus ja igal kaubal on oma summa. Tavalise toote puhul jätke muutmata.</target>
+            </trans-unit>
+            <trans-unit id="EiewWBg">
+                <source>label.gift_card_scratch</source>
+                <target>Kraabitav väli</target>
+            </trans-unit>
+            <trans-unit id="M0JOyeu">
+                <source>label.gift_card_scratch_help</source>
+                <target>Kood on peidetud kaardi tagaküljel kraabitava välja alla ja seda küsitakse serverist alles pärast kraapimist. Kui märke eemaldate, trükitakse kood otse kaardile ja seda näeb ka robot, mis sõnumirakenduses lingi eelvaadet koostab.</target>
+            </trans-unit>
+            <trans-unit id="tP8Gg41">
+                <source>label.gift_card_text</source>
+                <target>Esikülje tekst</target>
+            </trans-unit>
+            <trans-unit id="z7IoaXV">
+                <source>label.gift_card_text_help</source>
+                <target>Mõni sõna, mis trükitakse kaardile logo ja summa kõrvale, näiteks „Kinkekupong“ või „Palju õnne sünnipäevaks“…</target>
+            </trans-unit>
+            <trans-unit id="aqFhRmn">
+                <source>label.gift_card_value</source>
+                <target>Kinkekaardi väärtus</target>
+            </trans-unit>
+            <trans-unit id="xC2sMYE">
+                <source>label.gift_card_value_help</source>
+                <target>Jätke tühjaks, kui see kaup ei ole kinkekaart: kaart luuakse tellimuse tasumisel ja saab oma koodi. Jätke käibemaksuks 0: mitmeotstarbelist vautšerit maksustatakse kasutamisel, mitte müümisel</target>
+            </trans-unit>
+            <trans-unit id="ZW.3SN3">
+                <source>label.gtin</source>
+                <target>Triipkood (EAN, ISBN)</target>
+            </trans-unit>
+            <trans-unit id="yvlKrPv">
+                <source>label.gtin_help</source>
+                <target>Toote triipkoodi 8 kuni 14 numbrit. Raamatu puhul selle ISBN-13. Kui tootel triipkoodi ei ole, jätke tühjaks.</target>
+            </trans-unit>
+            <trans-unit id="bVtG53a">
+                <source>label.guided_project_shop_category</source>
+                <target>Loo kategooria</target>
+            </trans-unit>
+            <trans-unit id="d8GTKJp">
+                <source>label.guided_project_shop_downloadable</source>
+                <target>Müü faili</target>
+            </trans-unit>
+            <trans-unit id="bpfsgpt">
+                <source>label.guided_project_shop_export</source>
+                <target>Vii kataloog teisele saidile</target>
+            </trans-unit>
+            <trans-unit id="P8YzNaU">
+                <source>label.guided_project_shop_gift_card</source>
+                <target>Müü kinkekaarti</target>
+            </trans-unit>
+            <trans-unit id="gZ3jzsI">
+                <source>label.guided_project_shop_index</source>
+                <target>Seadista poe leht</target>
+            </trans-unit>
+            <trans-unit id="rBSB7eg">
+                <source>label.guided_project_shop_merchant_feed</source>
+                <target>Avalda Google Shoppingus</target>
+            </trans-unit>
+            <trans-unit id="2sYUII0">
+                <source>label.guided_project_shop_product</source>
+                <target>Loo toode</target>
+            </trans-unit>
+            <trans-unit id="2GVEjXl">
+                <source>label.guided_project_shop_template</source>
+                <target>Loo tooteid malli põhjal</target>
+            </trans-unit>
+            <trans-unit id="WhDofZ9">
+                <source>label.guided_project_shop_test_mode</source>
+                <target>Tee poega proovi</target>
+            </trans-unit>
+            <trans-unit id="zdcDI0T">
+                <source>label.guided_project_shop_translate</source>
+                <target>Tõlgi toode</target>
+            </trans-unit>
+            <trans-unit id="f2dRMLi">
+                <source>label.guided_project_shop_trash</source>
+                <target>Teisalda toode prügikasti</target>
+            </trans-unit>
+            <trans-unit id="d71lE0c">
+                <source>label.guided_step_shop_category_description</source>
+                <target>Tutvusta kategooriat</target>
+            </trans-unit>
+            <trans-unit id="aWe3xga">
+                <source>label.guided_step_shop_category_empty</source>
+                <target>Esialgu jääb see nähtamatuks</target>
+            </trans-unit>
+            <trans-unit id="e.hxEVI">
+                <source>label.guided_step_shop_category_name</source>
+                <target>Anna sellele nimi</target>
+            </trans-unit>
+            <trans-unit id="oKer7Gx">
+                <source>label.guided_step_shop_category_new</source>
+                <target>Lisa kategooria</target>
+            </trans-unit>
+            <trans-unit id="OxpTZ9Q">
+                <source>label.guided_step_shop_category_open</source>
+                <target>Ava kategooriad</target>
+            </trans-unit>
+            <trans-unit id="AOTLOTi">
+                <source>label.guided_step_shop_category_position</source>
+                <target>Määra selle koht</target>
+            </trans-unit>
+            <trans-unit id="thmhdk.">
+                <source>label.guided_step_shop_category_save</source>
+                <target>Salvesta</target>
+            </trans-unit>
+            <trans-unit id="afo3Ksr">
+                <source>label.guided_step_shop_category_slug</source>
+                <target>Kontrolli aadressi</target>
+            </trans-unit>
+            <trans-unit id="7TUdmbB">
+                <source>label.guided_step_shop_downloadable_delivery</source>
+                <target>Mida ostja saab</target>
+            </trans-unit>
+            <trans-unit id="4sbtZMI">
+                <source>label.guided_step_shop_downloadable_edit</source>
+                <target>Muuda toodet</target>
+            </trans-unit>
+            <trans-unit id="P7H0iG3">
+                <source>label.guided_step_shop_downloadable_file</source>
+                <target>Lisa fail</target>
+            </trans-unit>
+            <trans-unit id="gLtawPH">
+                <source>label.guided_step_shop_downloadable_items</source>
+                <target>Liigu alla kaupadeni</target>
+            </trans-unit>
+            <trans-unit id="yvQD0p3">
+                <source>label.guided_step_shop_downloadable_open</source>
+                <target>Ava tooted</target>
+            </trans-unit>
+            <trans-unit id="S9Cx7Hm">
+                <source>label.guided_step_shop_downloadable_save</source>
+                <target>Salvesta</target>
+            </trans-unit>
+            <trans-unit id="pMdzJwT">
+                <source>label.guided_step_shop_export_import</source>
+                <target>Loe see mujal sisse</target>
+            </trans-unit>
+            <trans-unit id="mhHJ4B3">
+                <source>label.guided_step_shop_export_open</source>
+                <target>Ava tooted</target>
+            </trans-unit>
+            <trans-unit id="rCJY.BL">
+                <source>label.guided_step_shop_export_run</source>
+                <target>Ekspordi valitud</target>
+            </trans-unit>
+            <trans-unit id="XTyOQIo">
+                <source>label.guided_step_shop_export_select</source>
+                <target>Märgi, mis läheb kaasa</target>
+            </trans-unit>
+            <trans-unit id="kkwVB_a">
+                <source>label.guided_step_shop_gift_card_edit</source>
+                <target>Muuda toodet</target>
+            </trans-unit>
+            <trans-unit id="ztA9Kf_">
+                <source>label.guided_step_shop_gift_card_issued</source>
+                <target>Kood luuakse müügi hetkel</target>
+            </trans-unit>
+            <trans-unit id="54Y3h4V">
+                <source>label.guided_step_shop_gift_card_open</source>
+                <target>Ava tooted</target>
+            </trans-unit>
+            <trans-unit id="p8YtOBM">
+                <source>label.guided_step_shop_gift_card_save</source>
+                <target>Salvesta</target>
+            </trans-unit>
+            <trans-unit id="sDysCA4">
+                <source>label.guided_step_shop_gift_card_scratch</source>
+                <target>Peida kood</target>
+            </trans-unit>
+            <trans-unit id="uPmDrcm">
+                <source>label.guided_step_shop_gift_card_text</source>
+                <target>Kirjuta kaardile trükitav tekst</target>
+            </trans-unit>
+            <trans-unit id="AlQ0guP">
+                <source>label.guided_step_shop_gift_card_value</source>
+                <target>Määra selle väärtus</target>
+            </trans-unit>
+            <trans-unit id="_v.Xu6a">
+                <source>label.guided_step_shop_index_blocks</source>
+                <target>Koosta loendi kohal olev osa</target>
+            </trans-unit>
+            <trans-unit id="OLl8Za1">
+                <source>label.guided_step_shop_index_intro</source>
+                <target>Kirjuta tervituslause</target>
+            </trans-unit>
+            <trans-unit id="75vppuM">
+                <source>label.guided_step_shop_index_open</source>
+                <target>Ava poe leht</target>
+            </trans-unit>
+            <trans-unit id="Rt97UtT">
+                <source>label.guided_step_shop_index_save</source>
+                <target>Salvesta</target>
+            </trans-unit>
+            <trans-unit id="ltMnaKm">
+                <source>label.guided_step_shop_merchant_feed_open</source>
+                <target>Ava poe leht</target>
+            </trans-unit>
+            <trans-unit id="2lSNS9P">
+                <source>label.guided_step_shop_merchant_feed_paste</source>
+                <target>Anna need Merchant Centerile</target>
+            </trans-unit>
+            <trans-unit id="u9YjcFD">
+                <source>label.guided_step_shop_merchant_feed_urls</source>
+                <target>Kopeeri aadressid</target>
+            </trans-unit>
+            <trans-unit id="ou2A4o9">
+                <source>label.guided_step_shop_product_age</source>
+                <target>Märgi, kellele see on mõeldud</target>
+            </trans-unit>
+            <trans-unit id="YGYOF33">
+                <source>label.guided_step_shop_product_available_at</source>
+                <target>Märgi, mis ajast see on saadaval</target>
+            </trans-unit>
+            <trans-unit id="D2tTqXZ">
+                <source>label.guided_step_shop_product_brand</source>
+                <target>Märgi selle bränd</target>
+            </trans-unit>
+            <trans-unit id="yLR4.BL">
+                <source>label.guided_step_shop_product_categories</source>
+                <target>Liigita see</target>
+            </trans-unit>
+            <trans-unit id="utAk51k">
+                <source>label.guided_step_shop_product_description</source>
+                <target>Kirjelda seda</target>
+            </trans-unit>
+            <trans-unit id=".Yx97JL">
+                <source>label.guided_step_shop_product_hidden</source>
+                <target>Tee see nähtavaks</target>
+            </trans-unit>
+            <trans-unit id="LiJ8rGX">
+                <source>label.guided_step_shop_product_item_add</source>
+                <target>Lisa esimene kaup</target>
+            </trans-unit>
+            <trans-unit id="uyINRLX">
+                <source>label.guided_step_shop_product_items</source>
+                <target>Liigu alla kaupadeni</target>
+            </trans-unit>
+            <trans-unit id="hYGUKMW">
+                <source>label.guided_step_shop_product_language</source>
+                <target>Määra selle keel</target>
+            </trans-unit>
+            <trans-unit id="KkZxe54">
+                <source>label.guided_step_shop_product_medias</source>
+                <target>Lisa selle pildid</target>
+            </trans-unit>
+            <trans-unit id="TmM1lIv">
+                <source>label.guided_step_shop_product_new</source>
+                <target>Lisa toode</target>
+            </trans-unit>
+            <trans-unit id="zV2NlP6">
+                <source>label.guided_step_shop_product_open</source>
+                <target>Ava tooted</target>
+            </trans-unit>
+            <trans-unit id="vXhca05">
+                <source>label.guided_step_shop_product_price</source>
+                <target>Sisesta selle hind</target>
+            </trans-unit>
+            <trans-unit id="Xu75FUa">
+                <source>label.guided_step_shop_product_related_products</source>
+                <target>Seo sellega teisi tooteid</target>
+            </trans-unit>
+            <trans-unit id="hoMM4Xh">
+                <source>label.guided_step_shop_product_report</source>
+                <target>Ava või sulge probleemiteated</target>
+            </trans-unit>
+            <trans-unit id="7ozDsTN">
+                <source>label.guided_step_shop_product_save</source>
+                <target>Salvesta</target>
+            </trans-unit>
+            <trans-unit id="Q4vQ_4v">
+                <source>label.guided_step_shop_product_social</source>
+                <target>Jälgi postitusi</target>
+            </trans-unit>
+            <trans-unit id="XvTng1B">
+                <source>label.guided_step_shop_product_title</source>
+                <target>Anna sellele pealkiri</target>
+            </trans-unit>
+            <trans-unit id="OTGhWr8">
+                <source>label.guided_step_shop_template_create_product</source>
+                <target>Loo toode</target>
+            </trans-unit>
+            <trans-unit id="8Fnm3x5">
+                <source>label.guided_step_shop_template_create_template</source>
+                <target>Loo mall</target>
+            </trans-unit>
+            <trans-unit id="kPqi1O0">
+                <source>label.guided_step_shop_template_hidden</source>
+                <target>Mis jääb veel teha</target>
+            </trans-unit>
+            <trans-unit id="dtvuL0_">
+                <source>label.guided_step_shop_template_open</source>
+                <target>Ava tooted</target>
+            </trans-unit>
+            <trans-unit id="arKHINE">
+                <source>label.guided_step_shop_template_save</source>
+                <target>Salvesta mall</target>
+            </trans-unit>
+            <trans-unit id="VF89UIS">
+                <source>label.guided_step_shop_template_templates</source>
+                <target>Mallide loend</target>
+            </trans-unit>
+            <trans-unit id="kPFMCJm">
+                <source>label.guided_step_shop_test_mode_banner</source>
+                <target>Mida külastaja näeb</target>
+            </trans-unit>
+            <trans-unit id="rMwDa3p">
+                <source>label.guided_step_shop_test_mode_disable</source>
+                <target>Lülita see välja</target>
+            </trans-unit>
+            <trans-unit id="ncTi9Ee">
+                <source>label.guided_step_shop_test_mode_enable</source>
+                <target>Lülita testrežiim sisse</target>
+            </trans-unit>
+            <trans-unit id=".HMBUIL">
+                <source>label.guided_step_shop_test_mode_open</source>
+                <target>Naase töölauale</target>
+            </trans-unit>
+            <trans-unit id="ZNCpc6S">
+                <source>label.guided_step_shop_translate_action</source>
+                <target>Ava keele vaade</target>
+            </trans-unit>
+            <trans-unit id="ohM2pqm">
+                <source>label.guided_step_shop_translate_categories</source>
+                <target>Tõlgi kategooriad</target>
+            </trans-unit>
+            <trans-unit id="f3bDFuK">
+                <source>label.guided_step_shop_translate_description</source>
+                <target>Tõlgi kirjeldus</target>
+            </trans-unit>
+            <trans-unit id="3x74kY8">
+                <source>label.guided_step_shop_translate_gift_card_text</source>
+                <target>Tõlgi esikülje tekst</target>
+            </trans-unit>
+            <trans-unit id="8fCzjaA">
+                <source>label.guided_step_shop_translate_items</source>
+                <target>Tõlgi variandid</target>
+            </trans-unit>
+            <trans-unit id="x1sfH28">
+                <source>label.guided_step_shop_translate_open</source>
+                <target>Ava tooted</target>
+            </trans-unit>
+            <trans-unit id="ZkNXOtY">
+                <source>label.guided_step_shop_translate_save</source>
+                <target>Salvesta</target>
+            </trans-unit>
+            <trans-unit id="9IyHkew">
+                <source>label.guided_step_shop_translate_tabs</source>
+                <target>Vali keel</target>
+            </trans-unit>
+            <trans-unit id="GOW__Q1">
+                <source>label.guided_step_shop_translate_title</source>
+                <target>Tõlgi pealkiri</target>
+            </trans-unit>
+            <trans-unit id="4SpgxyJ">
+                <source>label.guided_step_shop_trash_delete</source>
+                <target>Teisalda toode prügikasti</target>
+            </trans-unit>
+            <trans-unit id="fSnPCms">
+                <source>label.guided_step_shop_trash_delete_permanently</source>
+                <target>Kustuta see jäädavalt</target>
+            </trans-unit>
+            <trans-unit id="KajQ_4C">
+                <source>label.guided_step_shop_trash_hidden</source>
+                <target>Mis jääb alles</target>
+            </trans-unit>
+            <trans-unit id="tcZMvCK">
+                <source>label.guided_step_shop_trash_open</source>
+                <target>Ava tooted</target>
+            </trans-unit>
+            <trans-unit id=".cJxouw">
+                <source>label.guided_step_shop_trash_open_bin</source>
+                <target>Ava prügikast</target>
+            </trans-unit>
+            <trans-unit id="SpILA5w">
+                <source>label.guided_step_shop_trash_restore</source>
+                <target>Too toode tagasi</target>
+            </trans-unit>
+            <trans-unit id="i0R_Ccz">
+                <source>label.health_check_advice_shop_offender</source>
+                <target>%item% - %info%</target>
+            </trans-unit>
+            <trans-unit id="oRug2g0">
+                <source>label.health_check_advice_shop_offenders</source>
+                <target>Seotud kaubad või tellimused: %count%</target>
+            </trans-unit>
+            <trans-unit id="szrFxJp">
+                <source>label.health_check_product_json_ld_call_failed</source>
+                <target>Tootelehte ei saanud lugeda: %message%</target>
+            </trans-unit>
+            <trans-unit id="Jkjh7Sw">
+                <source>label.health_check_product_json_ld_invalid</source>
+                <target>Tootelehe struktureeritud andmete plokke, mida ei saa lugeda: %count%</target>
+            </trans-unit>
+            <trans-unit id="noGS144">
+                <source>label.health_check_product_json_ld_missing</source>
+                <target>Tootelehel ei ole struktureeritud andmeid</target>
+            </trans-unit>
+            <trans-unit id="4wrZju5">
+                <source>label.health_check_product_json_ld_no_product</source>
+                <target>Tootelehel on struktureeritud andmeid, kuid ükski neist ei kirjelda tüüpi Product</target>
+            </trans-unit>
+            <trans-unit id="98zF3XC">
+                <source>label.health_check_product_json_ld_ok</source>
+                <target>Product-tüüpi struktureeritud andmed on olemas ja loetavad</target>
+            </trans-unit>
+            <trans-unit id="9GvdsG5">
+                <source>label.health_check_product_not_served</source>
+                <target>Tooteleht ei vasta: sealt ei saanud midagi lugeda</target>
+            </trans-unit>
+            <trans-unit id="xRdjOuQ">
+                <source>label.health_check_shop_check_failed</source>
+                <target>Kontrolli ei saanud käivitada: %message%</target>
+            </trans-unit>
+            <trans-unit id="bNPHxzr">
+                <source>label.health_check_shop_free_items</source>
+                <target>Nullhinnaga müüdavad kaubad</target>
+            </trans-unit>
+            <trans-unit id="aSacsVA">
+                <source>label.health_check_shop_free_items_ko</source>
+                <target>Nullhinnaga müüdavaid kaupu: %count%. See on kas tahtlik või kadus hind muutmisel</target>
+            </trans-unit>
+            <trans-unit id="NStsOv5">
+                <source>label.health_check_shop_free_items_ok</source>
+                <target>Igal müüdaval kaubal on hind</target>
+            </trans-unit>
+            <trans-unit id="7IVzSaj">
+                <source>label.health_check_shop_free_items_skipped</source>
+                <target>Tasuta pakkumine on selle kataloogi põhimõte, mitte erand: midagi ei märgita</target>
+            </trans-unit>
+            <trans-unit id="Itd3h6w">
+                <source>label.health_check_shop_oversold_items</source>
+                <target>Üle laoseisu müüdud kaubad</target>
+            </trans-unit>
+            <trans-unit id="pR8rRwm">
+                <source>label.health_check_shop_oversold_items_ko</source>
+                <target>Kaupu, mida on tellitud rohkem, kui laos märgitud: %count%</target>
+            </trans-unit>
+            <trans-unit id="P6GVvVg">
+                <source>label.health_check_shop_oversold_items_ok</source>
+                <target>Ühtegi kaupa ei ole müüdud üle märgitud laoseisu</target>
+            </trans-unit>
+            <trans-unit id="ZdGNSXY">
+                <source>label.health_check_shop_undelivered_downloads</source>
+                <target>Makstud, kuid kätte toimetamata failid</target>
+            </trans-unit>
+            <trans-unit id="ubtWEl4">
+                <source>label.health_check_shop_undelivered_downloads_ko</source>
+                <target>Makstud tellimusi, mille faile ei ole kopeeritud ega saadetud: %count%</target>
+            </trans-unit>
+            <trans-unit id=".5Y0OQS">
+                <source>label.health_check_shop_undelivered_downloads_ok</source>
+                <target>Kõik hiljutised faili sisaldavad tellimused on kätte toimetatud</target>
+            </trans-unit>
+            <trans-unit id="w3xdU2K">
+                <source>label.hidden</source>
+                <target>Peidetud</target>
+            </trans-unit>
+            <trans-unit id="cBE2pj8">
+                <source>label.in_stock</source>
+                <target>Laos</target>
+            </trans-unit>
+            <trans-unit id="8iYpE_k">
+                <source>label.info_merchant_feed</source>
+                <target>Google Merchant Centeri voog: Merchant Centerile antav aadress, üks iga keele kohta, milles tooteid on kirjutatud.</target>
+            </trans-unit>
+            <trans-unit id="Z80EvFO">
+                <source>label.info_merchant_feed_no_site_url</source>
+                <target>Seadistage kõigepealt saidi aadress: Merchant Center võtab vastu ainult täielikke aadresse.</target>
+            </trans-unit>
+            <trans-unit id="Mvnz8pI">
+                <source>label.info_product</source>
+                <target>Tooteid kuvatakse poes positsiooni järgi kasvavalt ja seejärel pealkirja järgi.</target>
+            </trans-unit>
+            <trans-unit id="P5Cp_XO">
+                <source>label.info_product_category</source>
+                <target>Kategooria koondab tooteid; see ilmub poodi kohe, kui selles on vähemalt üks toode.</target>
+            </trans-unit>
+            <trans-unit id="rPP0uTJ">
+                <source>label.info_shop_index</source>
+                <target>Poe avaleht: see, mida öeldakse loetletud kategooriate ja toodete kohal, koostatud samadest plokkidest nagu tooteleht.</target>
+            </trans-unit>
+            <trans-unit id="EkFFPCh">
+                <source>label.info_shop_link</source>
+                <target>Kõik meie kaubad: tellige veebist ja saage koju kätte.</target>
+            </trans-unit>
+            <trans-unit id="OCHL2hS">
+                <source>label.info_templates</source>
+                <target>Malli ei kuvata saidil kunagi. Selle abil luuakse tooteid, mis võtavad üle malli tekstid, kaubad ja nende tõlked: kasutage nuppu „Loo toode“. Malli loomiseks kasutage toote juures nuppu „Loo mall“.</target>
+            </trans-unit>
+            <trans-unit id="Bw6Jk.r">
+                <source>label.item_already_downloaded</source>
+                <target>Kaup on juba alla laaditud</target>
+            </trans-unit>
+            <trans-unit id="efI46hE">
+                <source>label.item_condition</source>
+                <target>Seisukord</target>
+            </trans-unit>
+            <trans-unit id="Azkfjys">
+                <source>label.item_condition_damaged</source>
+                <target>Kahjustatud</target>
+            </trans-unit>
+            <trans-unit id="eacC..I">
+                <source>label.item_condition_help</source>
+                <target>Avaldatakse struktureeritud andmetena otsingumootoritele; kui te ei soovi midagi väita, jätke tühjaks</target>
+            </trans-unit>
+            <trans-unit id="ndY2DFJ">
+                <source>label.item_condition_new</source>
+                <target>Uus</target>
+            </trans-unit>
+            <trans-unit id="6L2Rnvd">
+                <source>label.item_condition_refurbished</source>
+                <target>Taastatud</target>
+            </trans-unit>
+            <trans-unit id="4lbhnme">
+                <source>label.item_condition_unstated</source>
+                <target>Täpsustamata</target>
+            </trans-unit>
+            <trans-unit id="oc.sz5_">
+                <source>label.item_condition_used</source>
+                <target>Kasutatud</target>
+            </trans-unit>
+            <trans-unit id="HBJI6qv">
+                <source>label.items</source>
+                <target>Kaubad</target>
+            </trans-unit>
+            <trans-unit id="yPxrlYW">
+                <source>label.items_oversold</source>
+                <target>Üle laoseisu müüdud kaubad</target>
+            </trans-unit>
+            <trans-unit id="Ogsv.lD">
+                <source>label.language</source>
+                <target>Keel</target>
+            </trans-unit>
+            <trans-unit id="metSQ0G">
+                <source>label.language_help</source>
+                <target>Keel, milles toode on kirjutatud. Tühjana kasutatakse saidi keelt; raamat saab selle oma kirjest. Jagab Google Merchant Centeri voo keelte kaupa.</target>
+            </trans-unit>
+            <trans-unit id="d9tKXhO">
+                <source>label.limited_quantity</source>
+                <target>Piiratud kogus</target>
+            </trans-unit>
+            <trans-unit id="1Sq15Xv">
+                <source>label.limited_quantity_help</source>
+                <target>Piiramata laoseisu jaoks jätke tühjaks, kauba lõplikult müügilt võtmiseks sisestage 0</target>
+            </trans-unit>
+            <trans-unit id="ut_.nR5">
+                <source>label.link</source>
+                <target>Link</target>
+            </trans-unit>
+            <trans-unit id="knMSD8.">
+                <source>label.load_more</source>
+                <target>Näita rohkem tooteid</target>
+            </trans-unit>
+            <trans-unit id="hC0xs1.">
+                <source>label.media</source>
+                <target>Meedia</target>
+            </trans-unit>
+            <trans-unit id="baXk6pr">
+                <source>label.modification</source>
+                <target>Muutmine</target>
+            </trans-unit>
+            <trans-unit id="aSiMEIt">
+                <source>label.name</source>
+                <target>Nimi</target>
+            </trans-unit>
+            <trans-unit id="0Bj82Az">
+                <source>label.new</source>
+                <target>Uus</target>
+            </trans-unit>
+            <trans-unit id="UQZLyZO">
+                <source>label.no_item</source>
+                <target>Kaupu ei ole. Võite hiljem uuesti vaadata.</target>
+            </trans-unit>
+            <trans-unit id="nGq_qPJ">
+                <source>label.no_more_items_available</source>
+                <target>Kahjuks ei ole rohkem kaupu saadaval</target>
+            </trans-unit>
+            <trans-unit id=".Wnwz.q">
+                <source>label.no_search_result</source>
+                <target>Teie otsingule ei leitud ühtegi tulemust.</target>
+            </trans-unit>
+            <trans-unit id="t0os1gp">
+                <source>label.out_of_stock</source>
+                <target>Laost otsas</target>
+            </trans-unit>
+            <trans-unit id="Q0MQZrk">
+                <source>label.physical</source>
+                <target>Füüsiline</target>
+            </trans-unit>
+            <trans-unit id="Rfi.GLm">
+                <source>label.position</source>
+                <target>Asukoht</target>
+            </trans-unit>
+            <trans-unit id="ljaH9fz">
+                <source>label.preview_mode</source>
+                <target>Eelvaade: see toode ei ole veel avaldatud.</target>
+            </trans-unit>
+            <trans-unit id="xOZNrCi">
+                <source>label.price</source>
+                <target>Hind</target>
+            </trans-unit>
+            <trans-unit id="bXrlSC3">
+                <source>label.price_before</source>
+                <target>Varasem hind</target>
+            </trans-unit>
+            <trans-unit id="uLkfCD5">
+                <source>label.price_before_help</source>
+                <target>Läbikriipsutatud hind praeguse hinna kõrval. Euroopa Liidus peab see olema viimase 30 päeva madalaim hind.</target>
+            </trans-unit>
+            <trans-unit id="NZ3n3re">
+                <source>label.primary</source>
+                <target>Peamine</target>
+            </trans-unit>
+            <trans-unit id="toNOUZZ">
+                <source>label.product</source>
+                <target>Toode</target>
+            </trans-unit>
+            <trans-unit id="gHiLn7M">
+                <source>label.product_item_file_help</source>
+                <target>Fail, mis saadetakse allalaadimiseks</target>
+            </trans-unit>
+            <trans-unit id="p2tXQxl">
+                <source>label.product_item_hidden_help</source>
+                <target>Märkige, et see kaup müügilt võtta ilma seda kustutamata ja faili kaotamata</target>
+            </trans-unit>
+            <trans-unit id="MKGqUz2">
+                <source>label.product_item_service_help</source>
+                <target>Märkige, kui ei ole ei füüsilist ega digitaalset toodet</target>
+            </trans-unit>
+            <trans-unit id="X4Lfwhp">
+                <source>label.product_not_yet_available</source>
+                <target>See toode ei ole veel saadaval. Saadavale tuleb see:</target>
+            </trans-unit>
+            <trans-unit id="mCiqUuZ">
+                <source>label.product_social</source>
+                <target>Sotsiaalvõrgustikud</target>
+            </trans-unit>
+            <trans-unit id="vQlxVx2">
+                <source>label.product_social_date_format</source>
+                <target>d.m</target>
+            </trans-unit>
+            <trans-unit id="YURzf0r">
+                <source>label.product_social_published</source>
+                <target>Avaldatud %date%</target>
+            </trans-unit>
+            <trans-unit id="0Li_HD4">
+                <source>label.product_social_reserved</source>
+                <target>Reserveeritud %date%</target>
+            </trans-unit>
+            <trans-unit id="6cK4P9v">
+                <source>label.products</source>
+                <target>Tooted</target>
+            </trans-unit>
+            <trans-unit id="AxJkhgD">
+                <source>label.products_in_category</source>
+                <target>Kategooria „%category%“ kaubad</target>
+            </trans-unit>
+            <trans-unit id="bPEKjFs">
+                <source>label.refine</source>
+                <target>Filtreeri ja järjesta</target>
+            </trans-unit>
+            <trans-unit id="gjFq.h0">
+                <source>label.related_products</source>
+                <target>Seotud tooted</target>
+            </trans-unit>
+            <trans-unit id="tcwHncC">
+                <source>label.related_products_help</source>
+                <target>Tooted, mida koos sellega soovitada. Kui need on määratud, asendavad need müügiajaloo põhjal arvutatud soovitusi.</target>
+            </trans-unit>
+            <trans-unit id="hWI8aee">
+                <source>label.remaining_quantity</source>
+                <target>Allesjäänud kogus</target>
+            </trans-unit>
+            <trans-unit id="At5Ngm_">
+                <source>label.search_products</source>
+                <target>Otsi kaupade seast</target>
+            </trans-unit>
+            <trans-unit id="JF6qmx8">
+                <source>label.search_results</source>
+                <target>Otsingutulemused</target>
+            </trans-unit>
+            <trans-unit id="knthYeK">
+                <source>label.secondary</source>
+                <target>Teisene</target>
+            </trans-unit>
+            <trans-unit id="H9wi_u.">
+                <source>label.service</source>
+                <target>Teenus</target>
+            </trans-unit>
+            <trans-unit id="VB8ZpHn">
+                <source>label.shop</source>
+                <target>Pood</target>
+            </trans-unit>
+            <trans-unit id="6Tn4coc">
+                <source>label.shop_index</source>
+                <target>Poe leht</target>
+            </trans-unit>
+            <trans-unit id="A7Y0lAL">
+                <source>label.shop_intro</source>
+                <target>Sissejuhatav lause</target>
+            </trans-unit>
+            <trans-unit id="8PB.r2w">
+                <source>label.shop_sample_category_decoration</source>
+                <target>Sisustus</target>
+            </trans-unit>
+            <trans-unit id="iPewn9G">
+                <source>label.shop_sample_category_digital</source>
+                <target>Digitaalne</target>
+            </trans-unit>
+            <trans-unit id="xrWFY_l">
+                <source>label.shop_sample_category_furniture</source>
+                <target>Mööbel</target>
+            </trans-unit>
+            <trans-unit id="7g1sVY8">
+                <source>label.shop_sample_item_download_description</source>
+                <target>Alla laaditav kohe pärast maksmist</target>
+            </trans-unit>
+            <trans-unit id="gfPFndf">
+                <source>label.shop_sample_item_download_title</source>
+                <target>Digiväljaanne</target>
+            </trans-unit>
+            <trans-unit id="8zryaLY">
+                <source>label.shop_sample_item_printed_description</source>
+                <target>Saadetakse välja 48 tunni jooksul</target>
+            </trans-unit>
+            <trans-unit id="l3iAhdq">
+                <source>label.shop_sample_item_printed_title</source>
+                <target>Trükiväljaanne</target>
+            </trans-unit>
+            <trans-unit id="Bystoz5">
+                <source>label.shop_sample_item_session_description</source>
+                <target>Aeg lepitakse kokku pärast maksmist</target>
+            </trans-unit>
+            <trans-unit id="21J2sAq">
+                <source>label.shop_sample_item_session_title</source>
+                <target>Kahetunnine seanss</target>
+            </trans-unit>
+            <trans-unit id="yNZ5AqW">
+                <source>label.shop_sample_item_standard_description</source>
+                <target>Saadetakse välja 48 tunni jooksul</target>
+            </trans-unit>
+            <trans-unit id="r2UXqMt">
+                <source>label.shop_sample_item_standard_title</source>
+                <target>Tavamudel</target>
+            </trans-unit>
+            <trans-unit id="L6HxU2l">
+                <source>label.shop_sample_product_chair_description</source>
+                <target>Pariisi terrassidelt tuntud mudel, auruga painutatud. Viimased eksemplarid lõpetatud seeriast.</target>
+            </trans-unit>
+            <trans-unit id="Io8xwtR">
+                <source>label.shop_sample_product_chair_title</source>
+                <target>Bistrootool</target>
+            </trans-unit>
+            <trans-unit id="ANLveV7">
+                <source>label.shop_sample_product_cushion_description</source>
+                <target>Euroopas kootud ja pestud lina, eemaldatav kate. Iga pesuga langeb kangas kaunimalt.</target>
+            </trans-unit>
+            <trans-unit id="rjNH1I0">
+                <source>label.shop_sample_product_cushion_title</source>
+                <target>Pestud linasest kangast padi</target>
+            </trans-unit>
+            <trans-unit id="7uVc8rZ">
+                <source>label.shop_sample_product_guide_description</source>
+                <target>Sada lehekülge sellest, kuidas lugeda plaani, mõõta ruumi ja valida kõrgusi. Paberil või PDF-ina.</target>
+            </trans-unit>
+            <trans-unit id="Yc5ejvA">
+                <source>label.shop_sample_product_guide_title</source>
+                <target>Ruumikujunduse juhend</target>
+            </trans-unit>
+            <trans-unit id="Yjn06Xc">
+                <source>label.shop_sample_product_lamp_description</source>
+                <target>Liigendiga varras ja emailitud kuppel raskel alusel. Suunatav ühe käega.</target>
+            </trans-unit>
+            <trans-unit id="OcPAQzZ">
+                <source>label.shop_sample_product_lamp_title</source>
+                <target>Töökojalamp</target>
+            </trans-unit>
+            <trans-unit id="uvgj_8N">
+                <source>label.shop_sample_product_table_description</source>
+                <target>Täispuidust plaat neljal aheneval jalal, käsitsi õlitatud. Iga laud säilitab oma plangu puidumustri.</target>
+            </trans-unit>
+            <trans-unit id="ljUdJwz">
+                <source>label.shop_sample_product_table_title</source>
+                <target>Tammepuidust diivanilaud</target>
+            </trans-unit>
+            <trans-unit id="WesZMdd">
+                <source>label.shop_sample_product_workshop_description</source>
+                <target>Kaks tundi sisekujundajaga teie kodus või videokõnes, et ruum algusest lõpuni läbi mõelda.</target>
+            </trans-unit>
+            <trans-unit id="AqnQ1Ux">
+                <source>label.shop_sample_product_workshop_title</source>
+                <target>Sisustuse töötuba</target>
+            </trans-unit>
+            <trans-unit id="zQekB1O">
+                <source>label.shop_showcase_gift_card_text</source>
+                <target>Kinkekupong</target>
+            </trans-unit>
+            <trans-unit id="0XhcaP1">
+                <source>label.shop_test_mode_disable</source>
+                <target>Lülita poe testrežiim välja</target>
+            </trans-unit>
+            <trans-unit id="42W1kbx">
+                <source>label.shop_test_mode_enable</source>
+                <target>Lülita poe testrežiim sisse</target>
+            </trans-unit>
+            <trans-unit id="vIIp5EB">
+                <source>label.sku</source>
+                <target>Tootekood</target>
+            </trans-unit>
+            <trans-unit id="k_nzmyJ">
+                <source>label.sku_help</source>
+                <target>Teie enda tootekood sellele kaubale. Kui see on tühi, avaldatakse selle asemel kauba slug.</target>
+            </trans-unit>
+            <trans-unit id="0kGqgMZ">
+                <source>label.slug</source>
+                <target>Slug</target>
+            </trans-unit>
+            <trans-unit id="ymRzlWR">
+                <source>label.sold_out</source>
+                <target>Läbi müüdud</target>
+            </trans-unit>
+            <trans-unit id="X2V5fJE">
+                <source>label.sort</source>
+                <target>Järjesta</target>
+            </trans-unit>
+            <trans-unit id="VHD23II">
+                <source>label.sort_default</source>
+                <target>Vaikimisi</target>
+            </trans-unit>
+            <trans-unit id="8zEFNlG">
+                <source>label.sort_newest</source>
+                <target>Uudistooted</target>
+            </trans-unit>
+            <trans-unit id="ficsWB.">
+                <source>label.sort_price_asc</source>
+                <target>Hind kasvavalt</target>
+            </trans-unit>
+            <trans-unit id="umi4uUo">
+                <source>label.sort_price_desc</source>
+                <target>Hind kahanevalt</target>
+            </trans-unit>
+            <trans-unit id="CmDGk1.">
+                <source>label.stock_alert_email</source>
+                <target>Teie e-posti aadress</target>
+            </trans-unit>
+            <trans-unit id="KLRc350">
+                <source>label.stock_alert_email_help</source>
+                <target>Kasutatakse ainult kauba tagasijõudmisest teatamiseks.</target>
+            </trans-unit>
+            <trans-unit id="EfsZgg7">
+                <source>label.stock_alert_intro</source>
+                <target>%item% (%product%) on läbi müüdud. Jätke oma aadress ja anname teile kohe teada, kui see on tagasi.</target>
+            </trans-unit>
+            <trans-unit id="q25UV19">
+                <source>label.stock_alert_notify_me</source>
+                <target>Andke mulle teada</target>
+            </trans-unit>
+            <trans-unit id="xlH8UDJ">
+                <source>label.stock_alert_submit</source>
+                <target>Teavita mind</target>
+            </trans-unit>
+            <trans-unit id="JX1r8Fo">
+                <source>label.stock_alert_title</source>
+                <target>Saage teada, kui see on tagasi: %name%</target>
+            </trans-unit>
+            <trans-unit id="1NlXqOX">
+                <source>label.stock_alert_unsubscribe_button</source>
+                <target>Lõpeta teavitused</target>
+            </trans-unit>
+            <trans-unit id="dYYj3OM">
+                <source>label.stock_alert_unsubscribe_confirm</source>
+                <target>Loobu teavitusest</target>
+            </trans-unit>
+            <trans-unit id="Gz0ZGub">
+                <source>label.stock_alert_unsubscribed</source>
+                <target>Teavitusest on loobutud</target>
+            </trans-unit>
+            <trans-unit id="04zDTq_">
+                <source>label.success</source>
+                <target>Õnnestumine</target>
+            </trans-unit>
+            <trans-unit id="Gwnseqp">
+                <source>label.templates</source>
+                <target>Mallid</target>
+            </trans-unit>
+            <trans-unit id="ua7HEiS">
+                <source>label.terms_of_sales</source>
+                <target>Müügitingimused</target>
+            </trans-unit>
+            <trans-unit id="1ptVBrP">
+                <source>label.terms_of_sales_pdf</source>
+                <target>Laadi alla müügitingimused (PDF)</target>
+            </trans-unit>
+            <trans-unit id="2nMDj1i">
+                <source>label.test_mode</source>
+                <target>See pood on testrežiimis: tellimusi ei täideta ja kaupu välja ei saadeta.</target>
+            </trans-unit>
+            <trans-unit id="ZIbme0L">
+                <source>label.title</source>
+                <target>Pealkiri</target>
+            </trans-unit>
+            <trans-unit id="zUuBcCL">
+                <source>label.unavailable</source>
+                <target>Pole saadaval</target>
+            </trans-unit>
+            <trans-unit id="6ebrco4">
+                <source>label.vat</source>
+                <target>Käibemaksumäär</target>
+            </trans-unit>
+            <trans-unit id="IUrg75n">
+                <source>label.view</source>
+                <target>Vaata</target>
+            </trans-unit>
+            <trans-unit id="vYVfKM4">
+                <source>label.weight</source>
+                <target>Kaal (g)</target>
+            </trans-unit>
+            <trans-unit id="Zph0EW.">
+                <source>label.weight_help</source>
+                <target>Kauba kaal pakituna grammides, saatmiskulude arvutamiseks. Jätke tühjaks allalaaditava faili, teenuse või sellise kauba puhul, mida pood ei kaalu.</target>
+            </trans-unit>
+            <trans-unit id="foONWZ2">
+                <source>label.you_might_also_like</source>
+                <target>Teile võib meeldida ka</target>
+            </trans-unit>
+            <trans-unit id="VST7yBQ">
+                <source>placeholder.search_products</source>
+                <target>Sisestage otsitavad tähed</target>
+            </trans-unit>
+            <trans-unit id="45Ifu_X">
+                <source>text.alt_help</source>
+                <target>Mida pildil näha on, otsingumootorite ja ekraanilugejate jaoks: „Raamitud A2-plakat kirjutuslaual“</target>
+            </trans-unit>
+            <trans-unit id="iEllJnD">
+                <source>text.category_description_help</source>
+                <target>Mida on selle kategooria kohta öelda, 50 kuni 100 sõna: see on lehe ainus sisu ja selle metakirjeldus</target>
+            </trans-unit>
+            <trans-unit id="maHb9dD">
+                <source>text.download_link_expired</source>
+                <target>See allalaadimislink on aegunud ega kehti enam.</target>
+            </trans-unit>
+            <trans-unit id="8y0K8dr">
+                <source>text.hidden</source>
+                <target>Peidetud toodet ei ole näha poes, otsingus, saidikaardil ega seda nimetavates plokkides: selle tootelehte saab lugeda toiminguga „Eelvaade“.</target>
+            </trans-unit>
+            <trans-unit id="093PkqA">
+                <source>text.item_already_downloaded</source>
+                <target>See kaup on juba alla laaditud allpool märgitud kuupäeval. See ei ole enam saadaval.</target>
+            </trans-unit>
+            <trans-unit id="8c.LYZW">
+                <source>text.items_management</source>
+                <target>Lisage elemendid ILMA meediafailide ja muude failideta ning lisage need alles seejärel, muidu see ei toimi.</target>
+            </trans-unit>
+            <trans-unit id="HFrOJ4w">
+                <source>text.meta_category</source>
+                <target>%category%: kõik selle kategooria kaubad saidi %site% poes, mida saab veebist tellida.</target>
+            </trans-unit>
+            <trans-unit id="HUEddWL">
+                <source>text.meta_shop</source>
+                <target>Kõik saidi %site% poe kaubad: tutvuge nendega lähemalt ja tellige veebist mõne klõpsuga.</target>
+            </trans-unit>
+            <trans-unit id="B.vPyMX">
+                <source>text.shop_blocks_help</source>
+                <target>Mida pood ütleb oma kaupade loendi kohal</target>
+            </trans-unit>
+            <trans-unit id="cjiF4J9">
+                <source>text.shop_intro_help</source>
+                <target>Lause, mille pood ütleb kõige muu kohal; kui see on tühi, näitab leht vaikimisi lauset</target>
+            </trans-unit>
+            <trans-unit id="UjIeEUT">
+                <source>text.stock_alert_not_awaited</source>
+                <target>Selle kauba laoseisu täiendamist ei oodata: see on saadaval või ei ole enam müügil.</target>
+            </trans-unit>
+            <trans-unit id="Xi5jntY">
+                <source>text.stock_alert_privacy</source>
+                <target>Teie aadressi hoitakse ainult selle teavituse jaoks ja igas saadetud sõnumis on loobumislink.</target>
+            </trans-unit>
+            <trans-unit id="xqpMldX">
+                <source>text.stock_alert_subscribed</source>
+                <target>Anname teile e-postiga kohe teada, kui see kaup on tagasi.</target>
+            </trans-unit>
+            <trans-unit id="vP4Tc7d">
+                <source>text.stock_alert_unsubscribe_confirm</source>
+                <target>Teile ei anta enam teada, kui see kaup tagasi jõuab. Kas kinnitate?</target>
+            </trans-unit>
+            <trans-unit id="p_xOkDg">
+                <source>text.stock_alert_unsubscribed</source>
+                <target>Tehtud: te ei saa selle kauba kohta enam teavitusi.</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

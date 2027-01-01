@@ -1,0 +1,1747 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="bg" datatype="plaintext" original="shop.en.xlf">
+        <body>
+            <trans-unit id="SKPq7WJ">
+                <source>Product</source>
+                <target>Продукт</target>
+            </trans-unit>
+            <trans-unit id="wuRP6Yk">
+                <source>Slug</source>
+                <target>Slug</target>
+            </trans-unit>
+            <trans-unit id="S0BL_.r">
+                <source>action.create_product</source>
+                <target>Създаване на продукт</target>
+            </trans-unit>
+            <trans-unit id="CQ7wnMr">
+                <source>action.create_template</source>
+                <target>Създаване на шаблон</target>
+            </trans-unit>
+            <trans-unit id="IzBoXOt">
+                <source>action.duplicate</source>
+                <target>Дублиране</target>
+            </trans-unit>
+            <trans-unit id="DYrEVzQ">
+                <source>action.export_selection</source>
+                <target>Експортиране на избраното</target>
+            </trans-unit>
+            <trans-unit id="OVrqPFV">
+                <source>action.preview</source>
+                <target>Преглед</target>
+            </trans-unit>
+            <trans-unit id="KrzhzB_">
+                <source>action.restore</source>
+                <target>Възстановяване</target>
+            </trans-unit>
+            <trans-unit id="VOwL1H0">
+                <source>action.translate</source>
+                <target>Превеждане</target>
+            </trans-unit>
+            <trans-unit id="8w7xgsI">
+                <source>action.trash</source>
+                <target>Кошче</target>
+            </trans-unit>
+            <trans-unit id="CTyRVpC">
+                <source>action.view_on_site</source>
+                <target>Преглед на сайта</target>
+            </trans-unit>
+            <trans-unit id="nm4g0K4">
+                <source>confirm.create_product</source>
+                <target>Да се създаде ли нов, скрит продукт от този шаблон?</target>
+            </trans-unit>
+            <trans-unit id="P4qZjTI">
+                <source>confirm.create_template</source>
+                <target>Да се създаде ли шаблон от този продукт? Продуктът остава непроменен.</target>
+            </trans-unit>
+            <trans-unit id="X4j.TeG">
+                <source>confirm.delete_permanently</source>
+                <target>Да се изтрият ли окончателно продуктът „%title%“, изображенията и файловете му? Това действие е необратимо.</target>
+            </trans-unit>
+            <trans-unit id="gtzKxeG">
+                <source>confirm.duplicate</source>
+                <target>Да се дублира ли продуктът „%title%“ с изображенията, артикулите и страницата му? Копието ще бъде чернова.</target>
+            </trans-unit>
+            <trans-unit id="dm8sVDz">
+                <source>confirm.move_to_trash</source>
+                <target>Да се премести ли продуктът „%title%“ в кошчето? Той излиза от магазина и може да бъде възстановен.</target>
+            </trans-unit>
+            <trans-unit id="tAE83vH">
+                <source>description.guided_project_shop_category</source>
+                <target>Подредете каталога, преди да го напълните: до продукт без категория се стига само от началната страница на магазина.</target>
+            </trans-unit>
+            <trans-unit id="3DTuJNN">
+                <source>description.guided_project_shop_downloadable</source>
+                <target>Единствената продажба, при която няма какво да се изпраща: файлът се предава по имейл чрез линкове с ограничена валидност.</target>
+            </trans-unit>
+            <trans-unit id="gg0lCtF">
+                <source>description.guided_project_shop_export</source>
+                <target>Пренасяне на продукти от един сайт в друг, с изображенията, артикулите и категориите, в които са подредени.</target>
+            </trans-unit>
+            <trans-unit id="9xp.A.m">
+                <source>description.guided_project_shop_gift_card</source>
+                <target>Картата е продукт като всички останали, само че стойността ѝ се въвежда в нейния артикул, а видът ѝ се определя на страницата ѝ.</target>
+            </trans-unit>
+            <trans-unit id="..R2bSj">
+                <source>description.guided_project_shop_index</source>
+                <target>Страницата, с която се отваря магазинът: изречението, което посреща посетителя, и блоковете над списъка.</target>
+            </trans-unit>
+            <trans-unit id="DrD_ZgP">
+                <source>description.guided_project_shop_merchant_feed</source>
+                <target>Подаване на каталога към Google Merchant Center, който го прочита всеки ден, за да го показва в Google Shopping.</target>
+            </trans-unit>
+            <trans-unit id="ucGRCvp">
+                <source>description.guided_project_shop_product</source>
+                <target>Страницата, която посетителят чете, и артикулът с това, което той плаща: едното без другото не продава нищо.</target>
+            </trans-unit>
+            <trans-unit id="T4sG0.j">
+                <source>description.guided_project_shop_template</source>
+                <target>Запазете продукт като шаблон, след което създавайте от него нови продукти, които поемат текстовете, артикулите и преводите им.</target>
+            </trans-unit>
+            <trans-unit id="gC63sPJ">
+                <source>description.guided_project_shop_test_mode</source>
+                <target>Ясно съобщение, че каталогът още се подготвя, за да не приеме ранният посетител репетицията за истинска поръчка.</target>
+            </trans-unit>
+            <trans-unit id="u9i7llf">
+                <source>description.guided_project_shop_translate</source>
+                <target>Същата страница на друг език: само текстовете са нейни, а цената, наличността и номерата са еднакви навсякъде.</target>
+            </trans-unit>
+            <trans-unit id="KJxz0V3">
+                <source>description.guided_project_shop_trash</source>
+                <target>Изваждане на продукт от каталога, без да се загуби, а после връщането му или окончателното му изтриване.</target>
+            </trans-unit>
+            <trans-unit id="TvAfPjx">
+                <source>description.guided_step_shop_category_description</source>
+                <target>Няколко реда, показвани над продуктите и четени от търсачките.</target>
+            </trans-unit>
+            <trans-unit id="mreiHyk">
+                <source>description.guided_step_shop_category_empty</source>
+                <target>Празна категория не се показва в магазина: тя се появява, щом в нея има продукт.</target>
+            </trans-unit>
+            <trans-unit id="oHqBKmI">
+                <source>description.guided_step_shop_category_name</source>
+                <target>Това, което посетителят чете в менюто на магазина и в началото на страницата на категорията.</target>
+            </trans-unit>
+            <trans-unit id="NUOrSkp">
+                <source>description.guided_step_shop_category_new</source>
+                <target>Бутонът отваря празен формуляр; нищо не се запазва преди края.</target>
+            </trans-unit>
+            <trans-unit id="G0ahB0a">
+                <source>description.guided_step_shop_category_open</source>
+                <target>Списъкът с всички категории в реда, в който ги показва магазинът.</target>
+            </trans-unit>
+            <trans-unit id="xFyBYdu">
+                <source>description.guided_step_shop_category_position</source>
+                <target>Категориите се подреждат по възходяща позиция, а после по име.</target>
+            </trans-unit>
+            <trans-unit id="3Rh9fgL">
+                <source>description.guided_step_shop_category_save</source>
+                <target>Запазването връща към списъка, където новата категория чака първия си продукт.</target>
+            </trans-unit>
+            <trans-unit id="q3NKX97">
+                <source>description.guided_step_shop_category_slug</source>
+                <target>Попълва се от името и е част от публичния URL адрес: ако го смените по-късно, вече споделените линкове ще спрат да работят.</target>
+            </trans-unit>
+            <trans-unit id="cHZSXTT">
+                <source>description.guided_step_shop_downloadable_delivery</source>
+                <target>Имейл на езика, на който е направена поръчката, с линкове с ограничена валидност – а клиентският профил дава отново същите копия, никога ново.</target>
+            </trans-unit>
+            <trans-unit id="ufBWUGN">
+                <source>description.guided_step_shop_downloadable_edit</source>
+                <target>Всеки продукт може да продава файл, включително и такъв, който се изпраща и като колет.</target>
+            </trans-unit>
+            <trans-unit id="8BXVMnX">
+                <source>description.guided_step_shop_downloadable_file</source>
+                <target>Файлът се качва в полето „Файл“ на артикула; той никога не се предоставя направо от публичен URL адрес. Артикул от каталога с книги взема цената и файла си оттам.</target>
+            </trans-unit>
+            <trans-unit id="DFruAGa">
+                <source>description.guided_step_shop_downloadable_items</source>
+                <target>Файлът принадлежи на артикул, а не на продукта: два артикула могат да продават два различни файла.</target>
+            </trans-unit>
+            <trans-unit id="MFDyu4k">
+                <source>description.guided_step_shop_downloadable_open</source>
+                <target>Файлът е прикачен към артикул, затова се започва от продукта, който го съдържа.</target>
+            </trans-unit>
+            <trans-unit id="T3dWISH">
+                <source>description.guided_step_shop_downloadable_save</source>
+                <target>Запазването поставя файла извън обсега на уеб сървъра, където може да го прочете само платена поръчка.</target>
+            </trans-unit>
+            <trans-unit id="VQoP6oE">
+                <source>description.guided_step_shop_export_import</source>
+                <target>Екранът за импортиране на другия сайт приема архива такъв, какъвто е – а съседната група „Експортиране“ извлича суровата таблица, която никое импортиране не може да прочете.</target>
+            </trans-unit>
+            <trans-unit id="aPv8FXq">
+                <source>description.guided_step_shop_export_open</source>
+                <target>Експортът работи с избрани продукти, затова се започва от списъка.</target>
+            </trans-unit>
+            <trans-unit id="JD021RJ">
+                <source>description.guided_step_shop_export_run</source>
+                <target>Архив за изтегляне с продуктите, изображенията, артикулите им и файловете, заради които се купуват.</target>
+            </trans-unit>
+            <trans-unit id="XFs.It4">
+                <source>description.guided_step_shop_export_select</source>
+                <target>Полето в заглавния ред отмята цялата страница; за по-точен избор отмятайте ред по ред.</target>
+            </trans-unit>
+            <trans-unit id="XQuxpv1">
+                <source>description.guided_step_shop_gift_card_edit</source>
+                <target>Продуктът, който продава картата – току-що създаден или вече в каталога.</target>
+            </trans-unit>
+            <trans-unit id="dh1UxTh">
+                <source>description.guided_step_shop_gift_card_issued</source>
+                <target>Тук няма какво повече да се прави: картата се издава, след като поръчката бъде платена, и после се преглежда в PaymentBundle.</target>
+            </trans-unit>
+            <trans-unit id="6.CjYdD">
+                <source>description.guided_step_shop_gift_card_open</source>
+                <target>Картата за подарък се създава като всеки продукт, от същия списък.</target>
+            </trans-unit>
+            <trans-unit id="REIWTm6">
+                <source>description.guided_step_shop_gift_card_save</source>
+                <target>Сега страницата продава карта, а не колет.</target>
+            </trans-unit>
+            <trans-unit id="TttLLhF">
+                <source>description.guided_step_shop_gift_card_scratch</source>
+                <target>Скреч слоят покрива кода, докато човекът, който получава картата, не го изтърка.</target>
+            </trans-unit>
+            <trans-unit id="yfgxWWS">
+                <source>description.guided_step_shop_gift_card_text</source>
+                <target>Редът, който картата носи до сумата: пожелание, име на магазин, сезон.</target>
+            </trans-unit>
+            <trans-unit id="cWQ11sb">
+                <source>description.guided_step_shop_gift_card_value</source>
+                <target>Сумата е в артикула, до цената му: картата може да се продава по-евтино, отколкото струва.</target>
+            </trans-unit>
+            <trans-unit id="n4TpbWF">
+                <source>description.guided_step_shop_index_blocks</source>
+                <target>Доставка, предимства, приветствие: същите видове блокове като на страница от сайта.</target>
+            </trans-unit>
+            <trans-unit id="4eggnV7">
+                <source>description.guided_step_shop_index_intro</source>
+                <target>Собственото изречение на магазина, показвано над всичко останало; ако е празно, страницата взема изречението, което описва магазина в менюто.</target>
+            </trans-unit>
+            <trans-unit id="4NBCPKA">
+                <source>description.guided_step_shop_index_open</source>
+                <target>Екран за един-единствен запис, отворен направо на формуляра му: тук няма какво да се изрежда.</target>
+            </trans-unit>
+            <trans-unit id="0i8wul1">
+                <source>description.guided_step_shop_index_save</source>
+                <target>Началната страница на магазина показва изречението и блоковете веднага след запазването.</target>
+            </trans-unit>
+            <trans-unit id="M7X8rir">
+                <source>description.guided_step_shop_merchant_feed_open</source>
+                <target>Адресите на емисията се показват на екрана на началната страница на магазина.</target>
+            </trans-unit>
+            <trans-unit id="4iQmh5b">
+                <source>description.guided_step_shop_merchant_feed_paste</source>
+                <target>В Merchant Center: по един източник на продукти с планирано извличане за всеки адрес, с неговия език – докато магазинът е в тестов режим, емисията не се предоставя. Всеки артикул излиза с всички изображения на продукта си, с висока резолюция, когато са качени достатъчно големи, като първото трябва да е поне 500 x 500 пиксела.</target>
+            </trans-unit>
+            <trans-unit id="NnPK4u.">
+                <source>description.guided_step_shop_merchant_feed_urls</source>
+                <target>По един адрес за всеки език, на който са написани продукти, всеки с продуктите на своя език – нищо не се показва, докато адресът на сайта не е конфигуриран.</target>
+            </trans-unit>
+            <trans-unit id="inThwdu">
+                <source>description.guided_step_shop_product_age</source>
+                <target>Възраст, записана като интервал от цифри, „3-8“ или „15-“ за 15 и повече години: страницата извлича от нея предупреждението си, а търсачките – публиката. От 18 години нагоре продуктът изисква проверка на възрастта с go.cam, щом ключовете ѝ бъдат въведени.</target>
+            </trans-unit>
+            <trans-unit id="U6WlC77">
+                <source>description.guided_step_shop_product_available_at</source>
+                <target>Датата, която магазинът обявява. Дотогава страницата му показва само заглавието и този ден, без текстове и изображения, и остава извън търсачките; прегледът ви показва цялата страница.</target>
+            </trans-unit>
+            <trans-unit id="ydurPgw">
+                <source>description.guided_step_shop_product_brand</source>
+                <target>По избор: марката или издателството, което търсачките показват до продукта.</target>
+            </trans-unit>
+            <trans-unit id="j00fYqU">
+                <source>description.guided_step_shop_product_categories</source>
+                <target>Продуктът може да принадлежи към няколко категории и се показва във всяка от тях.</target>
+            </trans-unit>
+            <trans-unit id="rBwASX8">
+                <source>description.guided_step_shop_product_description</source>
+                <target>Текстът на страницата, под заглавието: той е задължителен и именно него четат търсачките.</target>
+            </trans-unit>
+            <trans-unit id="hvGjmhN">
+                <source>description.guided_step_shop_product_hidden</source>
+                <target>Скритият продукт остава видим тук и никъде другаде.</target>
+            </trans-unit>
+            <trans-unit id="vJ_8wza">
+                <source>description.guided_step_shop_product_item_add</source>
+                <target>Продукт без артикул няма цена и не може да влезе в количката.</target>
+            </trans-unit>
+            <trans-unit id="ZPjQILJ">
+                <source>description.guided_step_shop_product_items</source>
+                <target>Продуктът казва какво е; артикулите му казват какво се купува, на каква цена и в какво състояние. Разходите за доставка се изчисляват по теглото на всеки артикул: артикул с тегло нула се изпраща безплатно.</target>
+            </trans-unit>
+            <trans-unit id="7J2LAac">
+                <source>description.guided_step_shop_product_language</source>
+                <target>По избор: езикът, на който е написан продуктът; празно – езикът на сайта. Той определя в коя езикова емисия на Google Merchant Center попада продуктът.</target>
+            </trans-unit>
+            <trans-unit id=".QC10dg">
+                <source>description.guided_step_shop_product_medias</source>
+                <target>Изображенията на страницата, първото от които служи за миниатюра в каталога.</target>
+            </trans-unit>
+            <trans-unit id="rAyhDoU">
+                <source>description.guided_step_shop_product_new</source>
+                <target>Един-единствен формуляр за страницата, медийните ѝ файлове, цените и блоковете около тях.</target>
+            </trans-unit>
+            <trans-unit id="s3JavaW">
+                <source>description.guided_step_shop_product_open</source>
+                <target>Каталогът такъв, какъвто го чете магазинът, без продуктите в кошчето.</target>
+            </trans-unit>
+            <trans-unit id="pZNb0_8">
+                <source>description.guided_step_shop_product_price</source>
+                <target>Цената във валутата на магазина, ставката на ДДС, теглото, което определя цената на колета, и зачеркнатата цена, но само ако наистина е прилагана през последните тридесет дни. Артикул от каталога с книги взема цената и файла си оттам.</target>
+            </trans-unit>
+            <trans-unit id="nYg2UQS">
+                <source>description.guided_step_shop_product_related_products</source>
+                <target>По избор: продуктите, предлагани заедно с този, избрани ръчно, докато продажбите не започнат сами да ги подсказват.</target>
+            </trans-unit>
+            <trans-unit id=".f2bl.0">
+                <source>description.guided_step_shop_product_report</source>
+                <target>Посетителите могат да сигнализират за проблем на страницата на продукта, ако сигналите са разрешени. При общата настройка продуктът следва „Настройки на сигналите“, които за продуктите са изключени, докато не ги включите.</target>
+            </trans-unit>
+            <trans-unit id="rBwfZj2">
+                <source>description.guided_step_shop_product_save</source>
+                <target>Страницата е онлайн веднага след запазването, ако не е скрита.</target>
+            </trans-unit>
+            <trans-unit id="S_Dijee">
+                <source>description.guided_step_shop_product_social</source>
+                <target>Колоната „Социални мрежи“ показва за всеки продукт дали е запазен за чернова на публикация или на коя дата е публикуван.</target>
+            </trans-unit>
+            <trans-unit id="TL1nzmE">
+                <source>description.guided_step_shop_product_title</source>
+                <target>Първото, което посетителят чете и от което се съставя адресът.</target>
+            </trans-unit>
+            <trans-unit id="uwottfS">
+                <source>description.guided_step_shop_template_create_product</source>
+                <target>Нов продукт, копиран от шаблона с текстовете, артикулите и преводите им.</target>
+            </trans-unit>
+            <trans-unit id="XLUKR4d">
+                <source>description.guided_step_shop_template_create_template</source>
+                <target>Продуктът остава такъв, какъвто е: шаблон става негово копие, скрито и никога непоказвано на сайта.</target>
+            </trans-unit>
+            <trans-unit id="jtzc1P2">
+                <source>description.guided_step_shop_template_hidden</source>
+                <target>Създаденият продукт е скрит: задайте името и цените му, след което го публикувайте.</target>
+            </trans-unit>
+            <trans-unit id="0YJ3gDM">
+                <source>description.guided_step_shop_template_open</source>
+                <target>Шаблонът се създава от съществуващ продукт, никога от празен формуляр.</target>
+            </trans-unit>
+            <trans-unit id="IwyRZoZ">
+                <source>description.guided_step_shop_template_save</source>
+                <target>Шаблонът се отваря веднага след създаването си: запазете го и ще се озовете в списъка с шаблони.</target>
+            </trans-unit>
+            <trans-unit id="aYdC96C">
+                <source>description.guided_step_shop_template_templates</source>
+                <target>Шаблоните имат собствен списък. Същият бутон, който в каталога е „Шаблони“, тук показва „Продукти“, за да ви върне обратно.</target>
+            </trans-unit>
+            <trans-unit id="2_nEywQ">
+                <source>description.guided_step_shop_test_mode_banner</source>
+                <target>Лента на всяка страница на магазина, която съобщава, че той още се подготвя, а търсачките се държат настрана до края – плащанията имат собствен тестов режим и двата са отделни.</target>
+            </trans-unit>
+            <trans-unit id="gMRdMfy">
+                <source>description.guided_step_shop_test_mode_disable</source>
+                <target>Същият бутон в деня, когато каталогът е готов да бъде видян такъв, какъвто е: магазинът отново става достъпен за търсачките.</target>
+            </trans-unit>
+            <trans-unit id="JvkgUAk">
+                <source>description.guided_step_shop_test_mode_enable</source>
+                <target>Едно щракване, без потвърждение: магазинът е в тестов режим още при следващото зареждане на страница.</target>
+            </trans-unit>
+            <trans-unit id="C3SshWm">
+                <source>description.guided_step_shop_test_mode_open</source>
+                <target>Бързото действие е сред останалите, над секциите.</target>
+            </trans-unit>
+            <trans-unit id="5ftpjF_">
+                <source>description.guided_step_shop_translate_action</source>
+                <target>Бутонът отваря страницата направо на първия език за превод. Появява се само ако сайтът има повече от един език.</target>
+            </trans-unit>
+            <trans-unit id="TuGVnPb">
+                <source>description.guided_step_shop_translate_categories</source>
+                <target>Категориите се превеждат със същия бутон от собствения си екран: името и описанието; приветственото изречение на страницата на магазина се превежда от собствения си екран, чрез езиковите раздели.</target>
+            </trans-unit>
+            <trans-unit id="Ufjm5Cj">
+                <source>description.guided_step_shop_translate_description</source>
+                <target>Същият редактор като на екрана за писане: абзаците и линковете се запазват.</target>
+            </trans-unit>
+            <trans-unit id="U.6BPK7">
+                <source>description.guided_step_shop_translate_gift_card_text</source>
+                <target>Изречението, отпечатано върху картата за подарък, когато продуктът продава такава: при обикновен продукт е празно и няма какво да се превежда.</target>
+            </trans-unit>
+            <trans-unit id="m99s1WP">
+                <source>description.guided_step_shop_translate_items</source>
+                <target>Когато продуктът има варианти, всеки има собствено заглавие и описание под полетата на страницата: при продукт без варианти не се показва нито един.</target>
+            </trans-unit>
+            <trans-unit id="aaEQErZ">
+                <source>description.guided_step_shop_translate_open</source>
+                <target>Каталогът такъв, какъвто го чете магазинът, без продуктите в кошчето.</target>
+            </trans-unit>
+            <trans-unit id="PKr0.Yx">
+                <source>description.guided_step_shop_translate_save</source>
+                <target>Преводът е онлайн веднага след запазването, на адреса на този език.</target>
+            </trans-unit>
+            <trans-unit id="jvGtokx">
+                <source>description.guided_step_shop_translate_tabs</source>
+                <target>Разделите превключват между езиците, като първият е този, на който е написана страницата.</target>
+            </trans-unit>
+            <trans-unit id="eYMlYQ0">
+                <source>description.guided_step_shop_translate_title</source>
+                <target>Заглавието в квадратни скоби е това на езика, на който е писано: то остава, докато не въведете нищо.</target>
+            </trans-unit>
+            <trans-unit id="9inURXg">
+                <source>description.guided_step_shop_trash_delete</source>
+                <target>Тук „Преместване в кошчето“ изважда продукта от магазина, без да се губи нищо; отметнете няколко продукта, за да ги преместите заедно.</target>
+            </trans-unit>
+            <trans-unit id="H1.2khY">
+                <source>description.guided_step_shop_trash_delete_permanently</source>
+                <target>Единственото действие, което унищожава нещо: продуктът, изображенията и файловете му изчезват и никоя поръчка вече не ги показва. Отметнете няколко продукта, за да изпразните кошчето наведнъж.</target>
+            </trans-unit>
+            <trans-unit id="qsvJO9b">
+                <source>description.guided_step_shop_trash_hidden</source>
+                <target>Вече продаван продукт е по-добре да остане в кошчето, отколкото да бъде изтрит: поръчките, в които участва, продължават да четат страницата му.</target>
+            </trans-unit>
+            <trans-unit id="8IkkMgb">
+                <source>description.guided_step_shop_trash_open</source>
+                <target>До кошчето се стига от списъка на каталога, както и до действието, което го пълни.</target>
+            </trans-unit>
+            <trans-unit id="YFUVmZB">
+                <source>description.guided_step_shop_trash_open_bin</source>
+                <target>Същият бутон показва кошчето от каталога, а вътре в него се нарича „Продукти“, за да ви върне обратно.</target>
+            </trans-unit>
+            <trans-unit id="QE39moN">
+                <source>description.guided_step_shop_trash_restore</source>
+                <target>Продуктът се връща в каталога с изображенията, артикулите и блоковете си, скрит от магазина.</target>
+            </trans-unit>
+            <trans-unit id="GSsAj1F">
+                <source>description.items_oversold</source>
+                <target>Артикули, платени над наличността: %count% (%items%). Две плащания са пристигнали едновременно. Клиентите са платили: заредете нова наличност или възстановете сумите, след което увеличете лимита на артикула.</target>
+            </trans-unit>
+            <trans-unit id="ZFRC0kd">
+                <source>flash.product_created_from_template</source>
+                <target>Продуктът е създаден от шаблона. Той остава скрит, докато не го публикувате.</target>
+            </trans-unit>
+            <trans-unit id="O4ItfqQ">
+                <source>flash.product_deleted_permanently</source>
+                <target>Продуктът е изтрит окончателно заедно с изображенията и файловете си.</target>
+            </trans-unit>
+            <trans-unit id="JDH5ZtI">
+                <source>flash.product_duplicated</source>
+                <target>Продуктът е дублиран: копието е чернова, която да публикувате, когато е готова.</target>
+            </trans-unit>
+            <trans-unit id="sX6Y83S">
+                <source>flash.product_restored</source>
+                <target>Продуктът е възстановен: връща се като чернова.</target>
+            </trans-unit>
+            <trans-unit id="4q5Xdl5">
+                <source>flash.shop_test_mode_disabled</source>
+                <target>Магазинът вече не е в тестов режим: лентата изчезна от страниците му.</target>
+            </trans-unit>
+            <trans-unit id="KUXhXBZ">
+                <source>flash.shop_test_mode_enabled</source>
+                <target>Магазинът е в тестов режим: всяка страница предупреждава посетителя, че нищо не се продава наистина.</target>
+            </trans-unit>
+            <trans-unit id="3cn7PB1">
+                <source>flash.template_created</source>
+                <target>Шаблонът е създаден. Той остава скрит и се показва само в списъка с шаблони.</target>
+            </trans-unit>
+            <trans-unit id="icfsMlU">
+                <source>label.add</source>
+                <target>Добавяне</target>
+            </trans-unit>
+            <trans-unit id="4jca4DY">
+                <source>label.added</source>
+                <target>добавено!</target>
+            </trans-unit>
+            <trans-unit id="dnzVgba">
+                <source>label.age</source>
+                <target>Възраст</target>
+            </trans-unit>
+            <trans-unit id="z7fVVbq">
+                <source>label.age_help</source>
+                <target>Възрастта, за която е предназначен продуктът, само с цифри: „3-8“ или „15-“ за 15 и повече години. Публикува се в структурираните данни, където търсачките я четат като две възрасти. От 18 години нагоре покупката и изтеглянето изискват проверка на възрастта с go.cam.</target>
+            </trans-unit>
+            <trans-unit id="DV7pCcB">
+                <source>label.age_verification_required</source>
+                <target>Този артикул е само за пълнолетни: възрастта ви ще бъде проверена анонимно преди плащането.</target>
+            </trans-unit>
+            <trans-unit id="Ie8AVhj">
+                <source>label.age_verification_required_title</source>
+                <target>Проверка на възрастта</target>
+            </trans-unit>
+            <trans-unit id="5bnbli8">
+                <source>label.all_our_items</source>
+                <target>Всички наши артикули</target>
+            </trans-unit>
+            <trans-unit id="nxr_6H5">
+                <source>label.alt</source>
+                <target>Алтернативен текст</target>
+            </trans-unit>
+            <trans-unit id="UeTGqSs">
+                <source>label.available_at</source>
+                <target>В наличност от</target>
+            </trans-unit>
+            <trans-unit id="XrZvAsk">
+                <source>label.back_in_stock_buy</source>
+                <target>Преглед на артикула</target>
+            </trans-unit>
+            <trans-unit id="WxB5Tgi">
+                <source>label.back_in_stock_hurry</source>
+                <target>Наличността е ограничена и може би не само вие чакате този артикул.</target>
+            </trans-unit>
+            <trans-unit id="DIPbXuM">
+                <source>label.back_in_stock_intro</source>
+                <target>Добра новина: артикулът %item% отново е в наличност.</target>
+            </trans-unit>
+            <trans-unit id="TLMbvEy">
+                <source>label.back_in_stock_subject</source>
+                <target>Артикулът, който очаквахте, отново е в наличност</target>
+            </trans-unit>
+            <trans-unit id="lkLY3G1">
+                <source>label.back_in_stock_unsubscribe</source>
+                <target>Получавате това съобщение, защото поискахте да бъдете уведомени. За да спрете известията: %url%</target>
+            </trans-unit>
+            <trans-unit id="TljQEOV">
+                <source>label.block_all_categories</source>
+                <target>Всички категории</target>
+            </trans-unit>
+            <trans-unit id="T1dbw2.">
+                <source>label.block_button_type</source>
+                <target>Стил на бутона</target>
+            </trans-unit>
+            <trans-unit id="8T9Q76Z">
+                <source>label.block_categories</source>
+                <target>Категории продукти</target>
+            </trans-unit>
+            <trans-unit id="g7.CWul">
+                <source>label.block_categories_description</source>
+                <target>Линковете към категориите на магазина</target>
+            </trans-unit>
+            <trans-unit id="xzaPeIL">
+                <source>label.block_category</source>
+                <target>Категория</target>
+            </trans-unit>
+            <trans-unit id="jBqMGEW">
+                <source>label.block_current_product</source>
+                <target>Продуктът от страницата</target>
+            </trans-unit>
+            <trans-unit id="M1RweXW">
+                <source>label.block_display_more</source>
+                <target>Показване на линка към магазина</target>
+            </trans-unit>
+            <trans-unit id="cP2CsoT">
+                <source>label.block_gift_cards</source>
+                <target>Карти за подарък</target>
+            </trans-unit>
+            <trans-unit id="mjalnkx">
+                <source>label.block_gift_cards_description</source>
+                <target>Картите за подарък на магазина: по едно изображение за карта, а под всяко – сумите, за които се купува.</target>
+            </trans-unit>
+            <trans-unit id="AvLaFXa">
+                <source>label.block_max_categories</source>
+                <target>Брой категории (празно = всички)</target>
+            </trans-unit>
+            <trans-unit id="wgQu.La">
+                <source>label.block_max_gift_cards</source>
+                <target>Максимален брой карти</target>
+            </trans-unit>
+            <trans-unit id="FFJPcCX">
+                <source>label.block_max_products</source>
+                <target>Брой продукти (празно = всички)</target>
+            </trans-unit>
+            <trans-unit id="U5gqEF2">
+                <source>label.block_product</source>
+                <target>Продукт</target>
+            </trans-unit>
+            <trans-unit id="ZtuPw0_">
+                <source>label.block_product_button</source>
+                <target>Бутон за продукт</target>
+            </trans-unit>
+            <trans-unit id="buEhDpE">
+                <source>label.block_product_button_description</source>
+                <target>Бутон, чиито етикет и линк следват продукта</target>
+            </trans-unit>
+            <trans-unit id="3LW4Kah">
+                <source>label.block_product_card</source>
+                <target>Карта на продукт</target>
+            </trans-unit>
+            <trans-unit id="1m83wTE">
+                <source>label.block_product_card_description</source>
+                <target>Един продукт, показан като карта с линк към страницата му</target>
+            </trans-unit>
+            <trans-unit id=".ZS668G">
+                <source>label.block_product_items</source>
+                <target>Артикули за продажба</target>
+            </trans-unit>
+            <trans-unit id="qF0bkue">
+                <source>label.block_product_items_description</source>
+                <target>Таблицата за покупка на продукт, поставена където пожелаете на страницата му</target>
+            </trans-unit>
+            <trans-unit id="M2HJM9A">
+                <source>label.block_product_placeholder</source>
+                <target>Изберете продукт</target>
+            </trans-unit>
+            <trans-unit id="wvDp88C">
+                <source>label.block_product_slider</source>
+                <target>Слайдшоу на продукт</target>
+            </trans-unit>
+            <trans-unit id="KP8ygtO">
+                <source>label.block_product_slider_description</source>
+                <target>Медийните файлове на продукт в слайдшоу</target>
+            </trans-unit>
+            <trans-unit id="MIGNXDd">
+                <source>label.block_products</source>
+                <target>Продукти</target>
+            </trans-unit>
+            <trans-unit id="R6y5MiJ">
+                <source>label.block_products_description</source>
+                <target>Решетка с продуктите на магазина, ограничена или не до една категория</target>
+            </trans-unit>
+            <trans-unit id="LUKicrM">
+                <source>label.block_random</source>
+                <target>Случаен избор</target>
+            </trans-unit>
+            <trans-unit id="4NOZSN2">
+                <source>label.block_recommendations</source>
+                <target>Препоръки</target>
+            </trans-unit>
+            <trans-unit id="FktY3PT">
+                <source>label.block_recommendations_description</source>
+                <target>Продуктите, купувани заедно с този, според изчислените съвпадения</target>
+            </trans-unit>
+            <trans-unit id="GIo47B4">
+                <source>label.block_search</source>
+                <target>Търсене на продукти</target>
+            </trans-unit>
+            <trans-unit id="lxoEvbJ">
+                <source>label.block_search_description</source>
+                <target>Моменталното търсене в магазина, ограничено или не до една категория</target>
+            </trans-unit>
+            <trans-unit id="SN2n7ci">
+                <source>label.block_slide_duration</source>
+                <target>Време между слайдовете (ms, 0 = ръчно)</target>
+            </trans-unit>
+            <trans-unit id="t9d9.Qz">
+                <source>label.block_title</source>
+                <target>Заглавие (по избор)</target>
+            </trans-unit>
+            <trans-unit id="OncQEBy">
+                <source>label.blocks</source>
+                <target>Блокове</target>
+            </trans-unit>
+            <trans-unit id="Ee8zzIz">
+                <source>label.brand</source>
+                <target>Марка</target>
+            </trans-unit>
+            <trans-unit id="8jIsWJl">
+                <source>label.brand_help</source>
+                <target>Производителят на продукта, публикуван в структурираните данни. Оставете празно за продукт, който изработвате сами: вместо него се публикува името на магазина.</target>
+            </trans-unit>
+            <trans-unit id="eCcX0_G">
+                <source>label.breadcrumb</source>
+                <target>Навигационна пътека</target>
+            </trans-unit>
+            <trans-unit id="7qqvm2o">
+                <source>label.categories</source>
+                <target>Категории</target>
+            </trans-unit>
+            <trans-unit id="xS4pB3k">
+                <source>label.category</source>
+                <target>Категория</target>
+            </trans-unit>
+            <trans-unit id="pVZ2WV6">
+                <source>label.category_shop</source>
+                <target>Магазин</target>
+            </trans-unit>
+            <trans-unit id="YdNIBMP">
+                <source>label.coming_soon</source>
+                <target>Очаквайте скоро</target>
+            </trans-unit>
+            <trans-unit id="eyjXZ2b">
+                <source>label.copy_suffix</source>
+                <target>(копие)</target>
+            </trans-unit>
+            <trans-unit id="emPIlPf">
+                <source>label.creation</source>
+                <target>Създаване</target>
+            </trans-unit>
+            <trans-unit id="N05sbUe">
+                <source>label.danger</source>
+                <target>Опасност</target>
+            </trans-unit>
+            <trans-unit id="Zb4xuOb">
+                <source>label.description</source>
+                <target>Описание</target>
+            </trans-unit>
+            <trans-unit id="1wB4t69">
+                <source>label.digital</source>
+                <target>Дигитален</target>
+            </trans-unit>
+            <trans-unit id="SEjSKCY">
+                <source>label.discount</source>
+                <target>-%discount%%</target>
+            </trans-unit>
+            <trans-unit id="tLGn0en">
+                <source>label.download</source>
+                <target>Изтегляне</target>
+            </trans-unit>
+            <trans-unit id="_Z0psnt">
+                <source>label.download_information</source>
+                <target>Информация за изтегляне</target>
+            </trans-unit>
+            <trans-unit id="geEr8ry">
+                <source>label.download_link_expired</source>
+                <target>Линкът за изтегляне е изтекъл</target>
+            </trans-unit>
+            <trans-unit id="J2sBc_e">
+                <source>label.export</source>
+                <target>Експортиране</target>
+            </trans-unit>
+            <trans-unit id="LHpZe.c">
+                <source>label.fieldset_this_language</source>
+                <target>На този език (%language%)</target>
+            </trans-unit>
+            <trans-unit id="p8XUdUk">
+                <source>label.fieldset_this_language_help</source>
+                <target>Тези текстове са само за този език. Останалите полета – цена, наличност, слъг, номера – са еднакви навсякъде и се променят на екрана на езика, на който е писано.</target>
+            </trans-unit>
+            <trans-unit id="DmcAvc0">
+                <source>label.file</source>
+                <target>Файл</target>
+            </trans-unit>
+            <trans-unit id="1J381v2">
+                <source>label.filter</source>
+                <target>Филтриране</target>
+            </trans-unit>
+            <trans-unit id="ap5KV_I">
+                <source>label.filter_all</source>
+                <target>Всички</target>
+            </trans-unit>
+            <trans-unit id="jOstOiY">
+                <source>label.filter_format</source>
+                <target>Формат</target>
+            </trans-unit>
+            <trans-unit id="ufhAi57">
+                <source>label.filter_price</source>
+                <target>Цена</target>
+            </trans-unit>
+            <trans-unit id="fwFmRBN">
+                <source>label.filter_price_from</source>
+                <target>%price% и повече</target>
+            </trans-unit>
+            <trans-unit id="KARfNTn">
+                <source>label.filter_reset</source>
+                <target>Показване на всичко</target>
+            </trans-unit>
+            <trans-unit id="NZdbUrp">
+                <source>label.filter_stock</source>
+                <target>Наличност</target>
+            </trans-unit>
+            <trans-unit id="5fKBYyp">
+                <source>label.filter_stock_available</source>
+                <target>Само в наличност</target>
+            </trans-unit>
+            <trans-unit id="LZ7Ha2O">
+                <source>label.free</source>
+                <target>Безплатно</target>
+            </trans-unit>
+            <trans-unit id="7YaoZJJ">
+                <source>label.from_price</source>
+                <target>От</target>
+            </trans-unit>
+            <trans-unit id="r5welbx">
+                <source>label.gift_card_design</source>
+                <target>Карта за подарък</target>
+            </trans-unit>
+            <trans-unit id="EDgPVIX">
+                <source>label.gift_card_design_help</source>
+                <target>Какво се отпечатва върху картата, продавана с този продукт: първото му изображение служи за визия, а всеки от артикулите му носи сума. Оставете без промяна при обикновен продукт.</target>
+            </trans-unit>
+            <trans-unit id="EiewWBg">
+                <source>label.gift_card_scratch</source>
+                <target>Скреч поле</target>
+            </trans-unit>
+            <trans-unit id="M0JOyeu">
+                <source>label.gift_card_scratch_help</source>
+                <target>Кодът е скрит под скреч поле на гърба и се иска от сървъра едва след изтъркването му. Ако махнете отметката, кодът се отпечатва направо върху картата и се вижда дори от робот, който разгръща линка в чат приложение.</target>
+            </trans-unit>
+            <trans-unit id="tP8Gg41">
+                <source>label.gift_card_text</source>
+                <target>Текст на лицето</target>
+            </trans-unit>
+            <trans-unit id="z7IoaXV">
+                <source>label.gift_card_text_help</source>
+                <target>Няколко думи, отпечатани върху картата до логото и сумата – „Ваучер за подарък“, „Честит рожден ден“…</target>
+            </trans-unit>
+            <trans-unit id="aqFhRmn">
+                <source>label.gift_card_value</source>
+                <target>Стойност на картата за подарък</target>
+            </trans-unit>
+            <trans-unit id="xC2sMYE">
+                <source>label.gift_card_value_help</source>
+                <target>Оставете празно, освен ако този артикул е карта за подарък: тогава картата се създава при плащането на поръчката, със собствен код. Оставете ДДС на 0 – ваучер за многократни цели се облага при използването, а не при продажбата</target>
+            </trans-unit>
+            <trans-unit id="ZW.3SN3">
+                <source>label.gtin</source>
+                <target>Баркод (EAN, ISBN)</target>
+            </trans-unit>
+            <trans-unit id="yvlKrPv">
+                <source>label.gtin_help</source>
+                <target>От 8 до 14 цифри на баркода на продукта. За книга – нейният ISBN-13. Оставете празно, ако продуктът няма баркод.</target>
+            </trans-unit>
+            <trans-unit id="bVtG53a">
+                <source>label.guided_project_shop_category</source>
+                <target>Създаване на категория</target>
+            </trans-unit>
+            <trans-unit id="d8GTKJp">
+                <source>label.guided_project_shop_downloadable</source>
+                <target>Продажба на файл</target>
+            </trans-unit>
+            <trans-unit id="bpfsgpt">
+                <source>label.guided_project_shop_export</source>
+                <target>Пренасяне на каталог</target>
+            </trans-unit>
+            <trans-unit id="P8YzNaU">
+                <source>label.guided_project_shop_gift_card</source>
+                <target>Продажба на карта за подарък</target>
+            </trans-unit>
+            <trans-unit id="gZ3jzsI">
+                <source>label.guided_project_shop_index</source>
+                <target>Настройване на страницата на магазина</target>
+            </trans-unit>
+            <trans-unit id="rBSB7eg">
+                <source>label.guided_project_shop_merchant_feed</source>
+                <target>Публикуване в Google Shopping</target>
+            </trans-unit>
+            <trans-unit id="2sYUII0">
+                <source>label.guided_project_shop_product</source>
+                <target>Създаване на продукт</target>
+            </trans-unit>
+            <trans-unit id="2GVEjXl">
+                <source>label.guided_project_shop_template</source>
+                <target>Създаване на продукти от шаблон</target>
+            </trans-unit>
+            <trans-unit id="WhDofZ9">
+                <source>label.guided_project_shop_test_mode</source>
+                <target>Репетиция на магазина</target>
+            </trans-unit>
+            <trans-unit id="zdcDI0T">
+                <source>label.guided_project_shop_translate</source>
+                <target>Превеждане на продукт</target>
+            </trans-unit>
+            <trans-unit id="f2dRMLi">
+                <source>label.guided_project_shop_trash</source>
+                <target>Преместване на продукт в кошчето</target>
+            </trans-unit>
+            <trans-unit id="d71lE0c">
+                <source>label.guided_step_shop_category_description</source>
+                <target>Представяне на категорията</target>
+            </trans-unit>
+            <trans-unit id="aWe3xga">
+                <source>label.guided_step_shop_category_empty</source>
+                <target>Засега остава невидима</target>
+            </trans-unit>
+            <trans-unit id="e.hxEVI">
+                <source>label.guided_step_shop_category_name</source>
+                <target>Задаване на име</target>
+            </trans-unit>
+            <trans-unit id="oKer7Gx">
+                <source>label.guided_step_shop_category_new</source>
+                <target>Добавяне на категория</target>
+            </trans-unit>
+            <trans-unit id="OxpTZ9Q">
+                <source>label.guided_step_shop_category_open</source>
+                <target>Отваряне на категориите</target>
+            </trans-unit>
+            <trans-unit id="AOTLOTi">
+                <source>label.guided_step_shop_category_position</source>
+                <target>Избор на мястото ѝ</target>
+            </trans-unit>
+            <trans-unit id="thmhdk.">
+                <source>label.guided_step_shop_category_save</source>
+                <target>Запазване</target>
+            </trans-unit>
+            <trans-unit id="afo3Ksr">
+                <source>label.guided_step_shop_category_slug</source>
+                <target>Проверка на адреса</target>
+            </trans-unit>
+            <trans-unit id="7TUdmbB">
+                <source>label.guided_step_shop_downloadable_delivery</source>
+                <target>Какво получава купувачът</target>
+            </trans-unit>
+            <trans-unit id="4sbtZMI">
+                <source>label.guided_step_shop_downloadable_edit</source>
+                <target>Редактиране на продукта</target>
+            </trans-unit>
+            <trans-unit id="P7H0iG3">
+                <source>label.guided_step_shop_downloadable_file</source>
+                <target>Прикачване на файла</target>
+            </trans-unit>
+            <trans-unit id="gLtawPH">
+                <source>label.guided_step_shop_downloadable_items</source>
+                <target>Надолу към артикулите</target>
+            </trans-unit>
+            <trans-unit id="yvQD0p3">
+                <source>label.guided_step_shop_downloadable_open</source>
+                <target>Отваряне на продуктите</target>
+            </trans-unit>
+            <trans-unit id="S9Cx7Hm">
+                <source>label.guided_step_shop_downloadable_save</source>
+                <target>Запазване</target>
+            </trans-unit>
+            <trans-unit id="pMdzJwT">
+                <source>label.guided_step_shop_export_import</source>
+                <target>Импортиране на другия сайт</target>
+            </trans-unit>
+            <trans-unit id="mhHJ4B3">
+                <source>label.guided_step_shop_export_open</source>
+                <target>Отваряне на продуктите</target>
+            </trans-unit>
+            <trans-unit id="rCJY.BL">
+                <source>label.guided_step_shop_export_run</source>
+                <target>Експортиране на избраното</target>
+            </trans-unit>
+            <trans-unit id="XTyOQIo">
+                <source>label.guided_step_shop_export_select</source>
+                <target>Отмятане на избраното за пренасяне</target>
+            </trans-unit>
+            <trans-unit id="kkwVB_a">
+                <source>label.guided_step_shop_gift_card_edit</source>
+                <target>Редактиране на продукта</target>
+            </trans-unit>
+            <trans-unit id="ztA9Kf_">
+                <source>label.guided_step_shop_gift_card_issued</source>
+                <target>Кодът се създава при продажбата</target>
+            </trans-unit>
+            <trans-unit id="54Y3h4V">
+                <source>label.guided_step_shop_gift_card_open</source>
+                <target>Отваряне на продуктите</target>
+            </trans-unit>
+            <trans-unit id="p8YtOBM">
+                <source>label.guided_step_shop_gift_card_save</source>
+                <target>Запазване</target>
+            </trans-unit>
+            <trans-unit id="sDysCA4">
+                <source>label.guided_step_shop_gift_card_scratch</source>
+                <target>Скриване на кода</target>
+            </trans-unit>
+            <trans-unit id="uPmDrcm">
+                <source>label.guided_step_shop_gift_card_text</source>
+                <target>Писане на отпечатания текст</target>
+            </trans-unit>
+            <trans-unit id="AlQ0guP">
+                <source>label.guided_step_shop_gift_card_value</source>
+                <target>Задаване на стойността ѝ</target>
+            </trans-unit>
+            <trans-unit id="_v.Xu6a">
+                <source>label.guided_step_shop_index_blocks</source>
+                <target>Съставяне на частта над списъка</target>
+            </trans-unit>
+            <trans-unit id="OLl8Za1">
+                <source>label.guided_step_shop_index_intro</source>
+                <target>Писане на приветственото изречение</target>
+            </trans-unit>
+            <trans-unit id="75vppuM">
+                <source>label.guided_step_shop_index_open</source>
+                <target>Отваряне на страницата на магазина</target>
+            </trans-unit>
+            <trans-unit id="Rt97UtT">
+                <source>label.guided_step_shop_index_save</source>
+                <target>Запазване</target>
+            </trans-unit>
+            <trans-unit id="ltMnaKm">
+                <source>label.guided_step_shop_merchant_feed_open</source>
+                <target>Отваряне на страницата на магазина</target>
+            </trans-unit>
+            <trans-unit id="2lSNS9P">
+                <source>label.guided_step_shop_merchant_feed_paste</source>
+                <target>Подаване към Merchant Center</target>
+            </trans-unit>
+            <trans-unit id="u9YjcFD">
+                <source>label.guided_step_shop_merchant_feed_urls</source>
+                <target>Записване на адресите</target>
+            </trans-unit>
+            <trans-unit id="ou2A4o9">
+                <source>label.guided_step_shop_product_age</source>
+                <target>Посочване за кого е предназначен</target>
+            </trans-unit>
+            <trans-unit id="YGYOF33">
+                <source>label.guided_step_shop_product_available_at</source>
+                <target>Посочване откога е наличен</target>
+            </trans-unit>
+            <trans-unit id="D2tTqXZ">
+                <source>label.guided_step_shop_product_brand</source>
+                <target>Посочване на марката</target>
+            </trans-unit>
+            <trans-unit id="yLR4.BL">
+                <source>label.guided_step_shop_product_categories</source>
+                <target>Подреждане в категория</target>
+            </trans-unit>
+            <trans-unit id="utAk51k">
+                <source>label.guided_step_shop_product_description</source>
+                <target>Описание на продукта</target>
+            </trans-unit>
+            <trans-unit id=".Yx97JL">
+                <source>label.guided_step_shop_product_hidden</source>
+                <target>Показване на продукта</target>
+            </trans-unit>
+            <trans-unit id="LiJ8rGX">
+                <source>label.guided_step_shop_product_item_add</source>
+                <target>Добавяне на първия артикул</target>
+            </trans-unit>
+            <trans-unit id="uyINRLX">
+                <source>label.guided_step_shop_product_items</source>
+                <target>Надолу към артикулите</target>
+            </trans-unit>
+            <trans-unit id="hYGUKMW">
+                <source>label.guided_step_shop_product_language</source>
+                <target>Посочване на езика</target>
+            </trans-unit>
+            <trans-unit id="KkZxe54">
+                <source>label.guided_step_shop_product_medias</source>
+                <target>Добавяне на изображенията</target>
+            </trans-unit>
+            <trans-unit id="TmM1lIv">
+                <source>label.guided_step_shop_product_new</source>
+                <target>Добавяне на продукт</target>
+            </trans-unit>
+            <trans-unit id="zV2NlP6">
+                <source>label.guided_step_shop_product_open</source>
+                <target>Отваряне на продуктите</target>
+            </trans-unit>
+            <trans-unit id="vXhca05">
+                <source>label.guided_step_shop_product_price</source>
+                <target>Въвеждане на цената</target>
+            </trans-unit>
+            <trans-unit id="Xu75FUa">
+                <source>label.guided_step_shop_product_related_products</source>
+                <target>Свързване с други продукти</target>
+            </trans-unit>
+            <trans-unit id="hoMM4Xh">
+                <source>label.guided_step_shop_product_report</source>
+                <target>Включване или изключване на сигналите</target>
+            </trans-unit>
+            <trans-unit id="7ozDsTN">
+                <source>label.guided_step_shop_product_save</source>
+                <target>Запазване</target>
+            </trans-unit>
+            <trans-unit id="Q4vQ_4v">
+                <source>label.guided_step_shop_product_social</source>
+                <target>Проследяване на публикациите</target>
+            </trans-unit>
+            <trans-unit id="XvTng1B">
+                <source>label.guided_step_shop_product_title</source>
+                <target>Задаване на заглавие</target>
+            </trans-unit>
+            <trans-unit id="OTGhWr8">
+                <source>label.guided_step_shop_template_create_product</source>
+                <target>Създаване на продукт</target>
+            </trans-unit>
+            <trans-unit id="8Fnm3x5">
+                <source>label.guided_step_shop_template_create_template</source>
+                <target>Създаване на шаблон</target>
+            </trans-unit>
+            <trans-unit id="kPqi1O0">
+                <source>label.guided_step_shop_template_hidden</source>
+                <target>Какво остава да се направи</target>
+            </trans-unit>
+            <trans-unit id="dtvuL0_">
+                <source>label.guided_step_shop_template_open</source>
+                <target>Отваряне на продуктите</target>
+            </trans-unit>
+            <trans-unit id="arKHINE">
+                <source>label.guided_step_shop_template_save</source>
+                <target>Запазване на шаблона</target>
+            </trans-unit>
+            <trans-unit id="VF89UIS">
+                <source>label.guided_step_shop_template_templates</source>
+                <target>Списъкът с шаблони</target>
+            </trans-unit>
+            <trans-unit id="kPFMCJm">
+                <source>label.guided_step_shop_test_mode_banner</source>
+                <target>Какво вижда посетителят</target>
+            </trans-unit>
+            <trans-unit id="rMwDa3p">
+                <source>label.guided_step_shop_test_mode_disable</source>
+                <target>Изключване на тестовия режим</target>
+            </trans-unit>
+            <trans-unit id="ncTi9Ee">
+                <source>label.guided_step_shop_test_mode_enable</source>
+                <target>Включване на тестовия режим</target>
+            </trans-unit>
+            <trans-unit id=".HMBUIL">
+                <source>label.guided_step_shop_test_mode_open</source>
+                <target>Обратно към таблото</target>
+            </trans-unit>
+            <trans-unit id="ZNCpc6S">
+                <source>label.guided_step_shop_translate_action</source>
+                <target>Отваряне на езиковия екран</target>
+            </trans-unit>
+            <trans-unit id="ohM2pqm">
+                <source>label.guided_step_shop_translate_categories</source>
+                <target>Превод на категориите</target>
+            </trans-unit>
+            <trans-unit id="f3bDFuK">
+                <source>label.guided_step_shop_translate_description</source>
+                <target>Превод на описанието</target>
+            </trans-unit>
+            <trans-unit id="3x74kY8">
+                <source>label.guided_step_shop_translate_gift_card_text</source>
+                <target>Превод на текста на лицето</target>
+            </trans-unit>
+            <trans-unit id="8fCzjaA">
+                <source>label.guided_step_shop_translate_items</source>
+                <target>Превод на вариантите</target>
+            </trans-unit>
+            <trans-unit id="x1sfH28">
+                <source>label.guided_step_shop_translate_open</source>
+                <target>Отваряне на продуктите</target>
+            </trans-unit>
+            <trans-unit id="ZkNXOtY">
+                <source>label.guided_step_shop_translate_save</source>
+                <target>Запазване</target>
+            </trans-unit>
+            <trans-unit id="9IyHkew">
+                <source>label.guided_step_shop_translate_tabs</source>
+                <target>Избор на езика</target>
+            </trans-unit>
+            <trans-unit id="GOW__Q1">
+                <source>label.guided_step_shop_translate_title</source>
+                <target>Превод на заглавието</target>
+            </trans-unit>
+            <trans-unit id="4SpgxyJ">
+                <source>label.guided_step_shop_trash_delete</source>
+                <target>Преместване на продукт в кошчето</target>
+            </trans-unit>
+            <trans-unit id="fSnPCms">
+                <source>label.guided_step_shop_trash_delete_permanently</source>
+                <target>Окончателно изтриване</target>
+            </trans-unit>
+            <trans-unit id="KajQ_4C">
+                <source>label.guided_step_shop_trash_hidden</source>
+                <target>Какво остава след него</target>
+            </trans-unit>
+            <trans-unit id="tcZMvCK">
+                <source>label.guided_step_shop_trash_open</source>
+                <target>Отваряне на продуктите</target>
+            </trans-unit>
+            <trans-unit id=".cJxouw">
+                <source>label.guided_step_shop_trash_open_bin</source>
+                <target>Отваряне на кошчето</target>
+            </trans-unit>
+            <trans-unit id="SpILA5w">
+                <source>label.guided_step_shop_trash_restore</source>
+                <target>Връщане на продукт</target>
+            </trans-unit>
+            <trans-unit id="i0R_Ccz">
+                <source>label.health_check_advice_shop_offender</source>
+                <target>%item% - %info%</target>
+            </trans-unit>
+            <trans-unit id="oRug2g0">
+                <source>label.health_check_advice_shop_offenders</source>
+                <target>Засегнати артикули или поръчки (%count%)</target>
+            </trans-unit>
+            <trans-unit id="szrFxJp">
+                <source>label.health_check_product_json_ld_call_failed</source>
+                <target>Страницата на продукта не можа да бъде прочетена: %message%</target>
+            </trans-unit>
+            <trans-unit id="Jkjh7Sw">
+                <source>label.health_check_product_json_ld_invalid</source>
+                <target>Блокове със структурирани данни на страницата, които не могат да се прочетат: %count%</target>
+            </trans-unit>
+            <trans-unit id="noGS144">
+                <source>label.health_check_product_json_ld_missing</source>
+                <target>На страницата няма никакви структурирани данни</target>
+            </trans-unit>
+            <trans-unit id="4wrZju5">
+                <source>label.health_check_product_json_ld_no_product</source>
+                <target>На страницата има структурирани данни, но никои от тях не описват Product</target>
+            </trans-unit>
+            <trans-unit id="98zF3XC">
+                <source>label.health_check_product_json_ld_ok</source>
+                <target>Структурираните данни Product се предоставят и се четат</target>
+            </trans-unit>
+            <trans-unit id="9GvdsG5">
+                <source>label.health_check_product_not_served</source>
+                <target>Страницата на продукта не отговаря – нищо не можа да бъде прочетено от нея</target>
+            </trans-unit>
+            <trans-unit id="xRdjOuQ">
+                <source>label.health_check_shop_check_failed</source>
+                <target>Проверката не можа да се изпълни: %message%</target>
+            </trans-unit>
+            <trans-unit id="bNPHxzr">
+                <source>label.health_check_shop_free_items</source>
+                <target>Артикули в продажба с нулева цена</target>
+            </trans-unit>
+            <trans-unit id="aSacsVA">
+                <source>label.health_check_shop_free_items_ko</source>
+                <target>Артикули в продажба с нулева цена: %count% – умишлено или цената е изтрита при редактиране</target>
+            </trans-unit>
+            <trans-unit id="NStsOv5">
+                <source>label.health_check_shop_free_items_ok</source>
+                <target>Всеки артикул в продажба има цена</target>
+            </trans-unit>
+            <trans-unit id="7IVzSaj">
+                <source>label.health_check_shop_free_items_skipped</source>
+                <target>В този каталог безплатното е правило, а не изключение – не се съобщава за нищо</target>
+            </trans-unit>
+            <trans-unit id="Itd3h6w">
+                <source>label.health_check_shop_oversold_items</source>
+                <target>Артикули, продадени над наличността</target>
+            </trans-unit>
+            <trans-unit id="pR8rRwm">
+                <source>label.health_check_shop_oversold_items_ko</source>
+                <target>Артикули, поръчани повече пъти от обявената наличност: %count%</target>
+            </trans-unit>
+            <trans-unit id="P6GVvVg">
+                <source>label.health_check_shop_oversold_items_ok</source>
+                <target>Няма артикул, продаден над обявената наличност</target>
+            </trans-unit>
+            <trans-unit id="ZdGNSXY">
+                <source>label.health_check_shop_undelivered_downloads</source>
+                <target>Платени, но недоставени файлове</target>
+            </trans-unit>
+            <trans-unit id="ubtWEl4">
+                <source>label.health_check_shop_undelivered_downloads_ko</source>
+                <target>Платени поръчки, чиито файлове не са били нито копирани, нито изпратени: %count%</target>
+            </trans-unit>
+            <trans-unit id=".5Y0OQS">
+                <source>label.health_check_shop_undelivered_downloads_ok</source>
+                <target>Всяка скорошна поръчка с файл е доставена</target>
+            </trans-unit>
+            <trans-unit id="w3xdU2K">
+                <source>label.hidden</source>
+                <target>Скрит</target>
+            </trans-unit>
+            <trans-unit id="cBE2pj8">
+                <source>label.in_stock</source>
+                <target>В наличност</target>
+            </trans-unit>
+            <trans-unit id="8iYpE_k">
+                <source>label.info_merchant_feed</source>
+                <target>Емисията за Google Merchant Center: адресът, който да подадете в Merchant Center, по един за всеки език, на който са написани продукти.</target>
+            </trans-unit>
+            <trans-unit id="Z80EvFO">
+                <source>label.info_merchant_feed_no_site_url</source>
+                <target>Първо конфигурирайте адреса на сайта: Merchant Center приема само пълни адреси.</target>
+            </trans-unit>
+            <trans-unit id="Mvnz8pI">
+                <source>label.info_product</source>
+                <target>Продуктите се показват в магазина по възходяща позиция, а после по заглавие.</target>
+            </trans-unit>
+            <trans-unit id="P5Cp_XO">
+                <source>label.info_product_category</source>
+                <target>Категорията групира продукти; тя се появява в магазина, щом съдържа поне един продукт.</target>
+            </trans-unit>
+            <trans-unit id="rPP0uTJ">
+                <source>label.info_shop_index</source>
+                <target>Началната страница на магазина: какво казва тя над категориите и продуктите, които изрежда, съставена със същите блокове като страницата на продукт.</target>
+            </trans-unit>
+            <trans-unit id="EkFFPCh">
+                <source>label.info_shop_link</source>
+                <target>Всички наши артикули, с поръчка онлайн и доставка до дома ви.</target>
+            </trans-unit>
+            <trans-unit id="OCHL2hS">
+                <source>label.info_templates</source>
+                <target>Шаблонът никога не се показва на сайта. Той служи за създаване на продукти, които поемат текстовете, артикулите и преводите им: използвайте „Създаване на продукт“. За да създадете шаблон, използвайте „Създаване на шаблон“ върху продукт.</target>
+            </trans-unit>
+            <trans-unit id="Bw6Jk.r">
+                <source>label.item_already_downloaded</source>
+                <target>Артикулът вече е изтеглен</target>
+            </trans-unit>
+            <trans-unit id="efI46hE">
+                <source>label.item_condition</source>
+                <target>Състояние</target>
+            </trans-unit>
+            <trans-unit id="Azkfjys">
+                <source>label.item_condition_damaged</source>
+                <target>Повреден</target>
+            </trans-unit>
+            <trans-unit id="eacC..I">
+                <source>label.item_condition_help</source>
+                <target>Публикува се в структурираните данни за търсачките; оставете празно, за да не се твърди нищо</target>
+            </trans-unit>
+            <trans-unit id="ndY2DFJ">
+                <source>label.item_condition_new</source>
+                <target>Нов</target>
+            </trans-unit>
+            <trans-unit id="6L2Rnvd">
+                <source>label.item_condition_refurbished</source>
+                <target>Обновен</target>
+            </trans-unit>
+            <trans-unit id="4lbhnme">
+                <source>label.item_condition_unstated</source>
+                <target>Не е посочено</target>
+            </trans-unit>
+            <trans-unit id="oc.sz5_">
+                <source>label.item_condition_used</source>
+                <target>Употребяван</target>
+            </trans-unit>
+            <trans-unit id="HBJI6qv">
+                <source>label.items</source>
+                <target>Артикули</target>
+            </trans-unit>
+            <trans-unit id="yPxrlYW">
+                <source>label.items_oversold</source>
+                <target>Артикули, продадени над наличността</target>
+            </trans-unit>
+            <trans-unit id="Ogsv.lD">
+                <source>label.language</source>
+                <target>Език</target>
+            </trans-unit>
+            <trans-unit id="metSQ0G">
+                <source>label.language_help</source>
+                <target>Езикът, на който е написан продуктът. Празно – за езика на сайта; книгата го получава от собствения си запис. Разделя емисията за Google Merchant Center по езици.</target>
+            </trans-unit>
+            <trans-unit id="d9tKXhO">
+                <source>label.limited_quantity</source>
+                <target>Ограничено количество</target>
+            </trans-unit>
+            <trans-unit id="1Sq15Xv">
+                <source>label.limited_quantity_help</source>
+                <target>Оставете празно за неограничена наличност, въведете 0, за да извадите артикула окончателно от продажба</target>
+            </trans-unit>
+            <trans-unit id="ut_.nR5">
+                <source>label.link</source>
+                <target>Линк</target>
+            </trans-unit>
+            <trans-unit id="knMSD8.">
+                <source>label.load_more</source>
+                <target>Още продукти</target>
+            </trans-unit>
+            <trans-unit id="hC0xs1.">
+                <source>label.media</source>
+                <target>Медия</target>
+            </trans-unit>
+            <trans-unit id="baXk6pr">
+                <source>label.modification</source>
+                <target>Промяна</target>
+            </trans-unit>
+            <trans-unit id="aSiMEIt">
+                <source>label.name</source>
+                <target>Име</target>
+            </trans-unit>
+            <trans-unit id="0Bj82Az">
+                <source>label.new</source>
+                <target>Нова</target>
+            </trans-unit>
+            <trans-unit id="UQZLyZO">
+                <source>label.no_item</source>
+                <target>Няма артикули. Опитайте отново по-късно.</target>
+            </trans-unit>
+            <trans-unit id="nGq_qPJ">
+                <source>label.no_more_items_available</source>
+                <target>За съжаление, вече няма налични артикули</target>
+            </trans-unit>
+            <trans-unit id=".Wnwz.q">
+                <source>label.no_search_result</source>
+                <target>Няма намерени резултати за вашето търсене.</target>
+            </trans-unit>
+            <trans-unit id="t0os1gp">
+                <source>label.out_of_stock</source>
+                <target>Изчерпана наличност</target>
+            </trans-unit>
+            <trans-unit id="Q0MQZrk">
+                <source>label.physical</source>
+                <target>Физически</target>
+            </trans-unit>
+            <trans-unit id="Rfi.GLm">
+                <source>label.position</source>
+                <target>Позиция</target>
+            </trans-unit>
+            <trans-unit id="ljaH9fz">
+                <source>label.preview_mode</source>
+                <target>Преглед: този продукт още не е публикуван.</target>
+            </trans-unit>
+            <trans-unit id="xOZNrCi">
+                <source>label.price</source>
+                <target>Цена</target>
+            </trans-unit>
+            <trans-unit id="bXrlSC3">
+                <source>label.price_before</source>
+                <target>Стара цена</target>
+            </trans-unit>
+            <trans-unit id="uLkfCD5">
+                <source>label.price_before_help</source>
+                <target>Зачеркнатата цена, показвана до текущата. В Европейския съюз тя трябва да е най-ниската цена, прилагана през последните 30 дни.</target>
+            </trans-unit>
+            <trans-unit id="NZ3n3re">
+                <source>label.primary</source>
+                <target>Основен</target>
+            </trans-unit>
+            <trans-unit id="toNOUZZ">
+                <source>label.product</source>
+                <target>Продукт</target>
+            </trans-unit>
+            <trans-unit id="gHiLn7M">
+                <source>label.product_item_file_help</source>
+                <target>Файлът, който ще бъде изпратен за изтегляне</target>
+            </trans-unit>
+            <trans-unit id="p2tXQxl">
+                <source>label.product_item_hidden_help</source>
+                <target>Отметнете, за да извадите този артикул от продажба, без да го изтривате и без да губите файла му</target>
+            </trans-unit>
+            <trans-unit id="MKGqUz2">
+                <source>label.product_item_service_help</source>
+                <target>Отметнете, ако няма нито физически, нито дигитален продукт</target>
+            </trans-unit>
+            <trans-unit id="X4Lfwhp">
+                <source>label.product_not_yet_available</source>
+                <target>Този продукт още не е в наличност. Ще бъде наличен на:</target>
+            </trans-unit>
+            <trans-unit id="mCiqUuZ">
+                <source>label.product_social</source>
+                <target>Социални мрежи</target>
+            </trans-unit>
+            <trans-unit id="vQlxVx2">
+                <source>label.product_social_date_format</source>
+                <target>d.m</target>
+            </trans-unit>
+            <trans-unit id="YURzf0r">
+                <source>label.product_social_published</source>
+                <target>Публикувано на %date%</target>
+            </trans-unit>
+            <trans-unit id="0Li_HD4">
+                <source>label.product_social_reserved</source>
+                <target>Запазено за %date%</target>
+            </trans-unit>
+            <trans-unit id="6cK4P9v">
+                <source>label.products</source>
+                <target>Продукти</target>
+            </trans-unit>
+            <trans-unit id="AxJkhgD">
+                <source>label.products_in_category</source>
+                <target>Артикули в категорията %category%</target>
+            </trans-unit>
+            <trans-unit id="bPEKjFs">
+                <source>label.refine</source>
+                <target>Филтриране и сортиране</target>
+            </trans-unit>
+            <trans-unit id="gjFq.h0">
+                <source>label.related_products</source>
+                <target>Свързани продукти</target>
+            </trans-unit>
+            <trans-unit id="tcwHncC">
+                <source>label.related_products_help</source>
+                <target>Продуктите, които да се препоръчват заедно с този. Ако са попълнени, те заместват препоръките, изчислени от историята на продажбите.</target>
+            </trans-unit>
+            <trans-unit id="hWI8aee">
+                <source>label.remaining_quantity</source>
+                <target>Оставащо количество</target>
+            </trans-unit>
+            <trans-unit id="At5Ngm_">
+                <source>label.search_products</source>
+                <target>Търсене в артикулите</target>
+            </trans-unit>
+            <trans-unit id="JF6qmx8">
+                <source>label.search_results</source>
+                <target>Резултати от търсенето</target>
+            </trans-unit>
+            <trans-unit id="knthYeK">
+                <source>label.secondary</source>
+                <target>Вторичен</target>
+            </trans-unit>
+            <trans-unit id="H9wi_u.">
+                <source>label.service</source>
+                <target>Услуга</target>
+            </trans-unit>
+            <trans-unit id="VB8ZpHn">
+                <source>label.shop</source>
+                <target>Магазин</target>
+            </trans-unit>
+            <trans-unit id="6Tn4coc">
+                <source>label.shop_index</source>
+                <target>Страница на магазина</target>
+            </trans-unit>
+            <trans-unit id="A7Y0lAL">
+                <source>label.shop_intro</source>
+                <target>Уводно изречение</target>
+            </trans-unit>
+            <trans-unit id="8PB.r2w">
+                <source>label.shop_sample_category_decoration</source>
+                <target>Декорация</target>
+            </trans-unit>
+            <trans-unit id="iPewn9G">
+                <source>label.shop_sample_category_digital</source>
+                <target>Дигитален</target>
+            </trans-unit>
+            <trans-unit id="xrWFY_l">
+                <source>label.shop_sample_category_furniture</source>
+                <target>Мебели</target>
+            </trans-unit>
+            <trans-unit id="7g1sVY8">
+                <source>label.shop_sample_item_download_description</source>
+                <target>Изтегля се веднага след плащането</target>
+            </trans-unit>
+            <trans-unit id="gfPFndf">
+                <source>label.shop_sample_item_download_title</source>
+                <target>Дигитално издание</target>
+            </trans-unit>
+            <trans-unit id="8zryaLY">
+                <source>label.shop_sample_item_printed_description</source>
+                <target>Изпраща се до 48 часа</target>
+            </trans-unit>
+            <trans-unit id="l3iAhdq">
+                <source>label.shop_sample_item_printed_title</source>
+                <target>Печатно издание</target>
+            </trans-unit>
+            <trans-unit id="Bystoz5">
+                <source>label.shop_sample_item_session_description</source>
+                <target>Часът се уговаря след плащането</target>
+            </trans-unit>
+            <trans-unit id="21J2sAq">
+                <source>label.shop_sample_item_session_title</source>
+                <target>Двучасова сесия</target>
+            </trans-unit>
+            <trans-unit id="yNZ5AqW">
+                <source>label.shop_sample_item_standard_description</source>
+                <target>Изпраща се до 48 часа</target>
+            </trans-unit>
+            <trans-unit id="r2UXqMt">
+                <source>label.shop_sample_item_standard_title</source>
+                <target>Стандартен модел</target>
+            </trans-unit>
+            <trans-unit id="L6HxU2l">
+                <source>label.shop_sample_product_chair_description</source>
+                <target>Моделът от парижките тераси, извит с пара. Последните бройки от спряна серия.</target>
+            </trans-unit>
+            <trans-unit id="Io8xwtR">
+                <source>label.shop_sample_product_chair_title</source>
+                <target>Бистро стол</target>
+            </trans-unit>
+            <trans-unit id="ANLveV7">
+                <source>label.shop_sample_product_cushion_description</source>
+                <target>Лен, изтъкан и изпран в Европа, със сваляща се калъфка. Става все по-мек с всяко пране.</target>
+            </trans-unit>
+            <trans-unit id="rjNH1I0">
+                <source>label.shop_sample_product_cushion_title</source>
+                <target>Възглавница от изпран лен</target>
+            </trans-unit>
+            <trans-unit id="7uVc8rZ">
+                <source>label.shop_sample_product_guide_description</source>
+                <target>Сто страници, за да се научите да четете план, да измервате стая и да избирате височините. На хартия или в PDF.</target>
+            </trans-unit>
+            <trans-unit id="Yc5ejvA">
+                <source>label.shop_sample_product_guide_title</source>
+                <target>Ръководство за обзавеждане</target>
+            </trans-unit>
+            <trans-unit id="Yjn06Xc">
+                <source>label.shop_sample_product_lamp_description</source>
+                <target>Шарнирно рамо и емайлиран абажур върху утежнена основа. Насочва се с една ръка.</target>
+            </trans-unit>
+            <trans-unit id="OcPAQzZ">
+                <source>label.shop_sample_product_lamp_title</source>
+                <target>Работна лампа</target>
+            </trans-unit>
+            <trans-unit id="uvgj_8N">
+                <source>label.shop_sample_product_table_description</source>
+                <target>Масивен плот върху четири заострени крака, намаслен на ръка. Всяка маса запазва шарката на своята дъска.</target>
+            </trans-unit>
+            <trans-unit id="ljUdJwz">
+                <source>label.shop_sample_product_table_title</source>
+                <target>Ниска масичка от дъб</target>
+            </trans-unit>
+            <trans-unit id="WesZMdd">
+                <source>label.shop_sample_product_workshop_description</source>
+                <target>Два часа с декораторка, у вас или по видео, за да преобразите една стая от начало до край.</target>
+            </trans-unit>
+            <trans-unit id="AqnQ1Ux">
+                <source>label.shop_sample_product_workshop_title</source>
+                <target>Работилница по декорация</target>
+            </trans-unit>
+            <trans-unit id="zQekB1O">
+                <source>label.shop_showcase_gift_card_text</source>
+                <target>Ваучер за подарък</target>
+            </trans-unit>
+            <trans-unit id="0XhcaP1">
+                <source>label.shop_test_mode_disable</source>
+                <target>Изключване на тестовия режим на магазина</target>
+            </trans-unit>
+            <trans-unit id="42W1kbx">
+                <source>label.shop_test_mode_enable</source>
+                <target>Включване на тестовия режим на магазина</target>
+            </trans-unit>
+            <trans-unit id="vIIp5EB">
+                <source>label.sku</source>
+                <target>Номер</target>
+            </trans-unit>
+            <trans-unit id="k_nzmyJ">
+                <source>label.sku_help</source>
+                <target>Вашият вътрешен номер за този артикул. Ако липсва, вместо него се публикува слъгът му.</target>
+            </trans-unit>
+            <trans-unit id="0kGqgMZ">
+                <source>label.slug</source>
+                <target>Slug</target>
+            </trans-unit>
+            <trans-unit id="ymRzlWR">
+                <source>label.sold_out</source>
+                <target>Изчерпано</target>
+            </trans-unit>
+            <trans-unit id="X2V5fJE">
+                <source>label.sort</source>
+                <target>Сортиране</target>
+            </trans-unit>
+            <trans-unit id="VHD23II">
+                <source>label.sort_default</source>
+                <target>По подразбиране</target>
+            </trans-unit>
+            <trans-unit id="8zEFNlG">
+                <source>label.sort_newest</source>
+                <target>Новости</target>
+            </trans-unit>
+            <trans-unit id="ficsWB.">
+                <source>label.sort_price_asc</source>
+                <target>Възходяща цена</target>
+            </trans-unit>
+            <trans-unit id="umi4uUo">
+                <source>label.sort_price_desc</source>
+                <target>Низходяща цена</target>
+            </trans-unit>
+            <trans-unit id="CmDGk1.">
+                <source>label.stock_alert_email</source>
+                <target>Вашият имейл адрес</target>
+            </trans-unit>
+            <trans-unit id="KLRc350">
+                <source>label.stock_alert_email_help</source>
+                <target>Използва се само за да ви уведомим за новата наличност.</target>
+            </trans-unit>
+            <trans-unit id="EfsZgg7">
+                <source>label.stock_alert_intro</source>
+                <target>%item% (%product%) – изчерпана наличност. Оставете адреса си и ще ви уведомим, щом артикулът се появи отново.</target>
+            </trans-unit>
+            <trans-unit id="q25UV19">
+                <source>label.stock_alert_notify_me</source>
+                <target>Известие при наличност</target>
+            </trans-unit>
+            <trans-unit id="xlH8UDJ">
+                <source>label.stock_alert_submit</source>
+                <target>Искам известие</target>
+            </trans-unit>
+            <trans-unit id="JX1r8Fo">
+                <source>label.stock_alert_title</source>
+                <target>Известие при нова наличност: %name%</target>
+            </trans-unit>
+            <trans-unit id="1NlXqOX">
+                <source>label.stock_alert_unsubscribe_button</source>
+                <target>Спиране на известието</target>
+            </trans-unit>
+            <trans-unit id="dYYj3OM">
+                <source>label.stock_alert_unsubscribe_confirm</source>
+                <target>Отписване от известието</target>
+            </trans-unit>
+            <trans-unit id="Gz0ZGub">
+                <source>label.stock_alert_unsubscribed</source>
+                <target>Отписването е извършено</target>
+            </trans-unit>
+            <trans-unit id="04zDTq_">
+                <source>label.success</source>
+                <target>Успех</target>
+            </trans-unit>
+            <trans-unit id="Gwnseqp">
+                <source>label.templates</source>
+                <target>Шаблони</target>
+            </trans-unit>
+            <trans-unit id="ua7HEiS">
+                <source>label.terms_of_sales</source>
+                <target>Общи условия за продажба</target>
+            </trans-unit>
+            <trans-unit id="1ptVBrP">
+                <source>label.terms_of_sales_pdf</source>
+                <target>Изтегляне на общите условия за продажба (PDF)</target>
+            </trans-unit>
+            <trans-unit id="2nMDj1i">
+                <source>label.test_mode</source>
+                <target>Този магазин е в тестов режим: поръчките няма да бъдат изпълнени и артикулите няма да бъдат изпратени.</target>
+            </trans-unit>
+            <trans-unit id="ZIbme0L">
+                <source>label.title</source>
+                <target>Заглавие</target>
+            </trans-unit>
+            <trans-unit id="zUuBcCL">
+                <source>label.unavailable</source>
+                <target>Не е в наличност</target>
+            </trans-unit>
+            <trans-unit id="6ebrco4">
+                <source>label.vat</source>
+                <target>Ставка на ДДС</target>
+            </trans-unit>
+            <trans-unit id="IUrg75n">
+                <source>label.view</source>
+                <target>Преглед</target>
+            </trans-unit>
+            <trans-unit id="vYVfKM4">
+                <source>label.weight</source>
+                <target>Тегло (g)</target>
+            </trans-unit>
+            <trans-unit id="Zph0EW.">
+                <source>label.weight_help</source>
+                <target>Теглото на опакования артикул в грамове, за изчисляване на разходите за доставка. Оставете празно за файл за изтегляне, услуга или артикул, който магазинът не тегли.</target>
+            </trans-unit>
+            <trans-unit id="foONWZ2">
+                <source>label.you_might_also_like</source>
+                <target>Може да ви хареса и</target>
+            </trans-unit>
+            <trans-unit id="VST7yBQ">
+                <source>placeholder.search_products</source>
+                <target>Въведете търсения текст</target>
+            </trans-unit>
+            <trans-unit id="45Ifu_X">
+                <source>text.alt_help</source>
+                <target>Какво показва изображението, за търсачките и екранните четци: „Плакат A2 в рамка, поставен на бюро“</target>
+            </trans-unit>
+            <trans-unit id="iEllJnD">
+                <source>text.category_description_help</source>
+                <target>Какво собствено има да каже тази категория, от 50 до 100 думи: това е единственото съдържание на страницата и нейното мета описание</target>
+            </trans-unit>
+            <trans-unit id="maHb9dD">
+                <source>text.download_link_expired</source>
+                <target>Този линк за изтегляне е изтекъл и вече не е валиден.</target>
+            </trans-unit>
+            <trans-unit id="8y0K8dr">
+                <source>text.hidden</source>
+                <target>Скрит продукт не се показва нито в магазина, нито в търсенето, нито в картата на сайта, нито в блоковете, които го посочват: страницата му се вижда с действието „Преглед“.</target>
+            </trans-unit>
+            <trans-unit id="093PkqA">
+                <source>text.item_already_downloaded</source>
+                <target>Този артикул вече е бил изтеглен на датата по-долу. Той вече не е достъпен.</target>
+            </trans-unit>
+            <trans-unit id="8c.LYZW">
+                <source>text.items_management</source>
+                <target>Първо добавете елементите БЕЗ медии/файлове, а тях добавете след това, иначе няма да се получи.</target>
+            </trans-unit>
+            <trans-unit id="HFrOJ4w">
+                <source>text.meta_category</source>
+                <target>%category%: всички артикули от тази категория в магазина на %site%, за поръчка онлайн.</target>
+            </trans-unit>
+            <trans-unit id="HUEddWL">
+                <source>text.meta_shop</source>
+                <target>Всички артикули от магазина на %site%: разгледайте ги подробно и ги поръчайте онлайн с няколко щраквания.</target>
+            </trans-unit>
+            <trans-unit id="B.vPyMX">
+                <source>text.shop_blocks_help</source>
+                <target>Какво казва магазинът над списъка си с артикули</target>
+            </trans-unit>
+            <trans-unit id="cjiF4J9">
+                <source>text.shop_intro_help</source>
+                <target>Изречението, което магазинът казва над всичко останало; ако е празно, страницата показва това по подразбиране</target>
+            </trans-unit>
+            <trans-unit id="UjIeEUT">
+                <source>text.stock_alert_not_awaited</source>
+                <target>За този артикул не се очаква нова наличност: той е в наличност или вече не се продава.</target>
+            </trans-unit>
+            <trans-unit id="Xi5jntY">
+                <source>text.stock_alert_privacy</source>
+                <target>Адресът ви се пази само за тази нова наличност, а всяко изпратено съобщение съдържа линк за отписване.</target>
+            </trans-unit>
+            <trans-unit id="xqpMldX">
+                <source>text.stock_alert_subscribed</source>
+                <target>Ще ви уведомим по имейл, щом този артикул отново бъде в наличност.</target>
+            </trans-unit>
+            <trans-unit id="vP4Tc7d">
+                <source>text.stock_alert_unsubscribe_confirm</source>
+                <target>Вече няма да ви уведомяваме, когато този артикул отново е в наличност. Потвърждавате ли?</target>
+            </trans-unit>
+            <trans-unit id="p_xOkDg">
+                <source>text.stock_alert_unsubscribed</source>
+                <target>Готово: вече няма да получавате известия за този артикул.</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

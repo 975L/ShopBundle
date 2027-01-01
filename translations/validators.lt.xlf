@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="lt" datatype="plaintext" original="validators.en.xlf">
+        <body>
+            <trans-unit id="zyiGivt">
+                <source>label.age_invalid</source>
+                <target>Amžių rašykite kaip skaičių intervalą: „3-8“ arba „15-“, jei nuo 15 metų</target>
+            </trans-unit>
+            <trans-unit id="3L1S05t">
+                <source>label.age_range_reversed</source>
+                <target>Mažesnis amžius rašomas pirmas: rašykite „3-8“, o ne „8-3“</target>
+            </trans-unit>
+            <trans-unit id="_AT6Ggl">
+                <source>label.item_slug_taken</source>
+                <target>Kita šio produkto prekė jau turi tokį pavadinimą: suteikite jai kitokį</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

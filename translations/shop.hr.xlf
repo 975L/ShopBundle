@@ -1,0 +1,1747 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="hr" datatype="plaintext" original="shop.en.xlf">
+        <body>
+            <trans-unit id="SKPq7WJ">
+                <source>Product</source>
+                <target>Proizvod</target>
+            </trans-unit>
+            <trans-unit id="wuRP6Yk">
+                <source>Slug</source>
+                <target>Slug</target>
+            </trans-unit>
+            <trans-unit id="S0BL_.r">
+                <source>action.create_product</source>
+                <target>Izradi proizvod</target>
+            </trans-unit>
+            <trans-unit id="CQ7wnMr">
+                <source>action.create_template</source>
+                <target>Izradi predložak</target>
+            </trans-unit>
+            <trans-unit id="IzBoXOt">
+                <source>action.duplicate</source>
+                <target>Dupliciraj</target>
+            </trans-unit>
+            <trans-unit id="DYrEVzQ">
+                <source>action.export_selection</source>
+                <target>Izvezi odabrano</target>
+            </trans-unit>
+            <trans-unit id="OVrqPFV">
+                <source>action.preview</source>
+                <target>Pregled</target>
+            </trans-unit>
+            <trans-unit id="KrzhzB_">
+                <source>action.restore</source>
+                <target>Vrati</target>
+            </trans-unit>
+            <trans-unit id="VOwL1H0">
+                <source>action.translate</source>
+                <target>Prevedi</target>
+            </trans-unit>
+            <trans-unit id="8w7xgsI">
+                <source>action.trash</source>
+                <target>Koš za smeće</target>
+            </trans-unit>
+            <trans-unit id="CTyRVpC">
+                <source>action.view_on_site</source>
+                <target>Prikaži na web-mjestu</target>
+            </trans-unit>
+            <trans-unit id="nm4g0K4">
+                <source>confirm.create_product</source>
+                <target>Izraditi novi, skriveni proizvod iz ovog predloška?</target>
+            </trans-unit>
+            <trans-unit id="P4qZjTI">
+                <source>confirm.create_template</source>
+                <target>Izraditi predložak iz ovog proizvoda? Proizvod ostaje nepromijenjen.</target>
+            </trans-unit>
+            <trans-unit id="X4j.TeG">
+                <source>confirm.delete_permanently</source>
+                <target>Trajno izbrisati proizvod „%title%”, njegove slike i datoteke? Ova se radnja ne može poništiti.</target>
+            </trans-unit>
+            <trans-unit id="gtzKxeG">
+                <source>confirm.duplicate</source>
+                <target>Duplicirati proizvod „%title%” s njegovim slikama, artiklima i stranicom? Kopija će biti skica.</target>
+            </trans-unit>
+            <trans-unit id="dm8sVDz">
+                <source>confirm.move_to_trash</source>
+                <target>Premjestiti proizvod „%title%” u koš za smeće? Uklanja se iz trgovine i moći će se vratiti.</target>
+            </trans-unit>
+            <trans-unit id="tAE83vH">
+                <source>description.guided_project_shop_category</source>
+                <target>Razvrstajte katalog prije nego što ga popunite: do proizvoda bez kategorije može se doći samo s početne stranice trgovine.</target>
+            </trans-unit>
+            <trans-unit id="3DTuJNN">
+                <source>description.guided_project_shop_downloadable</source>
+                <target>Jedina prodaja bez ikakva slanja: datoteka se isporučuje e-poštom, putem poveznica koje istječu.</target>
+            </trans-unit>
+            <trans-unit id="gg0lCtF">
+                <source>description.guided_project_shop_export</source>
+                <target>Prenesite proizvode s jednog web-mjesta na drugo, s njihovim slikama, artiklima i kategorijama u koje su razvrstani.</target>
+            </trans-unit>
+            <trans-unit id="9xp.A.m">
+                <source>description.guided_project_shop_gift_card</source>
+                <target>Kartica je proizvod kao i svaki drugi, osim što se njezina vrijednost upisuje na artiklu, a njezin izgled određuje na stranici proizvoda.</target>
+            </trans-unit>
+            <trans-unit id="..R2bSj">
+                <source>description.guided_project_shop_index</source>
+                <target>Stranica na kojoj se trgovina otvara: rečenica koja dočekuje posjetitelja i blokovi složeni iznad popisa.</target>
+            </trans-unit>
+            <trans-unit id="DrD_ZgP">
+                <source>description.guided_project_shop_merchant_feed</source>
+                <target>Predajte katalog servisu Google Merchant Center, koji ga svaki dan ponovno čita kako bi ga prikazao na Google Shoppingu.</target>
+            </trans-unit>
+            <trans-unit id="ucGRCvp">
+                <source>description.guided_project_shop_product</source>
+                <target>Stranica koju čita posjetitelj i artikl koji nosi cijenu koju plaća: jedno bez drugoga ne prodaje ništa.</target>
+            </trans-unit>
+            <trans-unit id="T4sG0.j">
+                <source>description.guided_project_shop_template</source>
+                <target>Zadržite proizvod kao predložak, a zatim iz njega izradite nove proizvode koji preuzimaju njegove tekstove, artikle i njihove prijevode.</target>
+            </trans-unit>
+            <trans-unit id="gC63sPJ">
+                <source>description.guided_project_shop_test_mode</source>
+                <target>Jasno recite da se katalog još postavlja, kako posjetitelj koji je stigao prerano ne bi pokusnu narudžbu zamijenio za pravu.</target>
+            </trans-unit>
+            <trans-unit id="u9i7llf">
+                <source>description.guided_project_shop_translate</source>
+                <target>Ista stranica na drugom jeziku: pripadaju joj samo tekstovi, a cijena, zaliha i oznake svugdje su jednake.</target>
+            </trans-unit>
+            <trans-unit id="KJxz0V3">
+                <source>description.guided_project_shop_trash</source>
+                <target>Uklonite proizvod iz kataloga a da ga ne izgubite, a zatim ga vratite ili trajno izbrišite.</target>
+            </trans-unit>
+            <trans-unit id="TvAfPjx">
+                <source>description.guided_step_shop_category_description</source>
+                <target>Nekoliko redaka prikazanih iznad proizvoda, koje čitaju i tražilice.</target>
+            </trans-unit>
+            <trans-unit id="mreiHyk">
+                <source>description.guided_step_shop_category_empty</source>
+                <target>Prazna kategorija ne prikazuje se u trgovini: pojavljuje se čim sadrži jedan proizvod.</target>
+            </trans-unit>
+            <trans-unit id="oHqBKmI">
+                <source>description.guided_step_shop_category_name</source>
+                <target>Ono što posjetitelj čita u izborniku trgovine i na vrhu stranice kategorije.</target>
+            </trans-unit>
+            <trans-unit id="NUOrSkp">
+                <source>description.guided_step_shop_category_new</source>
+                <target>Gumb otvara prazan obrazac; ništa se ne sprema prije kraja.</target>
+            </trans-unit>
+            <trans-unit id="G0ahB0a">
+                <source>description.guided_step_shop_category_open</source>
+                <target>Popis svih kategorija, redoslijedom kojim ih trgovina prikazuje.</target>
+            </trans-unit>
+            <trans-unit id="xFyBYdu">
+                <source>description.guided_step_shop_category_position</source>
+                <target>Kategorije se razvrstavaju po rastućem položaju, a zatim po nazivu.</target>
+            </trans-unit>
+            <trans-unit id="3Rh9fgL">
+                <source>description.guided_step_shop_category_save</source>
+                <target>Spremanje vraća na popis, gdje nova kategorija čeka svoj prvi proizvod.</target>
+            </trans-unit>
+            <trans-unit id="q3NKX97">
+                <source>description.guided_step_shop_category_slug</source>
+                <target>Popunjava se prema nazivu i dio je javnog URL-a: ako ga poslije promijenite, već podijeljene poveznice prestaju raditi.</target>
+            </trans-unit>
+            <trans-unit id="cHZSXTT">
+                <source>description.guided_step_shop_downloadable_delivery</source>
+                <target>Poruka e-pošte na jeziku na kojem je narudžba izvršena, s poveznicama koje istječu - a korisnički prostor daje te iste primjerke, nikad novi.</target>
+            </trans-unit>
+            <trans-unit id="ufBWUGN">
+                <source>description.guided_step_shop_downloadable_edit</source>
+                <target>Datoteku može prodavati bilo koji proizvod, pa i onaj koji se ujedno šalje kao paket.</target>
+            </trans-unit>
+            <trans-unit id="8BXVMnX">
+                <source>description.guided_step_shop_downloadable_file</source>
+                <target>Datoteka se prenosi u polje Datoteka na artiklu; nikad se ništa ne poslužuje izravno s javnog URL-a. Artikl iz kataloga knjiga cijenu i datoteku preuzima ondje.</target>
+            </trans-unit>
+            <trans-unit id="DFruAGa">
+                <source>description.guided_step_shop_downloadable_items</source>
+                <target>Datoteku nosi artikl, a ne proizvod: dva artikla mogu prodavati dvije različite datoteke.</target>
+            </trans-unit>
+            <trans-unit id="MFDyu4k">
+                <source>description.guided_step_shop_downloadable_open</source>
+                <target>Datoteka je priložena artiklu, pa se kreće od proizvoda koji ga sadrži.</target>
+            </trans-unit>
+            <trans-unit id="T3dWISH">
+                <source>description.guided_step_shop_downloadable_save</source>
+                <target>Spremanje smješta datoteku izvan dosega web-poslužitelja, gdje je može čitati samo plaćena narudžba.</target>
+            </trans-unit>
+            <trans-unit id="VQoP6oE">
+                <source>description.guided_step_shop_export_import</source>
+                <target>Zaslon za uvoz na drugom web-mjestu preuzima arhivu takvu kakva jest - susjedna skupina Izvezi, naprotiv, ispisuje sirovu tablicu, koju nijedan uvoz ne može ponovno pročitati.</target>
+            </trans-unit>
+            <trans-unit id="aPv8FXq">
+                <source>description.guided_step_shop_export_open</source>
+                <target>Izvoz radi na odabranim stavkama, pa se kreće od popisa.</target>
+            </trans-unit>
+            <trans-unit id="JD021RJ">
+                <source>description.guided_step_shop_export_run</source>
+                <target>Arhiva za preuzimanje koja sadrži proizvode, njihove slike, artikle i datoteke zbog kojih se kupuju.</target>
+            </trans-unit>
+            <trans-unit id="XFs.It4">
+                <source>description.guided_step_shop_export_select</source>
+                <target>Potvrdni okvir u zaglavlju obuhvaća cijelu stranicu; uži se odabir označava redak po redak.</target>
+            </trans-unit>
+            <trans-unit id="XQuxpv1">
+                <source>description.guided_step_shop_gift_card_edit</source>
+                <target>Proizvod koji prodaje karticu, bilo da je upravo izrađen ili je već u katalogu.</target>
+            </trans-unit>
+            <trans-unit id="dh1UxTh">
+                <source>description.guided_step_shop_gift_card_issued</source>
+                <target>Ovdje više ne treba ništa učiniti: kartica se izdaje kad se narudžba plati, a poslije se pregledava u PaymentBundleu.</target>
+            </trans-unit>
+            <trans-unit id="6.CjYdD">
+                <source>description.guided_step_shop_gift_card_open</source>
+                <target>Poklon-kartica izrađuje se kao i svaki drugi proizvod, s istog popisa.</target>
+            </trans-unit>
+            <trans-unit id="REIWTm6">
+                <source>description.guided_step_shop_gift_card_save</source>
+                <target>Proizvod odsad prodaje karticu, a ne paket.</target>
+            </trans-unit>
+            <trans-unit id="TttLLhF">
+                <source>description.guided_step_shop_gift_card_scratch</source>
+                <target>Sloj za struganje prekriva kôd sve dok ga osoba koja primi karticu ne sastruže.</target>
+            </trans-unit>
+            <trans-unit id="yfgxWWS">
+                <source>description.guided_step_shop_gift_card_text</source>
+                <target>Redak koji kartica nosi uz svoj iznos: želja, ime trgovine, godišnje doba.</target>
+            </trans-unit>
+            <trans-unit id="cWQ11sb">
+                <source>description.guided_step_shop_gift_card_value</source>
+                <target>Iznos se nalazi na artiklu, uz njegovu cijenu: kartica se može prodavati jeftinije nego što vrijedi.</target>
+            </trans-unit>
+            <trans-unit id="n4TpbWF">
+                <source>description.guided_step_shop_index_blocks</source>
+                <target>Dostava, prednosti, poruka dobrodošlice: iste vrste blokova kao na stranici web-mjesta.</target>
+            </trans-unit>
+            <trans-unit id="4eggnV7">
+                <source>description.guided_step_shop_index_intro</source>
+                <target>Rečenica same trgovine, prikazana iznad svega ostalog; ako ostane prazna, stranica preuzima onu koja opisuje trgovinu u izborniku.</target>
+            </trans-unit>
+            <trans-unit id="4NBCPKA">
+                <source>description.guided_step_shop_index_open</source>
+                <target>Zaslon za samo jedan zapis, otvoren izravno na njegovu obrascu: ovdje nema popisa.</target>
+            </trans-unit>
+            <trans-unit id="0i8wul1">
+                <source>description.guided_step_shop_index_save</source>
+                <target>Početna stranica trgovine prikazuje rečenicu i blokove čim se zapis spremi.</target>
+            </trans-unit>
+            <trans-unit id="M7X8rir">
+                <source>description.guided_step_shop_merchant_feed_open</source>
+                <target>Adrese feeda prikazane su na zaslonu početne stranice trgovine.</target>
+            </trans-unit>
+            <trans-unit id="4iQmh5b">
+                <source>description.guided_step_shop_merchant_feed_paste</source>
+                <target>U Merchant Centeru izradite po jedan izvor proizvoda s planiranim dohvaćanjem za svaku adresu, s njezinim jezikom - dok je trgovina u testnom načinu rada, feed se ne poslužuje. Svaki artikl odlazi sa svim slikama svojeg proizvoda, u visokoj razlučivosti kad su prenesene dovoljno velike, a prva mora imati najmanje 500 x 500 piksela.</target>
+            </trans-unit>
+            <trans-unit id="NnPK4u.">
+                <source>description.guided_step_shop_merchant_feed_urls</source>
+                <target>Jedna adresa za svaki jezik na kojem su proizvodi napisani, a svaka navodi proizvode na svojem jeziku - ništa se ne prikazuje dok adresa web-mjesta nije konfigurirana.</target>
+            </trans-unit>
+            <trans-unit id="inThwdu">
+                <source>description.guided_step_shop_product_age</source>
+                <target>Dob napisana kao raspon brojki, „3-8” ili „15-” od 15 godina nadalje: stranica proizvoda prema njoj prikazuje upozorenje, a tražilice određuju publiku. Od 18 godina proizvod čeka provjeru dobi go.cam čim se upišu njezini ključevi.</target>
+            </trans-unit>
+            <trans-unit id="U6WlC77">
+                <source>description.guided_step_shop_product_available_at</source>
+                <target>Datum koji trgovina najavljuje. Dotad stranica proizvoda prikazuje samo njegov naslov i taj dan, bez tekstova i slika, i ostaje izvan tražilica; pregled vam prikazuje cijelu stranicu.</target>
+            </trans-unit>
+            <trans-unit id="ydurPgw">
+                <source>description.guided_step_shop_product_brand</source>
+                <target>Neobavezno: brend ili nakladnik koji tražilice prikazuju uz proizvod.</target>
+            </trans-unit>
+            <trans-unit id="j00fYqU">
+                <source>description.guided_step_shop_product_categories</source>
+                <target>Proizvod može pripadati više kategorija i pojavljuje se u svakoj od njih.</target>
+            </trans-unit>
+            <trans-unit id="rBwASX8">
+                <source>description.guided_step_shop_product_description</source>
+                <target>Tekst na stranici proizvoda, ispod naslova: obavezan je i upravo njega čitaju tražilice.</target>
+            </trans-unit>
+            <trans-unit id="hvGjmhN">
+                <source>description.guided_step_shop_product_hidden</source>
+                <target>Skriveni proizvod vidljiv je samo ovdje i nigdje drugdje.</target>
+            </trans-unit>
+            <trans-unit id="vJ_8wza">
+                <source>description.guided_step_shop_product_item_add</source>
+                <target>Proizvod bez artikla nema cijenu ni načina da dospije u košaricu.</target>
+            </trans-unit>
+            <trans-unit id="ZPjQILJ">
+                <source>description.guided_step_shop_product_items</source>
+                <target>Proizvod govori što je to; njegovi artikli govore što se kupuje, po kojoj cijeni i u kojem stanju. Troškovi dostave izračunavaju se prema težini svakog artikla: artikl s težinom nula šalje se besplatno.</target>
+            </trans-unit>
+            <trans-unit id="7J2LAac">
+                <source>description.guided_step_shop_product_language</source>
+                <target>Neobavezno: jezik na kojem je proizvod napisan, prazno za jezik web-mjesta. Prema njemu se proizvod svrstava u Google Merchant Center feed na svojem jeziku.</target>
+            </trans-unit>
+            <trans-unit id=".QC10dg">
+                <source>description.guided_step_shop_product_medias</source>
+                <target>Slike proizvoda, od kojih prva služi kao minijatura u katalogu.</target>
+            </trans-unit>
+            <trans-unit id="rAyhDoU">
+                <source>description.guided_step_shop_product_new</source>
+                <target>Jedan obrazac za stranicu proizvoda, njezine medije, cijene i blokove oko njih.</target>
+            </trans-unit>
+            <trans-unit id="s3JavaW">
+                <source>description.guided_step_shop_product_open</source>
+                <target>Katalog kakav čita trgovina, bez proizvoda u košu za smeće.</target>
+            </trans-unit>
+            <trans-unit id="pZNb0_8">
+                <source>description.guided_step_shop_product_price</source>
+                <target>Cijena u valuti trgovine, njezina stopa PDV-a, težina koja određuje cijenu paketa i precrtana cijena samo ako se stvarno primjenjivala u posljednjih trideset dana. Artikl iz kataloga knjiga cijenu i datoteku preuzima ondje.</target>
+            </trans-unit>
+            <trans-unit id="nYg2UQS">
+                <source>description.guided_step_shop_product_related_products</source>
+                <target>Neobavezno: proizvodi koji se nude uz ovaj, odabrani ručno dok ih prodaja ne počne predlagati sama.</target>
+            </trans-unit>
+            <trans-unit id=".f2bl.0">
+                <source>description.guided_step_shop_product_report</source>
+                <target>Posjetitelji mogu prijaviti problem na stranici proizvoda ako su prijave otvorene. Ako ostane opća postavka, proizvod slijedi Postavke prijava problema, koje su za proizvode zatvorene dok ih ne otvorite.</target>
+            </trans-unit>
+            <trans-unit id="rBwfZj2">
+                <source>description.guided_step_shop_product_save</source>
+                <target>Stranica je na mreži čim se proizvod spremi, a nije skriven.</target>
+            </trans-unit>
+            <trans-unit id="S_Dijee">
+                <source>description.guided_step_shop_product_social</source>
+                <target>Stupac Društvene mreže za svaki proizvod govori je li rezerviran za skicu objave ili kojeg je datuma objavljen.</target>
+            </trans-unit>
+            <trans-unit id="TL1nzmE">
+                <source>description.guided_step_shop_product_title</source>
+                <target>Ono što posjetitelj najprije čita i od čega se slaže adresa.</target>
+            </trans-unit>
+            <trans-unit id="uwottfS">
+                <source>description.guided_step_shop_template_create_product</source>
+                <target>Novi proizvod, kopiran iz predloška s njegovim tekstovima, artiklima i njihovim prijevodima.</target>
+            </trans-unit>
+            <trans-unit id="XLUKR4d">
+                <source>description.guided_step_shop_template_create_template</source>
+                <target>Proizvod ostaje kakav jest: predložak postaje njegova kopija, skrivena i nikad prikazana na web-mjestu.</target>
+            </trans-unit>
+            <trans-unit id="jtzc1P2">
+                <source>description.guided_step_shop_template_hidden</source>
+                <target>Izrađeni je proizvod skriven: dajte mu naziv i cijene, a zatim ga objavite.</target>
+            </trans-unit>
+            <trans-unit id="0YJ3gDM">
+                <source>description.guided_step_shop_template_open</source>
+                <target>Predložak se izrađuje iz postojećeg proizvoda, nikad iz praznog obrasca.</target>
+            </trans-unit>
+            <trans-unit id="IwyRZoZ">
+                <source>description.guided_step_shop_template_save</source>
+                <target>Predložak se otvara čim se izradi: spremite ga i nalazite se na popisu predložaka.</target>
+            </trans-unit>
+            <trans-unit id="aYdC96C">
+                <source>description.guided_step_shop_template_templates</source>
+                <target>Predlošci imaju vlastiti popis. Isti gumb, u katalogu „Predlošci”, ovdje glasi „Proizvodi” i vraća vas natrag.</target>
+            </trans-unit>
+            <trans-unit id="2_nEywQ">
+                <source>description.guided_step_shop_test_mode_banner</source>
+                <target>Traka na svakoj stranici trgovine govori da se ona još postavlja, a tražilice se do kraja drže podalje - plaćanja imaju vlastiti testni način rada i to su dvije odvojene stvari.</target>
+            </trans-unit>
+            <trans-unit id="gMRdMfy">
+                <source>description.guided_step_shop_test_mode_disable</source>
+                <target>Isti gumb, onog dana kad je katalog spreman za čitanje takav kakav jest: tražilice ponovno mogu čitati trgovinu.</target>
+            </trans-unit>
+            <trans-unit id="JvkgUAk">
+                <source>description.guided_step_shop_test_mode_enable</source>
+                <target>Jedan klik, bez potvrde: trgovina je u testnom načinu rada već od sljedećeg učitavanja stranice.</target>
+            </trans-unit>
+            <trans-unit id="C3SshWm">
+                <source>description.guided_step_shop_test_mode_open</source>
+                <target>Prečac je među ostalima, iznad odjeljaka.</target>
+            </trans-unit>
+            <trans-unit id="5ftpjF_">
+                <source>description.guided_step_shop_translate_action</source>
+                <target>Gumb otvara proizvod izravno na prvom jeziku za prijevod. Pojavljuje se samo ako web-mjesto ima više od jednog jezika.</target>
+            </trans-unit>
+            <trans-unit id="TuGVnPb">
+                <source>description.guided_step_shop_translate_categories</source>
+                <target>Kategorije se prevode istim gumbom, na vlastitom zaslonu: naziv i opis; rečenica dobrodošlice na stranici trgovine prevodi se na vlastitom zaslonu, putem jezičnih kartica.</target>
+            </trans-unit>
+            <trans-unit id="Ufjm5Cj">
+                <source>description.guided_step_shop_translate_description</source>
+                <target>Isti uređivač kao na zaslonu za pisanje: odlomci i poveznice ostaju sačuvani.</target>
+            </trans-unit>
+            <trans-unit id="U.6BPK7">
+                <source>description.guided_step_shop_translate_gift_card_text</source>
+                <target>Rečenica otisnuta na poklon-kartici, kad je proizvod prodaje: na običnom je proizvodu prazna i nema se što prevoditi.</target>
+            </trans-unit>
+            <trans-unit id="m99s1WP">
+                <source>description.guided_step_shop_translate_items</source>
+                <target>Kad proizvod ima varijante, svaka ima vlastiti naslov i opis ispod polja proizvoda: proizvod bez varijanti ne prikazuje nijednu.</target>
+            </trans-unit>
+            <trans-unit id="aaEQErZ">
+                <source>description.guided_step_shop_translate_open</source>
+                <target>Katalog kakav čita trgovina, bez proizvoda u košu za smeće.</target>
+            </trans-unit>
+            <trans-unit id="PKr0.Yx">
+                <source>description.guided_step_shop_translate_save</source>
+                <target>Prijevod je na mreži čim se spremi, na adresi tog jezika.</target>
+            </trans-unit>
+            <trans-unit id="jvGtokx">
+                <source>description.guided_step_shop_translate_tabs</source>
+                <target>Kartice služe za prelazak s jednog jezika na drugi, a prva je ona jezika na kojem je proizvod napisan.</target>
+            </trans-unit>
+            <trans-unit id="eYMlYQ0">
+                <source>description.guided_step_shop_translate_title</source>
+                <target>Naslov u uglatim zagradama onaj je na izvornom jeziku: ostaje prikazan dok se ništa ne upiše.</target>
+            </trans-unit>
+            <trans-unit id="9inURXg">
+                <source>description.guided_step_shop_trash_delete</source>
+                <target>Ovdje „Premjesti u koš za smeće” uklanja proizvod iz trgovine bez ikakva gubitka; označite više proizvoda da biste ih premjestili zajedno.</target>
+            </trans-unit>
+            <trans-unit id="H1.2khY">
+                <source>description.guided_step_shop_trash_delete_permanently</source>
+                <target>Jedini postupak koji nešto uništava: proizvod, njegove slike i datoteke nestaju i nijedna ih narudžba više nikad ne prikazuje. Označite više proizvoda da biste odjednom ispraznili koš za smeće.</target>
+            </trans-unit>
+            <trans-unit id="qsvJO9b">
+                <source>description.guided_step_shop_trash_hidden</source>
+                <target>Već prodani proizvod bolje je ostaviti u košu za smeće nego izbrisati: narudžbe koje ga sadrže i dalje čitaju njegove podatke.</target>
+            </trans-unit>
+            <trans-unit id="8IkkMgb">
+                <source>description.guided_step_shop_trash_open</source>
+                <target>Do koša za smeće dolazi se s popisa kataloga, kao i do postupka kojim se puni.</target>
+            </trans-unit>
+            <trans-unit id="YFUVmZB">
+                <source>description.guided_step_shop_trash_open_bin</source>
+                <target>Isti gumb iz kataloga prikazuje koš za smeće, a u njemu glasi „Proizvodi” i vraća vas natrag.</target>
+            </trans-unit>
+            <trans-unit id="QE39moN">
+                <source>description.guided_step_shop_trash_restore</source>
+                <target>Proizvod se vraća u katalog sa svojim slikama, artiklima i blokovima, skriven u trgovini.</target>
+            </trans-unit>
+            <trans-unit id="GSsAj1F">
+                <source>description.items_oversold</source>
+                <target>Broj artikala plaćenih iznad zalihe: %count% (%items%), jer su dva plaćanja stigla istodobno. Kupci su platili: dopunite zalihu ili vratite novac, a zatim povećajte ograničenje artikla.</target>
+            </trans-unit>
+            <trans-unit id="ZFRC0kd">
+                <source>flash.product_created_from_template</source>
+                <target>Proizvod je izrađen iz predloška. Skriven je dok ga ne objavite.</target>
+            </trans-unit>
+            <trans-unit id="O4ItfqQ">
+                <source>flash.product_deleted_permanently</source>
+                <target>Proizvod je trajno izbrisan, zajedno sa slikama i datotekama.</target>
+            </trans-unit>
+            <trans-unit id="JDH5ZtI">
+                <source>flash.product_duplicated</source>
+                <target>Proizvod je dupliciran: kopija je skica, objavite je kad bude spremna.</target>
+            </trans-unit>
+            <trans-unit id="sX6Y83S">
+                <source>flash.product_restored</source>
+                <target>Proizvod je vraćen: ponovno je skica.</target>
+            </trans-unit>
+            <trans-unit id="4q5Xdl5">
+                <source>flash.shop_test_mode_disabled</source>
+                <target>Trgovina je izišla iz testnog načina rada: traka je nestala s njezinih stranica.</target>
+            </trans-unit>
+            <trans-unit id="KUXhXBZ">
+                <source>flash.shop_test_mode_enabled</source>
+                <target>Trgovina je u testnom načinu rada: svaka stranica upozorava posjetitelja da se ništa stvarno ne prodaje.</target>
+            </trans-unit>
+            <trans-unit id="3cn7PB1">
+                <source>flash.template_created</source>
+                <target>Predložak je izrađen. Ostaje skriven i pojavljuje se samo na popisu predložaka.</target>
+            </trans-unit>
+            <trans-unit id="icfsMlU">
+                <source>label.add</source>
+                <target>Dodaj</target>
+            </trans-unit>
+            <trans-unit id="4jca4DY">
+                <source>label.added</source>
+                <target>dodano!</target>
+            </trans-unit>
+            <trans-unit id="dnzVgba">
+                <source>label.age</source>
+                <target>Dob</target>
+            </trans-unit>
+            <trans-unit id="z7fVVbq">
+                <source>label.age_help</source>
+                <target>Dob kojoj je proizvod namijenjen, samo brojkama: „3-8” ili „15-” od 15 godina nadalje. Objavljuje se u strukturiranim podacima, gdje je tražilice čitaju kao dvije dobi. Od 18 godina kupnja i preuzimanje čekaju provjeru dobi go.cam.</target>
+            </trans-unit>
+            <trans-unit id="DV7pCcB">
+                <source>label.age_verification_required</source>
+                <target>Ovaj je artikl namijenjen samo punoljetnim osobama: vaša će se dob anonimno provjeriti prije plaćanja.</target>
+            </trans-unit>
+            <trans-unit id="Ie8AVhj">
+                <source>label.age_verification_required_title</source>
+                <target>Provjera dobi</target>
+            </trans-unit>
+            <trans-unit id="5bnbli8">
+                <source>label.all_our_items</source>
+                <target>Svi naši artikli</target>
+            </trans-unit>
+            <trans-unit id="nxr_6H5">
+                <source>label.alt</source>
+                <target>Zamjenski tekst</target>
+            </trans-unit>
+            <trans-unit id="UeTGqSs">
+                <source>label.available_at</source>
+                <target>Dostupno od</target>
+            </trans-unit>
+            <trans-unit id="XrZvAsk">
+                <source>label.back_in_stock_buy</source>
+                <target>Pogledaj artikl</target>
+            </trans-unit>
+            <trans-unit id="WxB5Tgi">
+                <source>label.back_in_stock_hurry</source>
+                <target>Zaliha je ograničena, a možda ga ne čekate samo vi.</target>
+            </trans-unit>
+            <trans-unit id="DIPbXuM">
+                <source>label.back_in_stock_intro</source>
+                <target>Dobra vijest: %item% ponovno je na zalihi.</target>
+            </trans-unit>
+            <trans-unit id="TLMbvEy">
+                <source>label.back_in_stock_subject</source>
+                <target>Artikl koji ste čekali ponovno je dostupan</target>
+            </trans-unit>
+            <trans-unit id="lkLY3G1">
+                <source>label.back_in_stock_unsubscribe</source>
+                <target>Ovu poruku primate jer ste zatražili obavijest. Ako je više ne želite primati: %url%</target>
+            </trans-unit>
+            <trans-unit id="TljQEOV">
+                <source>label.block_all_categories</source>
+                <target>Sve kategorije</target>
+            </trans-unit>
+            <trans-unit id="T1dbw2.">
+                <source>label.block_button_type</source>
+                <target>Stil gumba</target>
+            </trans-unit>
+            <trans-unit id="8T9Q76Z">
+                <source>label.block_categories</source>
+                <target>Kategorije proizvoda</target>
+            </trans-unit>
+            <trans-unit id="g7.CWul">
+                <source>label.block_categories_description</source>
+                <target>Poveznice na kategorije trgovine</target>
+            </trans-unit>
+            <trans-unit id="xzaPeIL">
+                <source>label.block_category</source>
+                <target>Kategorija</target>
+            </trans-unit>
+            <trans-unit id="jBqMGEW">
+                <source>label.block_current_product</source>
+                <target>Proizvod s te stranice</target>
+            </trans-unit>
+            <trans-unit id="M1RweXW">
+                <source>label.block_display_more</source>
+                <target>Prikaži poveznicu na trgovinu</target>
+            </trans-unit>
+            <trans-unit id="cP2CsoT">
+                <source>label.block_gift_cards</source>
+                <target>Poklon-kartice</target>
+            </trans-unit>
+            <trans-unit id="mjalnkx">
+                <source>label.block_gift_cards_description</source>
+                <target>Poklon-kartice trgovine: po jedna slika za svaku karticu, a ispod nje iznosi za koje se može kupiti.</target>
+            </trans-unit>
+            <trans-unit id="AvLaFXa">
+                <source>label.block_max_categories</source>
+                <target>Broj kategorija (prazno = sve)</target>
+            </trans-unit>
+            <trans-unit id="wgQu.La">
+                <source>label.block_max_gift_cards</source>
+                <target>Najveći broj kartica</target>
+            </trans-unit>
+            <trans-unit id="FFJPcCX">
+                <source>label.block_max_products</source>
+                <target>Broj proizvoda (prazno = svi)</target>
+            </trans-unit>
+            <trans-unit id="U5gqEF2">
+                <source>label.block_product</source>
+                <target>Proizvod</target>
+            </trans-unit>
+            <trans-unit id="ZtuPw0_">
+                <source>label.block_product_button</source>
+                <target>Gumb proizvoda</target>
+            </trans-unit>
+            <trans-unit id="buEhDpE">
+                <source>label.block_product_button_description</source>
+                <target>Gumb čiji natpis i poveznica slijede proizvod</target>
+            </trans-unit>
+            <trans-unit id="3LW4Kah">
+                <source>label.block_product_card</source>
+                <target>Kartica proizvoda</target>
+            </trans-unit>
+            <trans-unit id="1m83wTE">
+                <source>label.block_product_card_description</source>
+                <target>Jedan proizvod, prikazan kao kartica koja vodi na njegovu stranicu</target>
+            </trans-unit>
+            <trans-unit id=".ZS668G">
+                <source>label.block_product_items</source>
+                <target>Artikli za prodaju</target>
+            </trans-unit>
+            <trans-unit id="qF0bkue">
+                <source>label.block_product_items_description</source>
+                <target>Tablica za kupnju proizvoda, smještena gdje god želite na njegovoj stranici</target>
+            </trans-unit>
+            <trans-unit id="M2HJM9A">
+                <source>label.block_product_placeholder</source>
+                <target>Odaberi proizvod</target>
+            </trans-unit>
+            <trans-unit id="wvDp88C">
+                <source>label.block_product_slider</source>
+                <target>Dijaprojekcija proizvoda</target>
+            </trans-unit>
+            <trans-unit id="KP8ygtO">
+                <source>label.block_product_slider_description</source>
+                <target>Mediji proizvoda u dijaprojekciji</target>
+            </trans-unit>
+            <trans-unit id="MIGNXDd">
+                <source>label.block_products</source>
+                <target>Proizvodi</target>
+            </trans-unit>
+            <trans-unit id="R6y5MiJ">
+                <source>label.block_products_description</source>
+                <target>Mreža proizvoda trgovine, ograničena na jednu kategoriju ili ne</target>
+            </trans-unit>
+            <trans-unit id="LUKicrM">
+                <source>label.block_random</source>
+                <target>Nasumičan odabir</target>
+            </trans-unit>
+            <trans-unit id="4NOZSN2">
+                <source>label.block_recommendations</source>
+                <target>Preporuke</target>
+            </trans-unit>
+            <trans-unit id="FktY3PT">
+                <source>label.block_recommendations_description</source>
+                <target>Proizvodi kupljeni s ovim, prema izračunanim srodnostima</target>
+            </trans-unit>
+            <trans-unit id="GIo47B4">
+                <source>label.block_search</source>
+                <target>Pretraživanje proizvoda</target>
+            </trans-unit>
+            <trans-unit id="lxoEvbJ">
+                <source>label.block_search_description</source>
+                <target>Pretraživanje trgovine s trenutačnim rezultatima, ograničeno na jednu kategoriju ili ne</target>
+            </trans-unit>
+            <trans-unit id="SN2n7ci">
+                <source>label.block_slide_duration</source>
+                <target>Trajanje između slajdova (ms, 0 = ručno)</target>
+            </trans-unit>
+            <trans-unit id="t9d9.Qz">
+                <source>label.block_title</source>
+                <target>Naslov (neobavezno)</target>
+            </trans-unit>
+            <trans-unit id="OncQEBy">
+                <source>label.blocks</source>
+                <target>Blokovi</target>
+            </trans-unit>
+            <trans-unit id="Ee8zzIz">
+                <source>label.brand</source>
+                <target>Brend</target>
+            </trans-unit>
+            <trans-unit id="8jIsWJl">
+                <source>label.brand_help</source>
+                <target>Proizvođač proizvoda, objavljen u strukturiranim podacima. Ostavite prazno za proizvod koji sami izrađujete: umjesto toga objavljuje se ime trgovine.</target>
+            </trans-unit>
+            <trans-unit id="eCcX0_G">
+                <source>label.breadcrumb</source>
+                <target>Navigacijski put</target>
+            </trans-unit>
+            <trans-unit id="7qqvm2o">
+                <source>label.categories</source>
+                <target>Kategorije</target>
+            </trans-unit>
+            <trans-unit id="xS4pB3k">
+                <source>label.category</source>
+                <target>Kategorija</target>
+            </trans-unit>
+            <trans-unit id="pVZ2WV6">
+                <source>label.category_shop</source>
+                <target>Trgovina</target>
+            </trans-unit>
+            <trans-unit id="YdNIBMP">
+                <source>label.coming_soon</source>
+                <target>Uskoro</target>
+            </trans-unit>
+            <trans-unit id="eyjXZ2b">
+                <source>label.copy_suffix</source>
+                <target>(kopija)</target>
+            </trans-unit>
+            <trans-unit id="emPIlPf">
+                <source>label.creation</source>
+                <target>Stvaranje</target>
+            </trans-unit>
+            <trans-unit id="N05sbUe">
+                <source>label.danger</source>
+                <target>Opasnost</target>
+            </trans-unit>
+            <trans-unit id="Zb4xuOb">
+                <source>label.description</source>
+                <target>Opis</target>
+            </trans-unit>
+            <trans-unit id="1wB4t69">
+                <source>label.digital</source>
+                <target>Digitalno</target>
+            </trans-unit>
+            <trans-unit id="SEjSKCY">
+                <source>label.discount</source>
+                <target>-%discount% %</target>
+            </trans-unit>
+            <trans-unit id="tLGn0en">
+                <source>label.download</source>
+                <target>Preuzmi</target>
+            </trans-unit>
+            <trans-unit id="_Z0psnt">
+                <source>label.download_information</source>
+                <target>Informacije o preuzimanju</target>
+            </trans-unit>
+            <trans-unit id="geEr8ry">
+                <source>label.download_link_expired</source>
+                <target>Poveznica za preuzimanje je istekla</target>
+            </trans-unit>
+            <trans-unit id="J2sBc_e">
+                <source>label.export</source>
+                <target>Izvezi</target>
+            </trans-unit>
+            <trans-unit id="LHpZe.c">
+                <source>label.fieldset_this_language</source>
+                <target>Na ovom jeziku (%language%)</target>
+            </trans-unit>
+            <trans-unit id="p8XUdUk">
+                <source>label.fieldset_this_language_help</source>
+                <target>Ovi tekstovi pripadaju samo ovom jeziku. Ostala polja — cijena, zaliha, slug, oznake — svugdje su jednaka i mijenjaju se na zaslonu izvornog jezika.</target>
+            </trans-unit>
+            <trans-unit id="DmcAvc0">
+                <source>label.file</source>
+                <target>Datoteka</target>
+            </trans-unit>
+            <trans-unit id="1J381v2">
+                <source>label.filter</source>
+                <target>Filtriraj</target>
+            </trans-unit>
+            <trans-unit id="ap5KV_I">
+                <source>label.filter_all</source>
+                <target>Sve</target>
+            </trans-unit>
+            <trans-unit id="jOstOiY">
+                <source>label.filter_format</source>
+                <target>Format</target>
+            </trans-unit>
+            <trans-unit id="ufhAi57">
+                <source>label.filter_price</source>
+                <target>Cijena</target>
+            </trans-unit>
+            <trans-unit id="fwFmRBN">
+                <source>label.filter_price_from</source>
+                <target>%price% i više</target>
+            </trans-unit>
+            <trans-unit id="KARfNTn">
+                <source>label.filter_reset</source>
+                <target>Prikaži sve</target>
+            </trans-unit>
+            <trans-unit id="NZdbUrp">
+                <source>label.filter_stock</source>
+                <target>Dostupnost</target>
+            </trans-unit>
+            <trans-unit id="5fKBYyp">
+                <source>label.filter_stock_available</source>
+                <target>Samo na zalihi</target>
+            </trans-unit>
+            <trans-unit id="LZ7Ha2O">
+                <source>label.free</source>
+                <target>Besplatno</target>
+            </trans-unit>
+            <trans-unit id="7YaoZJJ">
+                <source>label.from_price</source>
+                <target>Od</target>
+            </trans-unit>
+            <trans-unit id="r5welbx">
+                <source>label.gift_card_design</source>
+                <target>Poklon-kartica</target>
+            </trans-unit>
+            <trans-unit id="EDgPVIX">
+                <source>label.gift_card_design_help</source>
+                <target>Ono što je otisnuto na kartici koju prodaje ovaj proizvod: njegova prva slika služi kao izgled, a svaki njegov artikl nosi iznos. Na običnom proizvodu ostavite kako jest.</target>
+            </trans-unit>
+            <trans-unit id="EiewWBg">
+                <source>label.gift_card_scratch</source>
+                <target>Polje za struganje</target>
+            </trans-unit>
+            <trans-unit id="M0JOyeu">
+                <source>label.gift_card_scratch_help</source>
+                <target>Kôd je skriven ispod polja za struganje na poleđini, a od poslužitelja se traži tek kad se sastruže. Ako poništite oznaku, kôd se otiskuje izravno na karticu, pa ga vidi i robot koji u aplikaciji za poruke izrađuje pregled poveznice.</target>
+            </trans-unit>
+            <trans-unit id="tP8Gg41">
+                <source>label.gift_card_text</source>
+                <target>Tekst na prednjoj strani</target>
+            </trans-unit>
+            <trans-unit id="z7IoaXV">
+                <source>label.gift_card_text_help</source>
+                <target>Nekoliko riječi otisnutih na kartici, uz logotip i iznos — „Poklon-bon”, „Sretan rođendan”…</target>
+            </trans-unit>
+            <trans-unit id="aqFhRmn">
+                <source>label.gift_card_value</source>
+                <target>Vrijednost poklon-kartice</target>
+            </trans-unit>
+            <trans-unit id="xC2sMYE">
+                <source>label.gift_card_value_help</source>
+                <target>Ostavite prazno osim ako je ovaj artikl poklon-kartica: kartica se tada izrađuje pri plaćanju narudžbe, s vlastitim kodom. PDV ostavite na 0 — višenamjenski bon oporezuje se pri korištenju, a ne pri prodaji</target>
+            </trans-unit>
+            <trans-unit id="ZW.3SN3">
+                <source>label.gtin</source>
+                <target>Crtični kôd (EAN, ISBN)</target>
+            </trans-unit>
+            <trans-unit id="yvlKrPv">
+                <source>label.gtin_help</source>
+                <target>8 do 14 znamenki crtičnog koda proizvoda. Za knjigu njezin ISBN-13. Ostavite prazno ako ga proizvod nema.</target>
+            </trans-unit>
+            <trans-unit id="bVtG53a">
+                <source>label.guided_project_shop_category</source>
+                <target>Izradi kategoriju</target>
+            </trans-unit>
+            <trans-unit id="d8GTKJp">
+                <source>label.guided_project_shop_downloadable</source>
+                <target>Prodaj datoteku</target>
+            </trans-unit>
+            <trans-unit id="bpfsgpt">
+                <source>label.guided_project_shop_export</source>
+                <target>Premjesti katalog</target>
+            </trans-unit>
+            <trans-unit id="P8YzNaU">
+                <source>label.guided_project_shop_gift_card</source>
+                <target>Prodaj poklon-karticu</target>
+            </trans-unit>
+            <trans-unit id="gZ3jzsI">
+                <source>label.guided_project_shop_index</source>
+                <target>Podesi stranicu trgovine</target>
+            </trans-unit>
+            <trans-unit id="rBSB7eg">
+                <source>label.guided_project_shop_merchant_feed</source>
+                <target>Objavi na Google Shoppingu</target>
+            </trans-unit>
+            <trans-unit id="2sYUII0">
+                <source>label.guided_project_shop_product</source>
+                <target>Izradi proizvod</target>
+            </trans-unit>
+            <trans-unit id="2GVEjXl">
+                <source>label.guided_project_shop_template</source>
+                <target>Izradi proizvode iz predloška</target>
+            </trans-unit>
+            <trans-unit id="WhDofZ9">
+                <source>label.guided_project_shop_test_mode</source>
+                <target>Isprobaj trgovinu</target>
+            </trans-unit>
+            <trans-unit id="zdcDI0T">
+                <source>label.guided_project_shop_translate</source>
+                <target>Prevedi proizvod</target>
+            </trans-unit>
+            <trans-unit id="f2dRMLi">
+                <source>label.guided_project_shop_trash</source>
+                <target>Premjesti proizvod u koš za smeće</target>
+            </trans-unit>
+            <trans-unit id="d71lE0c">
+                <source>label.guided_step_shop_category_description</source>
+                <target>Predstavi kategoriju</target>
+            </trans-unit>
+            <trans-unit id="aWe3xga">
+                <source>label.guided_step_shop_category_empty</source>
+                <target>Zasad ostaje nevidljiva</target>
+            </trans-unit>
+            <trans-unit id="e.hxEVI">
+                <source>label.guided_step_shop_category_name</source>
+                <target>Daj joj naziv</target>
+            </trans-unit>
+            <trans-unit id="oKer7Gx">
+                <source>label.guided_step_shop_category_new</source>
+                <target>Dodaj kategoriju</target>
+            </trans-unit>
+            <trans-unit id="OxpTZ9Q">
+                <source>label.guided_step_shop_category_open</source>
+                <target>Otvori kategorije</target>
+            </trans-unit>
+            <trans-unit id="AOTLOTi">
+                <source>label.guided_step_shop_category_position</source>
+                <target>Odredi joj mjesto</target>
+            </trans-unit>
+            <trans-unit id="thmhdk.">
+                <source>label.guided_step_shop_category_save</source>
+                <target>Spremi</target>
+            </trans-unit>
+            <trans-unit id="afo3Ksr">
+                <source>label.guided_step_shop_category_slug</source>
+                <target>Provjeri adresu</target>
+            </trans-unit>
+            <trans-unit id="7TUdmbB">
+                <source>label.guided_step_shop_downloadable_delivery</source>
+                <target>Što kupac prima</target>
+            </trans-unit>
+            <trans-unit id="4sbtZMI">
+                <source>label.guided_step_shop_downloadable_edit</source>
+                <target>Uredi proizvod</target>
+            </trans-unit>
+            <trans-unit id="P7H0iG3">
+                <source>label.guided_step_shop_downloadable_file</source>
+                <target>Priloži datoteku</target>
+            </trans-unit>
+            <trans-unit id="gLtawPH">
+                <source>label.guided_step_shop_downloadable_items</source>
+                <target>Spusti se do artikala</target>
+            </trans-unit>
+            <trans-unit id="yvQD0p3">
+                <source>label.guided_step_shop_downloadable_open</source>
+                <target>Otvori proizvode</target>
+            </trans-unit>
+            <trans-unit id="S9Cx7Hm">
+                <source>label.guided_step_shop_downloadable_save</source>
+                <target>Spremi</target>
+            </trans-unit>
+            <trans-unit id="pMdzJwT">
+                <source>label.guided_step_shop_export_import</source>
+                <target>Učitaj je drugdje</target>
+            </trans-unit>
+            <trans-unit id="mhHJ4B3">
+                <source>label.guided_step_shop_export_open</source>
+                <target>Otvori proizvode</target>
+            </trans-unit>
+            <trans-unit id="rCJY.BL">
+                <source>label.guided_step_shop_export_run</source>
+                <target>Izvezi odabrano</target>
+            </trans-unit>
+            <trans-unit id="XTyOQIo">
+                <source>label.guided_step_shop_export_select</source>
+                <target>Označi što se izvozi</target>
+            </trans-unit>
+            <trans-unit id="kkwVB_a">
+                <source>label.guided_step_shop_gift_card_edit</source>
+                <target>Uredi proizvod</target>
+            </trans-unit>
+            <trans-unit id="ztA9Kf_">
+                <source>label.guided_step_shop_gift_card_issued</source>
+                <target>Kôd se izrađuje pri prodaji</target>
+            </trans-unit>
+            <trans-unit id="54Y3h4V">
+                <source>label.guided_step_shop_gift_card_open</source>
+                <target>Otvori proizvode</target>
+            </trans-unit>
+            <trans-unit id="p8YtOBM">
+                <source>label.guided_step_shop_gift_card_save</source>
+                <target>Spremi</target>
+            </trans-unit>
+            <trans-unit id="sDysCA4">
+                <source>label.guided_step_shop_gift_card_scratch</source>
+                <target>Sakrij kôd</target>
+            </trans-unit>
+            <trans-unit id="uPmDrcm">
+                <source>label.guided_step_shop_gift_card_text</source>
+                <target>Napiši što se na njoj otiskuje</target>
+            </trans-unit>
+            <trans-unit id="AlQ0guP">
+                <source>label.guided_step_shop_gift_card_value</source>
+                <target>Odredi koliko vrijedi</target>
+            </trans-unit>
+            <trans-unit id="_v.Xu6a">
+                <source>label.guided_step_shop_index_blocks</source>
+                <target>Složi ono što stoji iznad popisa</target>
+            </trans-unit>
+            <trans-unit id="OLl8Za1">
+                <source>label.guided_step_shop_index_intro</source>
+                <target>Napiši rečenicu dobrodošlice</target>
+            </trans-unit>
+            <trans-unit id="75vppuM">
+                <source>label.guided_step_shop_index_open</source>
+                <target>Otvori stranicu trgovine</target>
+            </trans-unit>
+            <trans-unit id="Rt97UtT">
+                <source>label.guided_step_shop_index_save</source>
+                <target>Spremi</target>
+            </trans-unit>
+            <trans-unit id="ltMnaKm">
+                <source>label.guided_step_shop_merchant_feed_open</source>
+                <target>Otvori stranicu trgovine</target>
+            </trans-unit>
+            <trans-unit id="2lSNS9P">
+                <source>label.guided_step_shop_merchant_feed_paste</source>
+                <target>Predaj ih Merchant Centeru</target>
+            </trans-unit>
+            <trans-unit id="u9YjcFD">
+                <source>label.guided_step_shop_merchant_feed_urls</source>
+                <target>Zabilježi adrese</target>
+            </trans-unit>
+            <trans-unit id="ou2A4o9">
+                <source>label.guided_step_shop_product_age</source>
+                <target>Navedi kome je namijenjen</target>
+            </trans-unit>
+            <trans-unit id="YGYOF33">
+                <source>label.guided_step_shop_product_available_at</source>
+                <target>Navedi od kada je dostupan</target>
+            </trans-unit>
+            <trans-unit id="D2tTqXZ">
+                <source>label.guided_step_shop_product_brand</source>
+                <target>Navedi brend</target>
+            </trans-unit>
+            <trans-unit id="yLR4.BL">
+                <source>label.guided_step_shop_product_categories</source>
+                <target>Razvrstaj ga</target>
+            </trans-unit>
+            <trans-unit id="utAk51k">
+                <source>label.guided_step_shop_product_description</source>
+                <target>Opiši ga</target>
+            </trans-unit>
+            <trans-unit id=".Yx97JL">
+                <source>label.guided_step_shop_product_hidden</source>
+                <target>Prikaži ga</target>
+            </trans-unit>
+            <trans-unit id="LiJ8rGX">
+                <source>label.guided_step_shop_product_item_add</source>
+                <target>Dodaj prvi artikl</target>
+            </trans-unit>
+            <trans-unit id="uyINRLX">
+                <source>label.guided_step_shop_product_items</source>
+                <target>Spusti se do artikala</target>
+            </trans-unit>
+            <trans-unit id="hYGUKMW">
+                <source>label.guided_step_shop_product_language</source>
+                <target>Navedi mu jezik</target>
+            </trans-unit>
+            <trans-unit id="KkZxe54">
+                <source>label.guided_step_shop_product_medias</source>
+                <target>Dodaj mu slike</target>
+            </trans-unit>
+            <trans-unit id="TmM1lIv">
+                <source>label.guided_step_shop_product_new</source>
+                <target>Dodaj proizvod</target>
+            </trans-unit>
+            <trans-unit id="zV2NlP6">
+                <source>label.guided_step_shop_product_open</source>
+                <target>Otvori proizvode</target>
+            </trans-unit>
+            <trans-unit id="vXhca05">
+                <source>label.guided_step_shop_product_price</source>
+                <target>Upiši mu cijenu</target>
+            </trans-unit>
+            <trans-unit id="Xu75FUa">
+                <source>label.guided_step_shop_product_related_products</source>
+                <target>Poveži s njim druge proizvode</target>
+            </trans-unit>
+            <trans-unit id="hoMM4Xh">
+                <source>label.guided_step_shop_product_report</source>
+                <target>Otvori ili zatvori prijave problema</target>
+            </trans-unit>
+            <trans-unit id="7ozDsTN">
+                <source>label.guided_step_shop_product_save</source>
+                <target>Spremi</target>
+            </trans-unit>
+            <trans-unit id="Q4vQ_4v">
+                <source>label.guided_step_shop_product_social</source>
+                <target>Prati objave</target>
+            </trans-unit>
+            <trans-unit id="XvTng1B">
+                <source>label.guided_step_shop_product_title</source>
+                <target>Daj mu naslov</target>
+            </trans-unit>
+            <trans-unit id="OTGhWr8">
+                <source>label.guided_step_shop_template_create_product</source>
+                <target>Izradi proizvod</target>
+            </trans-unit>
+            <trans-unit id="8Fnm3x5">
+                <source>label.guided_step_shop_template_create_template</source>
+                <target>Izradi predložak</target>
+            </trans-unit>
+            <trans-unit id="kPqi1O0">
+                <source>label.guided_step_shop_template_hidden</source>
+                <target>Što još preostaje</target>
+            </trans-unit>
+            <trans-unit id="dtvuL0_">
+                <source>label.guided_step_shop_template_open</source>
+                <target>Otvori proizvode</target>
+            </trans-unit>
+            <trans-unit id="arKHINE">
+                <source>label.guided_step_shop_template_save</source>
+                <target>Spremi predložak</target>
+            </trans-unit>
+            <trans-unit id="VF89UIS">
+                <source>label.guided_step_shop_template_templates</source>
+                <target>Popis predložaka</target>
+            </trans-unit>
+            <trans-unit id="kPFMCJm">
+                <source>label.guided_step_shop_test_mode_banner</source>
+                <target>Što posjetitelj vidi</target>
+            </trans-unit>
+            <trans-unit id="rMwDa3p">
+                <source>label.guided_step_shop_test_mode_disable</source>
+                <target>Isključi ga</target>
+            </trans-unit>
+            <trans-unit id="ncTi9Ee">
+                <source>label.guided_step_shop_test_mode_enable</source>
+                <target>Uključi testni način rada</target>
+            </trans-unit>
+            <trans-unit id=".HMBUIL">
+                <source>label.guided_step_shop_test_mode_open</source>
+                <target>Vrati se na nadzornu ploču</target>
+            </trans-unit>
+            <trans-unit id="ZNCpc6S">
+                <source>label.guided_step_shop_translate_action</source>
+                <target>Otvori jezični zaslon</target>
+            </trans-unit>
+            <trans-unit id="ohM2pqm">
+                <source>label.guided_step_shop_translate_categories</source>
+                <target>Prevedi kategorije</target>
+            </trans-unit>
+            <trans-unit id="f3bDFuK">
+                <source>label.guided_step_shop_translate_description</source>
+                <target>Prevedi opis</target>
+            </trans-unit>
+            <trans-unit id="3x74kY8">
+                <source>label.guided_step_shop_translate_gift_card_text</source>
+                <target>Prevedi tekst na prednjoj strani</target>
+            </trans-unit>
+            <trans-unit id="8fCzjaA">
+                <source>label.guided_step_shop_translate_items</source>
+                <target>Prevedi varijante</target>
+            </trans-unit>
+            <trans-unit id="x1sfH28">
+                <source>label.guided_step_shop_translate_open</source>
+                <target>Otvori proizvode</target>
+            </trans-unit>
+            <trans-unit id="ZkNXOtY">
+                <source>label.guided_step_shop_translate_save</source>
+                <target>Spremi</target>
+            </trans-unit>
+            <trans-unit id="9IyHkew">
+                <source>label.guided_step_shop_translate_tabs</source>
+                <target>Odaberi jezik</target>
+            </trans-unit>
+            <trans-unit id="GOW__Q1">
+                <source>label.guided_step_shop_translate_title</source>
+                <target>Prevedi naslov</target>
+            </trans-unit>
+            <trans-unit id="4SpgxyJ">
+                <source>label.guided_step_shop_trash_delete</source>
+                <target>Premjesti proizvod u koš za smeće</target>
+            </trans-unit>
+            <trans-unit id="fSnPCms">
+                <source>label.guided_step_shop_trash_delete_permanently</source>
+                <target>Trajno ga izbriši</target>
+            </trans-unit>
+            <trans-unit id="KajQ_4C">
+                <source>label.guided_step_shop_trash_hidden</source>
+                <target>Što ostaje iza njega</target>
+            </trans-unit>
+            <trans-unit id="tcZMvCK">
+                <source>label.guided_step_shop_trash_open</source>
+                <target>Otvori proizvode</target>
+            </trans-unit>
+            <trans-unit id=".cJxouw">
+                <source>label.guided_step_shop_trash_open_bin</source>
+                <target>Otvori koš za smeće</target>
+            </trans-unit>
+            <trans-unit id="SpILA5w">
+                <source>label.guided_step_shop_trash_restore</source>
+                <target>Vrati proizvod</target>
+            </trans-unit>
+            <trans-unit id="i0R_Ccz">
+                <source>label.health_check_advice_shop_offender</source>
+                <target>%item% - %info%</target>
+            </trans-unit>
+            <trans-unit id="oRug2g0">
+                <source>label.health_check_advice_shop_offenders</source>
+                <target>Obuhvaćeni artikli ili narudžbe (%count%)</target>
+            </trans-unit>
+            <trans-unit id="szrFxJp">
+                <source>label.health_check_product_json_ld_call_failed</source>
+                <target>Stranicu proizvoda nije moguće pročitati: %message%</target>
+            </trans-unit>
+            <trans-unit id="Jkjh7Sw">
+                <source>label.health_check_product_json_ld_invalid</source>
+                <target>Broj blokova strukturiranih podataka na stranici koji nisu čitljivi: %count%</target>
+            </trans-unit>
+            <trans-unit id="noGS144">
+                <source>label.health_check_product_json_ld_missing</source>
+                <target>Stranica ne sadrži nikakve strukturirane podatke</target>
+            </trans-unit>
+            <trans-unit id="4wrZju5">
+                <source>label.health_check_product_json_ld_no_product</source>
+                <target>Stranica sadrži strukturirane podatke, ali nijedan ne opisuje Product</target>
+            </trans-unit>
+            <trans-unit id="98zF3XC">
+                <source>label.health_check_product_json_ld_ok</source>
+                <target>Strukturirani podaci Product poslužuju se i čitljivi su</target>
+            </trans-unit>
+            <trans-unit id="9GvdsG5">
+                <source>label.health_check_product_not_served</source>
+                <target>Stranica proizvoda ne odgovara - na njoj se ništa nije moglo pročitati</target>
+            </trans-unit>
+            <trans-unit id="xRdjOuQ">
+                <source>label.health_check_shop_check_failed</source>
+                <target>Provjera se nije mogla izvršiti: %message%</target>
+            </trans-unit>
+            <trans-unit id="bNPHxzr">
+                <source>label.health_check_shop_free_items</source>
+                <target>Artikli u prodaji s cijenom nula</target>
+            </trans-unit>
+            <trans-unit id="aSacsVA">
+                <source>label.health_check_shop_free_items_ko</source>
+                <target>Broj artikala u prodaji s cijenom nula: %count% - namjerno ili je cijena izbrisana pri izmjeni</target>
+            </trans-unit>
+            <trans-unit id="NStsOv5">
+                <source>label.health_check_shop_free_items_ok</source>
+                <target>Svaki artikl u prodaji ima cijenu</target>
+            </trans-unit>
+            <trans-unit id="7IVzSaj">
+                <source>label.health_check_shop_free_items_skipped</source>
+                <target>Besplatno je pravilo ovog kataloga, a ne iznimka - ništa se ne prijavljuje</target>
+            </trans-unit>
+            <trans-unit id="Itd3h6w">
+                <source>label.health_check_shop_oversold_items</source>
+                <target>Artikli prodani iznad zalihe</target>
+            </trans-unit>
+            <trans-unit id="pR8rRwm">
+                <source>label.health_check_shop_oversold_items_ko</source>
+                <target>Broj artikala naručenih više puta od prijavljene zalihe: %count%</target>
+            </trans-unit>
+            <trans-unit id="P6GVvVg">
+                <source>label.health_check_shop_oversold_items_ok</source>
+                <target>Nijedan artikl nije prodan iznad prijavljene zalihe</target>
+            </trans-unit>
+            <trans-unit id="ZdGNSXY">
+                <source>label.health_check_shop_undelivered_downloads</source>
+                <target>Plaćene, a nikad isporučene datoteke</target>
+            </trans-unit>
+            <trans-unit id="ubtWEl4">
+                <source>label.health_check_shop_undelivered_downloads_ko</source>
+                <target>Broj plaćenih narudžbi čije datoteke nikad nisu ni kopirane ni poslane: %count%</target>
+            </trans-unit>
+            <trans-unit id=".5Y0OQS">
+                <source>label.health_check_shop_undelivered_downloads_ok</source>
+                <target>Svaka nedavna narudžba koja sadrži datoteku isporučena je</target>
+            </trans-unit>
+            <trans-unit id="w3xdU2K">
+                <source>label.hidden</source>
+                <target>Skriveno</target>
+            </trans-unit>
+            <trans-unit id="cBE2pj8">
+                <source>label.in_stock</source>
+                <target>Na zalihi</target>
+            </trans-unit>
+            <trans-unit id="8iYpE_k">
+                <source>label.info_merchant_feed</source>
+                <target>Google Merchant Center feed: adresa koju treba dati Merchant Centeru, po jedna za svaki jezik na kojem su proizvodi napisani.</target>
+            </trans-unit>
+            <trans-unit id="Z80EvFO">
+                <source>label.info_merchant_feed_no_site_url</source>
+                <target>Najprije konfigurirajte adresu web-mjesta: Merchant Center prihvaća samo potpune adrese.</target>
+            </trans-unit>
+            <trans-unit id="Mvnz8pI">
+                <source>label.info_product</source>
+                <target>Proizvodi se u trgovini prikazuju po rastućem položaju, a zatim po naslovu.</target>
+            </trans-unit>
+            <trans-unit id="P5Cp_XO">
+                <source>label.info_product_category</source>
+                <target>Kategorija okuplja proizvode; u trgovini se pojavljuje čim sadrži barem jedan proizvod.</target>
+            </trans-unit>
+            <trans-unit id="rPP0uTJ">
+                <source>label.info_shop_index</source>
+                <target>Početna stranica trgovine: ono što govori iznad kategorija i proizvoda koje navodi, složeno od istih blokova kao stranica proizvoda.</target>
+            </trans-unit>
+            <trans-unit id="EkFFPCh">
+                <source>label.info_shop_link</source>
+                <target>Svi naši artikli, za naručivanje na mreži i dostavu na vašu adresu.</target>
+            </trans-unit>
+            <trans-unit id="OCHL2hS">
+                <source>label.info_templates</source>
+                <target>Predložak se nikad ne prikazuje na web-mjestu. Služi za izradu proizvoda koji preuzimaju njegove tekstove, artikle i njihove prijevode: upotrijebite „Izradi proizvod”. Za izradu predloška upotrijebite „Izradi predložak” na proizvodu.</target>
+            </trans-unit>
+            <trans-unit id="Bw6Jk.r">
+                <source>label.item_already_downloaded</source>
+                <target>Artikl je već preuzet</target>
+            </trans-unit>
+            <trans-unit id="efI46hE">
+                <source>label.item_condition</source>
+                <target>Stanje</target>
+            </trans-unit>
+            <trans-unit id="Azkfjys">
+                <source>label.item_condition_damaged</source>
+                <target>Oštećeno</target>
+            </trans-unit>
+            <trans-unit id="eacC..I">
+                <source>label.item_condition_help</source>
+                <target>Objavljuje se u strukturiranim podacima za tražilice; ostavite prazno ako ne želite ništa navesti</target>
+            </trans-unit>
+            <trans-unit id="ndY2DFJ">
+                <source>label.item_condition_new</source>
+                <target>Novo</target>
+            </trans-unit>
+            <trans-unit id="6L2Rnvd">
+                <source>label.item_condition_refurbished</source>
+                <target>Obnovljeno</target>
+            </trans-unit>
+            <trans-unit id="4lbhnme">
+                <source>label.item_condition_unstated</source>
+                <target>Nije navedeno</target>
+            </trans-unit>
+            <trans-unit id="oc.sz5_">
+                <source>label.item_condition_used</source>
+                <target>Rabljeno</target>
+            </trans-unit>
+            <trans-unit id="HBJI6qv">
+                <source>label.items</source>
+                <target>Artikli</target>
+            </trans-unit>
+            <trans-unit id="yPxrlYW">
+                <source>label.items_oversold</source>
+                <target>Artikli prodani iznad zalihe</target>
+            </trans-unit>
+            <trans-unit id="Ogsv.lD">
+                <source>label.language</source>
+                <target>Jezik</target>
+            </trans-unit>
+            <trans-unit id="metSQ0G">
+                <source>label.language_help</source>
+                <target>Jezik na kojem je proizvod napisan. Prazno za jezik web-mjesta; knjiga ga dobiva iz vlastitih podataka. Razdvaja Google Merchant Center feed po jezicima.</target>
+            </trans-unit>
+            <trans-unit id="d9tKXhO">
+                <source>label.limited_quantity</source>
+                <target>Ograničena količina</target>
+            </trans-unit>
+            <trans-unit id="1Sq15Xv">
+                <source>label.limited_quantity_help</source>
+                <target>Ostavite prazno za neograničenu zalihu, upišite 0 da biste artikl trajno povukli iz prodaje</target>
+            </trans-unit>
+            <trans-unit id="ut_.nR5">
+                <source>label.link</source>
+                <target>Poveznica</target>
+            </trans-unit>
+            <trans-unit id="knMSD8.">
+                <source>label.load_more</source>
+                <target>Prikaži još proizvoda</target>
+            </trans-unit>
+            <trans-unit id="hC0xs1.">
+                <source>label.media</source>
+                <target>Mediji</target>
+            </trans-unit>
+            <trans-unit id="baXk6pr">
+                <source>label.modification</source>
+                <target>Izmjena</target>
+            </trans-unit>
+            <trans-unit id="aSiMEIt">
+                <source>label.name</source>
+                <target>Naziv</target>
+            </trans-unit>
+            <trans-unit id="0Bj82Az">
+                <source>label.new</source>
+                <target>Nova</target>
+            </trans-unit>
+            <trans-unit id="UQZLyZO">
+                <source>label.no_item</source>
+                <target>Nema artikala. Pokušajte ponovno poslije.</target>
+            </trans-unit>
+            <trans-unit id="nGq_qPJ">
+                <source>label.no_more_items_available</source>
+                <target>Nažalost, više nema dostupnih artikala</target>
+            </trans-unit>
+            <trans-unit id=".Wnwz.q">
+                <source>label.no_search_result</source>
+                <target>Vaše pretraživanje nije dalo rezultata.</target>
+            </trans-unit>
+            <trans-unit id="t0os1gp">
+                <source>label.out_of_stock</source>
+                <target>Nema na zalihi</target>
+            </trans-unit>
+            <trans-unit id="Q0MQZrk">
+                <source>label.physical</source>
+                <target>Fizičko</target>
+            </trans-unit>
+            <trans-unit id="Rfi.GLm">
+                <source>label.position</source>
+                <target>Položaj</target>
+            </trans-unit>
+            <trans-unit id="ljaH9fz">
+                <source>label.preview_mode</source>
+                <target>Pregled: ovaj proizvod još nije objavljen.</target>
+            </trans-unit>
+            <trans-unit id="xOZNrCi">
+                <source>label.price</source>
+                <target>Cijena</target>
+            </trans-unit>
+            <trans-unit id="bXrlSC3">
+                <source>label.price_before</source>
+                <target>Prijašnja cijena</target>
+            </trans-unit>
+            <trans-unit id="uLkfCD5">
+                <source>label.price_before_help</source>
+                <target>Precrtana cijena prikazana uz sadašnju. U Europskoj uniji to mora biti najniža cijena primijenjena u posljednjih 30 dana.</target>
+            </trans-unit>
+            <trans-unit id="NZ3n3re">
+                <source>label.primary</source>
+                <target>Primarno</target>
+            </trans-unit>
+            <trans-unit id="toNOUZZ">
+                <source>label.product</source>
+                <target>Proizvod</target>
+            </trans-unit>
+            <trans-unit id="gHiLn7M">
+                <source>label.product_item_file_help</source>
+                <target>Datoteka koja će se poslati za preuzimanje</target>
+            </trans-unit>
+            <trans-unit id="p2tXQxl">
+                <source>label.product_item_hidden_help</source>
+                <target>Označite da biste ovaj artikl povukli iz prodaje, a da ga ne izbrišete i ne izgubite njegovu datoteku</target>
+            </trans-unit>
+            <trans-unit id="MKGqUz2">
+                <source>label.product_item_service_help</source>
+                <target>Označite ako nema ni fizičkog ni digitalnog proizvoda</target>
+            </trans-unit>
+            <trans-unit id="X4Lfwhp">
+                <source>label.product_not_yet_available</source>
+                <target>Ovaj proizvod još nije dostupan. Bit će dostupan:</target>
+            </trans-unit>
+            <trans-unit id="mCiqUuZ">
+                <source>label.product_social</source>
+                <target>Društvene mreže</target>
+            </trans-unit>
+            <trans-unit id="vQlxVx2">
+                <source>label.product_social_date_format</source>
+                <target>d. m.</target>
+            </trans-unit>
+            <trans-unit id="YURzf0r">
+                <source>label.product_social_published</source>
+                <target>Objavljeno %date%</target>
+            </trans-unit>
+            <trans-unit id="0Li_HD4">
+                <source>label.product_social_reserved</source>
+                <target>Rezervirano %date%</target>
+            </trans-unit>
+            <trans-unit id="6cK4P9v">
+                <source>label.products</source>
+                <target>Proizvodi</target>
+            </trans-unit>
+            <trans-unit id="AxJkhgD">
+                <source>label.products_in_category</source>
+                <target>Artikli u kategoriji %category%</target>
+            </trans-unit>
+            <trans-unit id="bPEKjFs">
+                <source>label.refine</source>
+                <target>Filtriraj i razvrstaj</target>
+            </trans-unit>
+            <trans-unit id="gjFq.h0">
+                <source>label.related_products</source>
+                <target>Povezani proizvodi</target>
+            </trans-unit>
+            <trans-unit id="tcwHncC">
+                <source>label.related_products_help</source>
+                <target>Proizvodi koje treba preporučiti uz ovaj. Ako su navedeni, zamjenjuju preporuke izračunane prema povijesti prodaje.</target>
+            </trans-unit>
+            <trans-unit id="hWI8aee">
+                <source>label.remaining_quantity</source>
+                <target>Preostala količina</target>
+            </trans-unit>
+            <trans-unit id="At5Ngm_">
+                <source>label.search_products</source>
+                <target>Pretraživanje artikala</target>
+            </trans-unit>
+            <trans-unit id="JF6qmx8">
+                <source>label.search_results</source>
+                <target>Rezultati pretraživanja</target>
+            </trans-unit>
+            <trans-unit id="knthYeK">
+                <source>label.secondary</source>
+                <target>Sekundarno</target>
+            </trans-unit>
+            <trans-unit id="H9wi_u.">
+                <source>label.service</source>
+                <target>Usluga</target>
+            </trans-unit>
+            <trans-unit id="VB8ZpHn">
+                <source>label.shop</source>
+                <target>Trgovina</target>
+            </trans-unit>
+            <trans-unit id="6Tn4coc">
+                <source>label.shop_index</source>
+                <target>Stranica trgovine</target>
+            </trans-unit>
+            <trans-unit id="A7Y0lAL">
+                <source>label.shop_intro</source>
+                <target>Uvodna rečenica</target>
+            </trans-unit>
+            <trans-unit id="8PB.r2w">
+                <source>label.shop_sample_category_decoration</source>
+                <target>Dekoracija</target>
+            </trans-unit>
+            <trans-unit id="iPewn9G">
+                <source>label.shop_sample_category_digital</source>
+                <target>Digitalno</target>
+            </trans-unit>
+            <trans-unit id="xrWFY_l">
+                <source>label.shop_sample_category_furniture</source>
+                <target>Namještaj</target>
+            </trans-unit>
+            <trans-unit id="7g1sVY8">
+                <source>label.shop_sample_item_download_description</source>
+                <target>Preuzima se odmah nakon plaćanja</target>
+            </trans-unit>
+            <trans-unit id="gfPFndf">
+                <source>label.shop_sample_item_download_title</source>
+                <target>Digitalno izdanje</target>
+            </trans-unit>
+            <trans-unit id="8zryaLY">
+                <source>label.shop_sample_item_printed_description</source>
+                <target>Šalje se u roku od 48 sati</target>
+            </trans-unit>
+            <trans-unit id="l3iAhdq">
+                <source>label.shop_sample_item_printed_title</source>
+                <target>Tiskano izdanje</target>
+            </trans-unit>
+            <trans-unit id="Bystoz5">
+                <source>label.shop_sample_item_session_description</source>
+                <target>Termin se dogovara nakon plaćanja</target>
+            </trans-unit>
+            <trans-unit id="21J2sAq">
+                <source>label.shop_sample_item_session_title</source>
+                <target>Dvosatni termin</target>
+            </trans-unit>
+            <trans-unit id="yNZ5AqW">
+                <source>label.shop_sample_item_standard_description</source>
+                <target>Šalje se u roku od 48 sati</target>
+            </trans-unit>
+            <trans-unit id="r2UXqMt">
+                <source>label.shop_sample_item_standard_title</source>
+                <target>Standardni model</target>
+            </trans-unit>
+            <trans-unit id="L6HxU2l">
+                <source>label.shop_sample_product_chair_description</source>
+                <target>Model s pariških terasa, savijen na pari. Posljednji komadi serije koja se više ne proizvodi.</target>
+            </trans-unit>
+            <trans-unit id="Io8xwtR">
+                <source>label.shop_sample_product_chair_title</source>
+                <target>Bistro stolica</target>
+            </trans-unit>
+            <trans-unit id="ANLveV7">
+                <source>label.shop_sample_product_cushion_description</source>
+                <target>Lan tkan i pran u Europi, navlaka koja se skida. Sa svakim pranjem ljepše pada.</target>
+            </trans-unit>
+            <trans-unit id="rjNH1I0">
+                <source>label.shop_sample_product_cushion_title</source>
+                <target>Jastuk od pranog lana</target>
+            </trans-unit>
+            <trans-unit id="7uVc8rZ">
+                <source>label.shop_sample_product_guide_description</source>
+                <target>Sto stranica o tome kako čitati nacrt, izmjeriti prostoriju i odabrati visine. Na papiru ili u PDF-u.</target>
+            </trans-unit>
+            <trans-unit id="Yc5ejvA">
+                <source>label.shop_sample_product_guide_title</source>
+                <target>Vodič za uređenje prostora</target>
+            </trans-unit>
+            <trans-unit id="Yjn06Xc">
+                <source>label.shop_sample_product_lamp_description</source>
+                <target>Zglobna ruka i emajlirano sjenilo na otežanom postolju. Usmjerava se jednom rukom.</target>
+            </trans-unit>
+            <trans-unit id="OcPAQzZ">
+                <source>label.shop_sample_product_lamp_title</source>
+                <target>Radionička svjetiljka</target>
+            </trans-unit>
+            <trans-unit id="uvgj_8N">
+                <source>label.shop_sample_product_table_description</source>
+                <target>Ploča od punog drva na četiri sužene noge, ručno nauljena. Svaki komad čuva godove svoje daske.</target>
+            </trans-unit>
+            <trans-unit id="ljUdJwz">
+                <source>label.shop_sample_product_table_title</source>
+                <target>Hrastov stolić za dnevni boravak</target>
+            </trans-unit>
+            <trans-unit id="WesZMdd">
+                <source>label.shop_sample_product_workshop_description</source>
+                <target>Dva sata s dekoraterkom, kod vas ili putem videopoziva, za preuređenje prostorije od početka do kraja.</target>
+            </trans-unit>
+            <trans-unit id="AqnQ1Ux">
+                <source>label.shop_sample_product_workshop_title</source>
+                <target>Radionica uređenja</target>
+            </trans-unit>
+            <trans-unit id="zQekB1O">
+                <source>label.shop_showcase_gift_card_text</source>
+                <target>Poklon-bon</target>
+            </trans-unit>
+            <trans-unit id="0XhcaP1">
+                <source>label.shop_test_mode_disable</source>
+                <target>Isključi testni način rada trgovine</target>
+            </trans-unit>
+            <trans-unit id="42W1kbx">
+                <source>label.shop_test_mode_enable</source>
+                <target>Uključi testni način rada trgovine</target>
+            </trans-unit>
+            <trans-unit id="vIIp5EB">
+                <source>label.sku</source>
+                <target>Oznaka artikla</target>
+            </trans-unit>
+            <trans-unit id="k_nzmyJ">
+                <source>label.sku_help</source>
+                <target>Vaša interna oznaka za ovaj artikl. Ako je nema, umjesto nje objavljuje se njegov slug.</target>
+            </trans-unit>
+            <trans-unit id="0kGqgMZ">
+                <source>label.slug</source>
+                <target>Slug</target>
+            </trans-unit>
+            <trans-unit id="ymRzlWR">
+                <source>label.sold_out</source>
+                <target>Rasprodano</target>
+            </trans-unit>
+            <trans-unit id="X2V5fJE">
+                <source>label.sort</source>
+                <target>Razvrstaj</target>
+            </trans-unit>
+            <trans-unit id="VHD23II">
+                <source>label.sort_default</source>
+                <target>Zadano</target>
+            </trans-unit>
+            <trans-unit id="8zEFNlG">
+                <source>label.sort_newest</source>
+                <target>Novosti</target>
+            </trans-unit>
+            <trans-unit id="ficsWB.">
+                <source>label.sort_price_asc</source>
+                <target>Cijena, rastuća</target>
+            </trans-unit>
+            <trans-unit id="umi4uUo">
+                <source>label.sort_price_desc</source>
+                <target>Cijena, padajuća</target>
+            </trans-unit>
+            <trans-unit id="CmDGk1.">
+                <source>label.stock_alert_email</source>
+                <target>Vaša adresa e-pošte</target>
+            </trans-unit>
+            <trans-unit id="KLRc350">
+                <source>label.stock_alert_email_help</source>
+                <target>Služi samo da vas obavijestimo o ovoj dopuni zalihe.</target>
+            </trans-unit>
+            <trans-unit id="EfsZgg7">
+                <source>label.stock_alert_intro</source>
+                <target>Rasprodano: %item% (%product%). Ostavite svoju adresu i javit ćemo vam čim ponovno bude na zalihi.</target>
+            </trans-unit>
+            <trans-unit id="q25UV19">
+                <source>label.stock_alert_notify_me</source>
+                <target>Obavijesti me</target>
+            </trans-unit>
+            <trans-unit id="xlH8UDJ">
+                <source>label.stock_alert_submit</source>
+                <target>Pošalji mi obavijest</target>
+            </trans-unit>
+            <trans-unit id="JX1r8Fo">
+                <source>label.stock_alert_title</source>
+                <target>Obavijest o ponovnoj dostupnosti: %name%</target>
+            </trans-unit>
+            <trans-unit id="1NlXqOX">
+                <source>label.stock_alert_unsubscribe_button</source>
+                <target>Zaustavi obavijesti</target>
+            </trans-unit>
+            <trans-unit id="dYYj3OM">
+                <source>label.stock_alert_unsubscribe_confirm</source>
+                <target>Odjava s obavijesti</target>
+            </trans-unit>
+            <trans-unit id="Gz0ZGub">
+                <source>label.stock_alert_unsubscribed</source>
+                <target>Odjava je obavljena</target>
+            </trans-unit>
+            <trans-unit id="04zDTq_">
+                <source>label.success</source>
+                <target>Uspjeh</target>
+            </trans-unit>
+            <trans-unit id="Gwnseqp">
+                <source>label.templates</source>
+                <target>Predlošci</target>
+            </trans-unit>
+            <trans-unit id="ua7HEiS">
+                <source>label.terms_of_sales</source>
+                <target>Opći uvjeti prodaje</target>
+            </trans-unit>
+            <trans-unit id="1ptVBrP">
+                <source>label.terms_of_sales_pdf</source>
+                <target>Preuzmi opće uvjete prodaje (PDF)</target>
+            </trans-unit>
+            <trans-unit id="2nMDj1i">
+                <source>label.test_mode</source>
+                <target>Ova je trgovina u testnom načinu rada, narudžbe se neće izvršavati i artikli se neće slati.</target>
+            </trans-unit>
+            <trans-unit id="ZIbme0L">
+                <source>label.title</source>
+                <target>Naslov</target>
+            </trans-unit>
+            <trans-unit id="zUuBcCL">
+                <source>label.unavailable</source>
+                <target>Nedostupno</target>
+            </trans-unit>
+            <trans-unit id="6ebrco4">
+                <source>label.vat</source>
+                <target>Stopa PDV-a</target>
+            </trans-unit>
+            <trans-unit id="IUrg75n">
+                <source>label.view</source>
+                <target>Pogledaj</target>
+            </trans-unit>
+            <trans-unit id="vYVfKM4">
+                <source>label.weight</source>
+                <target>Težina (g)</target>
+            </trans-unit>
+            <trans-unit id="Zph0EW.">
+                <source>label.weight_help</source>
+                <target>Težina zapakiranog artikla u gramima, za izračun troškova dostave. Ostavite prazno za preuzimanje, uslugu ili artikl koji trgovina ne važe.</target>
+            </trans-unit>
+            <trans-unit id="foONWZ2">
+                <source>label.you_might_also_like</source>
+                <target>Možda će vam se svidjeti i ovo</target>
+            </trans-unit>
+            <trans-unit id="VST7yBQ">
+                <source>placeholder.search_products</source>
+                <target>Upišite traženi pojam</target>
+            </trans-unit>
+            <trans-unit id="45Ifu_X">
+                <source>text.alt_help</source>
+                <target>Što slika prikazuje, za tražilice i čitače zaslona: „Uokvireni plakat formata A2 na radnom stolu”</target>
+            </trans-unit>
+            <trans-unit id="iEllJnD">
+                <source>text.category_description_help</source>
+                <target>Što ova kategorija ima posebno za reći, 50 do 100 riječi: to je jedini sadržaj stranice i njezin meta description</target>
+            </trans-unit>
+            <trans-unit id="maHb9dD">
+                <source>text.download_link_expired</source>
+                <target>Ova je poveznica za preuzimanje istekla i više ne vrijedi.</target>
+            </trans-unit>
+            <trans-unit id="8y0K8dr">
+                <source>text.hidden</source>
+                <target>Skriveni proizvod ne pojavljuje se ni u trgovini, ni u pretraživanju, ni u karti web-mjesta, ni u blokovima koji ga navode: njegova se stranica čita putem radnje Pregled.</target>
+            </trans-unit>
+            <trans-unit id="093PkqA">
+                <source>text.item_already_downloaded</source>
+                <target>Ovaj je artikl već preuzet na datum naveden u nastavku. Više nije dostupan.</target>
+            </trans-unit>
+            <trans-unit id="8c.LYZW">
+                <source>text.items_management</source>
+                <target>Najprije dodajte elemente BEZ medija/datoteka, a zatim im ih dodajte, inače ne radi.</target>
+            </trans-unit>
+            <trans-unit id="HFrOJ4w">
+                <source>text.meta_category</source>
+                <target>%category%: svi artikli ove kategorije u trgovini web-mjesta %site%, za naručivanje na mreži.</target>
+            </trans-unit>
+            <trans-unit id="HUEddWL">
+                <source>text.meta_shop</source>
+                <target>Svi artikli trgovine %site%: pogledajte ih u pojedinostima i naručite na mreži u nekoliko klikova.</target>
+            </trans-unit>
+            <trans-unit id="B.vPyMX">
+                <source>text.shop_blocks_help</source>
+                <target>Ono što trgovina govori iznad svojeg popisa artikala</target>
+            </trans-unit>
+            <trans-unit id="cjiF4J9">
+                <source>text.shop_intro_help</source>
+                <target>Rečenica koju trgovina govori iznad svega ostalog; ako ostane prazna, stranica prikazuje zadanu</target>
+            </trans-unit>
+            <trans-unit id="UjIeEUT">
+                <source>text.stock_alert_not_awaited</source>
+                <target>Ovaj artikl ne čeka dopunu zalihe: dostupan je ili se više ne prodaje.</target>
+            </trans-unit>
+            <trans-unit id="Xi5jntY">
+                <source>text.stock_alert_privacy</source>
+                <target>Vaša se adresa čuva samo za ovu dopunu zalihe, a svaka poslana poruka sadrži poveznicu za odjavu.</target>
+            </trans-unit>
+            <trans-unit id="xqpMldX">
+                <source>text.stock_alert_subscribed</source>
+                <target>Javit ćemo vam e-poštom čim ovaj artikl ponovno bude na zalihi.</target>
+            </trans-unit>
+            <trans-unit id="vP4Tc7d">
+                <source>text.stock_alert_unsubscribe_confirm</source>
+                <target>Više nećete dobiti obavijest kad ovaj artikl ponovno bude na zalihi. Potvrđujete li?</target>
+            </trans-unit>
+            <trans-unit id="p_xOkDg">
+                <source>text.stock_alert_unsubscribed</source>
+                <target>Gotovo: za ovaj artikl više nećete primati obavijesti.</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

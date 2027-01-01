@@ -1,0 +1,31 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="is" datatype="plaintext" original="site_config.fr.xlf">
+        <body>
+            <trans-unit id="v7.3IEh">
+                <source>description.shop_favorites</source>
+                <target>Birtir hjarta á vörusíðunni og á hverri smámynd verslunarinnar til að taka vöruna frá. Listinn er á /favorites og fylgir viðskiptavininum á milli tækja ef innskráning er virk</target>
+            </trans-unit>
+            <trans-unit id="L4uaR7U">
+                <source>description.shop_rating</source>
+                <target>Gerir kleift að gefa vöru einkunn á vörusíðunni og á hverri smámynd verslunarinnar. Táknið og kvarðinn eru stillt í almennu stillingunum</target>
+            </trans-unit>
+            <trans-unit id="kbgSvT0">
+                <source>description.shop_test_mode</source>
+                <target>Settu true til að láta alla gesti vita að verið sé að setja verslunina upp: ekkert er selt eða sent í raun</target>
+            </trans-unit>
+            <trans-unit id="qCudWQK">
+                <source>label.shop_favorites</source>
+                <target>Óskalisti</target>
+            </trans-unit>
+            <trans-unit id="gGpasr_">
+                <source>label.shop_rating</source>
+                <target>Einkunnir viðskiptavina</target>
+            </trans-unit>
+            <trans-unit id="uGkJUfp">
+                <source>label.shop_test_mode</source>
+                <target>Prófunarhamur verslunarinnar</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

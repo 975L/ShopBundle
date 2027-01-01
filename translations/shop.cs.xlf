@@ -1,0 +1,1747 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="cs" datatype="plaintext" original="shop.en.xlf">
+        <body>
+            <trans-unit id="SKPq7WJ">
+                <source>Product</source>
+                <target>Produkt</target>
+            </trans-unit>
+            <trans-unit id="wuRP6Yk">
+                <source>Slug</source>
+                <target>Slug</target>
+            </trans-unit>
+            <trans-unit id="S0BL_.r">
+                <source>action.create_product</source>
+                <target>Vytvořit produkt</target>
+            </trans-unit>
+            <trans-unit id="CQ7wnMr">
+                <source>action.create_template</source>
+                <target>Vytvořit šablonu</target>
+            </trans-unit>
+            <trans-unit id="IzBoXOt">
+                <source>action.duplicate</source>
+                <target>Duplikovat</target>
+            </trans-unit>
+            <trans-unit id="DYrEVzQ">
+                <source>action.export_selection</source>
+                <target>Exportovat výběr</target>
+            </trans-unit>
+            <trans-unit id="OVrqPFV">
+                <source>action.preview</source>
+                <target>Zobrazit náhled</target>
+            </trans-unit>
+            <trans-unit id="KrzhzB_">
+                <source>action.restore</source>
+                <target>Obnovit</target>
+            </trans-unit>
+            <trans-unit id="VOwL1H0">
+                <source>action.translate</source>
+                <target>Přeložit</target>
+            </trans-unit>
+            <trans-unit id="8w7xgsI">
+                <source>action.trash</source>
+                <target>Koš</target>
+            </trans-unit>
+            <trans-unit id="CTyRVpC">
+                <source>action.view_on_site</source>
+                <target>Zobrazit na webu</target>
+            </trans-unit>
+            <trans-unit id="nm4g0K4">
+                <source>confirm.create_product</source>
+                <target>Vytvořit z této šablony nový skrytý produkt?</target>
+            </trans-unit>
+            <trans-unit id="P4qZjTI">
+                <source>confirm.create_template</source>
+                <target>Vytvořit z tohoto produktu šablonu? Produkt zůstane beze změny.</target>
+            </trans-unit>
+            <trans-unit id="X4j.TeG">
+                <source>confirm.delete_permanently</source>
+                <target>Trvale smazat produkt „%title%“, jeho obrázky a soubory? Tuto akci nelze vrátit.</target>
+            </trans-unit>
+            <trans-unit id="gtzKxeG">
+                <source>confirm.duplicate</source>
+                <target>Duplikovat produkt „%title%“ s jeho obrázky, položkami a stránkou? Kopie bude koncept.</target>
+            </trans-unit>
+            <trans-unit id="dm8sVDz">
+                <source>confirm.move_to_trash</source>
+                <target>Přesunout produkt „%title%“ do koše? Zmizí z obchodu a bude možné ho obnovit.</target>
+            </trans-unit>
+            <trans-unit id="tAE83vH">
+                <source>description.guided_project_shop_category</source>
+                <target>Roztřídit katalog, než se začne plnit: k produktu bez kategorie se lze dostat jen z úvodní stránky obchodu.</target>
+            </trans-unit>
+            <trans-unit id="3DTuJNN">
+                <source>description.guided_project_shop_downloadable</source>
+                <target>Jediný prodej, při kterém se nic neposílá: soubor se předá e-mailem, pomocí odkazů s omezenou platností.</target>
+            </trans-unit>
+            <trans-unit id="gg0lCtF">
+                <source>description.guided_project_shop_export</source>
+                <target>Přenést produkty z jednoho webu na druhý i s obrázky, položkami a kategoriemi, do kterých patří.</target>
+            </trans-unit>
+            <trans-unit id="9xp.A.m">
+                <source>description.guided_project_shop_gift_card</source>
+                <target>Karta je produkt jako každý jiný, jen se její hodnota zadává u položky a její vzhled se nastavuje na stránce produktu.</target>
+            </trans-unit>
+            <trans-unit id="..R2bSj">
+                <source>description.guided_project_shop_index</source>
+                <target>Stránka, na které se obchod otevírá: věta, která návštěvníka přivítá, a bloky sestavené nad seznamem.</target>
+            </trans-unit>
+            <trans-unit id="DrD_ZgP">
+                <source>description.guided_project_shop_merchant_feed</source>
+                <target>Předat katalog do Google Merchant Center, který ho každý den znovu načte a zobrazí v Google Shopping.</target>
+            </trans-unit>
+            <trans-unit id="ucGRCvp">
+                <source>description.guided_project_shop_product</source>
+                <target>Stránka, kterou čte návštěvník, a položka, která nese to, co zaplatí: jedna bez druhé nic neprodá.</target>
+            </trans-unit>
+            <trans-unit id="T4sG0.j">
+                <source>description.guided_project_shop_template</source>
+                <target>Uchovat produkt jako šablonu a vytvářet z ní nové stránky, které převezmou její texty, položky i jejich překlady.</target>
+            </trans-unit>
+            <trans-unit id="gC63sPJ">
+                <source>description.guided_project_shop_test_mode</source>
+                <target>Dát jasně najevo, že se katalog teprve připravuje, aby si časný návštěvník nespletl zkoušku se skutečnou objednávkou.</target>
+            </trans-unit>
+            <trans-unit id="u9i7llf">
+                <source>description.guided_project_shop_translate</source>
+                <target>Stejná stránka v jiném jazyce: vlastní má jen texty, cena, sklad a kódy jsou všude stejné.</target>
+            </trans-unit>
+            <trans-unit id="KJxz0V3">
+                <source>description.guided_project_shop_trash</source>
+                <target>Vyřadit produkt z katalogu, aniž by se ztratil, a pak ho buď vrátit, nebo nadobro smazat.</target>
+            </trans-unit>
+            <trans-unit id="TvAfPjx">
+                <source>description.guided_step_shop_category_description</source>
+                <target>Několik řádků zobrazených nad produkty, které čtou i vyhledávače.</target>
+            </trans-unit>
+            <trans-unit id="mreiHyk">
+                <source>description.guided_step_shop_category_empty</source>
+                <target>Prázdná kategorie se v obchodu nezobrazuje: objeví se, jakmile obsahuje nějaký produkt.</target>
+            </trans-unit>
+            <trans-unit id="oHqBKmI">
+                <source>description.guided_step_shop_category_name</source>
+                <target>To, co návštěvník čte v nabídce obchodu a v záhlaví stránky kategorie.</target>
+            </trans-unit>
+            <trans-unit id="NUOrSkp">
+                <source>description.guided_step_shop_category_new</source>
+                <target>Tlačítko otevře prázdný formulář; dokud ho nedokončíte, nic se neuloží.</target>
+            </trans-unit>
+            <trans-unit id="G0ahB0a">
+                <source>description.guided_step_shop_category_open</source>
+                <target>Seznam všech kategorií v pořadí, v jakém je obchod zobrazuje.</target>
+            </trans-unit>
+            <trans-unit id="xFyBYdu">
+                <source>description.guided_step_shop_category_position</source>
+                <target>Kategorie jsou seřazené vzestupně podle pozice, poté podle názvu.</target>
+            </trans-unit>
+            <trans-unit id="3Rh9fgL">
+                <source>description.guided_step_shop_category_save</source>
+                <target>Uložení vás vrátí na seznam, kde nová kategorie čeká na svůj první produkt.</target>
+            </trans-unit>
+            <trans-unit id="q3NKX97">
+                <source>description.guided_step_shop_category_slug</source>
+                <target>Vyplní se podle názvu a je součástí veřejné url: pozdější změna rozbije odkazy, které už byly sdíleny.</target>
+            </trans-unit>
+            <trans-unit id="cHZSXTT">
+                <source>description.guided_step_shop_downloadable_delivery</source>
+                <target>E-mail v jazyce, ve kterém byla objednávka zadána, s odkazy s omezenou platností – a zákaznický účet nabízí tytéž kopie, nikdy nové.</target>
+            </trans-unit>
+            <trans-unit id="ufBWUGN">
+                <source>description.guided_step_shop_downloadable_edit</source>
+                <target>Soubor může prodávat kterýkoli produkt, i takový, se kterým se posílá také balík.</target>
+            </trans-unit>
+            <trans-unit id="8BXVMnX">
+                <source>description.guided_step_shop_downloadable_file</source>
+                <target>Soubor se nahrává do pole Soubor u položky; nikdy se neposkytuje přímo z veřejné url. Položka z katalogu knih přebírá cenu i soubor odtamtud.</target>
+            </trans-unit>
+            <trans-unit id="DFruAGa">
+                <source>description.guided_step_shop_downloadable_items</source>
+                <target>Soubor patří k položce, ne k produktu: dvě položky mohou prodávat dva různé soubory.</target>
+            </trans-unit>
+            <trans-unit id="MFDyu4k">
+                <source>description.guided_step_shop_downloadable_open</source>
+                <target>Soubor je připojený k položce, začíná se tedy u produktu, který ji obsahuje.</target>
+            </trans-unit>
+            <trans-unit id="T3dWISH">
+                <source>description.guided_step_shop_downloadable_save</source>
+                <target>Při uložení se soubor umístí mimo dosah webového serveru, kde ho může číst jen zaplacená objednávka.</target>
+            </trans-unit>
+            <trans-unit id="VQoP6oE">
+                <source>description.guided_step_shop_export_import</source>
+                <target>Obrazovka importu na druhém webu převezme archiv tak, jak je – vedlejší skupina Exportovat naopak vypíše surovou tabulku, kterou žádný import nenačte.</target>
+            </trans-unit>
+            <trans-unit id="aPv8FXq">
+                <source>description.guided_step_shop_export_open</source>
+                <target>Export pracuje s výběrem, začíná se tedy u seznamu.</target>
+            </trans-unit>
+            <trans-unit id="JD021RJ">
+                <source>description.guided_step_shop_export_run</source>
+                <target>Archiv ke stažení s produkty, jejich obrázky, položkami a soubory, kvůli kterým se kupují.</target>
+            </trans-unit>
+            <trans-unit id="XFs.It4">
+                <source>description.guided_step_shop_export_select</source>
+                <target>Políčko v záhlaví vybere celou stránku; užší výběr se zaškrtává řádek po řádku.</target>
+            </trans-unit>
+            <trans-unit id="XQuxpv1">
+                <source>description.guided_step_shop_gift_card_edit</source>
+                <target>Produkt, který kartu prodává, ať byl právě vytvořen, nebo už v katalogu je.</target>
+            </trans-unit>
+            <trans-unit id="dh1UxTh">
+                <source>description.guided_step_shop_gift_card_issued</source>
+                <target>Tady už není potřeba nic dalšího: karta se vystaví po zaplacení objednávky a najdete ji pak v PaymentBundle.</target>
+            </trans-unit>
+            <trans-unit id="6.CjYdD">
+                <source>description.guided_step_shop_gift_card_open</source>
+                <target>Dárková karta se vytváří jako kterýkoli jiný produkt, ze stejného seznamu.</target>
+            </trans-unit>
+            <trans-unit id="REIWTm6">
+                <source>description.guided_step_shop_gift_card_save</source>
+                <target>Produkt teď prodává kartu místo balíku.</target>
+            </trans-unit>
+            <trans-unit id="TttLLhF">
+                <source>description.guided_step_shop_gift_card_scratch</source>
+                <target>Stírací vrstva zakrývá kód, dokud ji obdarovaný nesetře.</target>
+            </trans-unit>
+            <trans-unit id="yfgxWWS">
+                <source>description.guided_step_shop_gift_card_text</source>
+                <target>Řádek, který karta nese vedle částky: přání, název obchodu, roční období.</target>
+            </trans-unit>
+            <trans-unit id="cWQ11sb">
+                <source>description.guided_step_shop_gift_card_value</source>
+                <target>Částka je u položky vedle její ceny: kartu lze prodat levněji, než je její hodnota.</target>
+            </trans-unit>
+            <trans-unit id="n4TpbWF">
+                <source>description.guided_step_shop_index_blocks</source>
+                <target>Doručení, přednosti, uvítací zpráva: stejné typy jako u stránky webu.</target>
+            </trans-unit>
+            <trans-unit id="4eggnV7">
+                <source>description.guided_step_shop_index_intro</source>
+                <target>Vlastní věta obchodu, zobrazená nade vším ostatním; když zůstane prázdná, stránka převezme tu, která obchod popisuje v menu.</target>
+            </trans-unit>
+            <trans-unit id="4NBCPKA">
+                <source>description.guided_step_shop_index_open</source>
+                <target>Obrazovka pro jediný řádek, která se otevře rovnou na formuláři: není tu co vypisovat.</target>
+            </trans-unit>
+            <trans-unit id="0i8wul1">
+                <source>description.guided_step_shop_index_save</source>
+                <target>Úvodní stránka obchodu zobrazí větu a bloky hned po uložení řádku.</target>
+            </trans-unit>
+            <trans-unit id="M7X8rir">
+                <source>description.guided_step_shop_merchant_feed_open</source>
+                <target>Adresy kanálu se zobrazují na obrazovce úvodní stránky obchodu.</target>
+            </trans-unit>
+            <trans-unit id="4iQmh5b">
+                <source>description.guided_step_shop_merchant_feed_paste</source>
+                <target>V Merchant Center vytvořte pro každou adresu jeden zdroj produktů s plánovaným načítáním a s jejím jazykem – dokud je obchod v testovacím režimu, kanál se neposkytuje. Každá položka odchází se všemi obrázky svého produktu, ve vysokém rozlišení, pokud byly nahrány dostatečně velké; první z nich musí mít alespoň 500 x 500 pixelů.</target>
+            </trans-unit>
+            <trans-unit id="NnPK4u.">
+                <source>description.guided_step_shop_merchant_feed_urls</source>
+                <target>Jedna adresa pro každý jazyk, ve kterém jsou produkty napsané, vždy se seznamem produktů v daném jazyce – dokud není nastavená adresa webu, nic se nezobrazí.</target>
+            </trans-unit>
+            <trans-unit id="inThwdu">
+                <source>description.guided_step_shop_product_age</source>
+                <target>Věk zapsaný jako rozsah čísel, „3-8“, nebo „15-“ od 15 let: stránka podle něj zobrazí upozornění a vyhledávače poznají cílovou skupinu. Od 18 let produkt vyžaduje ověření věku go.cam, jakmile jsou vyplněné jeho klíče.</target>
+            </trans-unit>
+            <trans-unit id="U6WlC77">
+                <source>description.guided_step_shop_product_available_at</source>
+                <target>Datum, které obchod oznamuje. Do té doby stránka ukazuje jen název a tento den, bez textů a obrázků, a zůstává mimo vyhledávače; náhled vám ukáže celou stránku.</target>
+            </trans-unit>
+            <trans-unit id="ydurPgw">
+                <source>description.guided_step_shop_product_brand</source>
+                <target>Nepovinné: značka nebo nakladatel, které vyhledávače zobrazují u produktu.</target>
+            </trans-unit>
+            <trans-unit id="j00fYqU">
+                <source>description.guided_step_shop_product_categories</source>
+                <target>Produkt může patřit do více kategorií a zobrazí se v každé z nich.</target>
+            </trans-unit>
+            <trans-unit id="rBwASX8">
+                <source>description.guided_step_shop_product_description</source>
+                <target>Text na stránce produktu pod názvem: je povinný a čtou ho vyhledávače.</target>
+            </trans-unit>
+            <trans-unit id="hvGjmhN">
+                <source>description.guided_step_shop_product_hidden</source>
+                <target>Skrytý produkt je vidět tady a nikde jinde.</target>
+            </trans-unit>
+            <trans-unit id="vJ_8wza">
+                <source>description.guided_step_shop_product_item_add</source>
+                <target>Produkt bez položky nemá cenu a nelze ho vložit do košíku.</target>
+            </trans-unit>
+            <trans-unit id="ZPjQILJ">
+                <source>description.guided_step_shop_product_items</source>
+                <target>Produkt říká, co to je; jeho položky říkají, co se kupuje, za jakou cenu a v jakém stavu. Z hmotnosti každé položky se počítá poštovné: položka s nulovou hmotností se posílá zdarma.</target>
+            </trans-unit>
+            <trans-unit id="7J2LAac">
+                <source>description.guided_step_shop_product_language</source>
+                <target>Nepovinné: jazyk, ve kterém je produkt napsaný, prázdné pole znamená jazyk webu. Podle něj se produkt zařadí do kanálu Google Merchant Center pro daný jazyk.</target>
+            </trans-unit>
+            <trans-unit id=".QC10dg">
+                <source>description.guided_step_shop_product_medias</source>
+                <target>Obrázky na stránce produktu, první slouží v katalogu jako miniatura.</target>
+            </trans-unit>
+            <trans-unit id="rAyhDoU">
+                <source>description.guided_step_shop_product_new</source>
+                <target>Jediný formulář pro stránku produktu, její média, ceny i bloky kolem nich.</target>
+            </trans-unit>
+            <trans-unit id="s3JavaW">
+                <source>description.guided_step_shop_product_open</source>
+                <target>Katalog tak, jak ho čte obchod, bez produktů v koši.</target>
+            </trans-unit>
+            <trans-unit id="pZNb0_8">
+                <source>description.guided_step_shop_product_price</source>
+                <target>Cena v měně obchodu, sazba DPH, hmotnost, podle které se určuje cena balíku, a přeškrtnutá cena, jen pokud se za posledních třicet dní skutečně používala. Položka z katalogu knih přebírá cenu i soubor odtamtud.</target>
+            </trans-unit>
+            <trans-unit id="nYg2UQS">
+                <source>description.guided_step_shop_product_related_products</source>
+                <target>Nepovinné: produkty nabízené spolu s tímto, vybírané ručně, dokud je prodeje nezačnou navrhovat samy.</target>
+            </trans-unit>
+            <trans-unit id=".f2bl.0">
+                <source>description.guided_step_shop_product_report</source>
+                <target>Návštěvníci mohou na stránce produktu nahlásit problém, pokud jsou nahlášení povolená. Při obecném nastavení se produkt řídí obrazovkou Nastavení nahlášení, kde jsou nahlášení pro produkty vypnutá, dokud je nezapnete.</target>
+            </trans-unit>
+            <trans-unit id="rBwfZj2">
+                <source>description.guided_step_shop_product_save</source>
+                <target>Stránka je publikovaná, jakmile ji uložíte jako neskrytou.</target>
+            </trans-unit>
+            <trans-unit id="S_Dijee">
+                <source>description.guided_step_shop_product_social</source>
+                <target>Sloupec Sociální sítě u každého produktu ukazuje, zda ho má rezervovaný koncept příspěvku, nebo kdy byl publikován.</target>
+            </trans-unit>
+            <trans-unit id="TL1nzmE">
+                <source>description.guided_step_shop_product_title</source>
+                <target>To, co návštěvník čte jako první a z čeho se tvoří adresa.</target>
+            </trans-unit>
+            <trans-unit id="uwottfS">
+                <source>description.guided_step_shop_template_create_product</source>
+                <target>Nový produkt zkopírovaný ze šablony s jejími texty, položkami a jejich překlady.</target>
+            </trans-unit>
+            <trans-unit id="XLUKR4d">
+                <source>description.guided_step_shop_template_create_template</source>
+                <target>Produkt zůstává, jak je: šablonou se stane jeho kopie, skrytá a na webu nikdy nezobrazená.</target>
+            </trans-unit>
+            <trans-unit id="jtzc1P2">
+                <source>description.guided_step_shop_template_hidden</source>
+                <target>Vytvořený produkt je skrytý: zadejte jeho název a ceny a pak ho publikujte.</target>
+            </trans-unit>
+            <trans-unit id="0YJ3gDM">
+                <source>description.guided_step_shop_template_open</source>
+                <target>Šablona se vytváří z existujícího produktu, nikdy z prázdného formuláře.</target>
+            </trans-unit>
+            <trans-unit id="IwyRZoZ">
+                <source>description.guided_step_shop_template_save</source>
+                <target>Šablona se otevře hned po vytvoření: uložte ji a dostanete se na seznam šablon.</target>
+            </trans-unit>
+            <trans-unit id="aYdC96C">
+                <source>description.guided_step_shop_template_templates</source>
+                <target>Šablony mají vlastní seznam. Totéž tlačítko, v katalogu „Šablony“, tady ukazuje „Produkty“ a vrátí vás zpět.</target>
+            </trans-unit>
+            <trans-unit id="2_nEywQ">
+                <source>description.guided_step_shop_test_mode_banner</source>
+                <target>Banner na každé stránce obchodu oznamuje, že se teprve připravuje, a vyhledávače do té doby nemají přístup – platby mají vlastní testovací režim a oba jsou na sobě nezávislé.</target>
+            </trans-unit>
+            <trans-unit id="gMRdMfy">
+                <source>description.guided_step_shop_test_mode_disable</source>
+                <target>Totéž tlačítko v den, kdy je katalog připravený ke čtení: obchod je pro vyhledávače znovu přístupný.</target>
+            </trans-unit>
+            <trans-unit id="JvkgUAk">
+                <source>description.guided_step_shop_test_mode_enable</source>
+                <target>Jedno kliknutí bez potvrzení: obchod je v testovacím režimu od dalšího načtení stránky.</target>
+            </trans-unit>
+            <trans-unit id="C3SshWm">
+                <source>description.guided_step_shop_test_mode_open</source>
+                <target>Rychlý přístup najdete mezi ostatními, nad sekcemi.</target>
+            </trans-unit>
+            <trans-unit id="5ftpjF_">
+                <source>description.guided_step_shop_translate_action</source>
+                <target>Tlačítko otevře stránku produktu rovnou v prvním jazyce k překladu. Zobrazuje se jen tehdy, když má web více než jeden jazyk.</target>
+            </trans-unit>
+            <trans-unit id="TuGVnPb">
+                <source>description.guided_step_shop_translate_categories</source>
+                <target>Kategorie se překládají stejným tlačítkem na vlastní obrazovce: název a popis; uvítací věta na stránce obchodu se překládá na vlastní obrazovce pomocí jazykových záložek.</target>
+            </trans-unit>
+            <trans-unit id="Ufjm5Cj">
+                <source>description.guided_step_shop_translate_description</source>
+                <target>Stejný editor jako na obrazovce původního textu: odstavce a odkazy zůstanou zachované.</target>
+            </trans-unit>
+            <trans-unit id="U.6BPK7">
+                <source>description.guided_step_shop_translate_gift_card_text</source>
+                <target>Věta vytištěná na dárkové kartě, pokud ji produkt prodává: u běžného produktu je prázdná a není co překládat.</target>
+            </trans-unit>
+            <trans-unit id="m99s1WP">
+                <source>description.guided_step_shop_translate_items</source>
+                <target>Má-li produkt varianty, má každá z nich svůj název a popis pod poli stránky: u produktu bez variant se žádné nezobrazují.</target>
+            </trans-unit>
+            <trans-unit id="aaEQErZ">
+                <source>description.guided_step_shop_translate_open</source>
+                <target>Katalog tak, jak ho čte obchod, bez produktů v koši.</target>
+            </trans-unit>
+            <trans-unit id="PKr0.Yx">
+                <source>description.guided_step_shop_translate_save</source>
+                <target>Překlad je publikovaný hned po uložení, na adrese daného jazyka.</target>
+            </trans-unit>
+            <trans-unit id="jvGtokx">
+                <source>description.guided_step_shop_translate_tabs</source>
+                <target>Záložky přepínají mezi jazyky, první je ten, ve kterém byla stránka napsaná.</target>
+            </trans-unit>
+            <trans-unit id="eYMlYQ0">
+                <source>description.guided_step_shop_translate_title</source>
+                <target>Název v hranatých závorkách je v původním jazyce: zobrazuje se, dokud nic nezadáte.</target>
+            </trans-unit>
+            <trans-unit id="9inURXg">
+                <source>description.guided_step_shop_trash_delete</source>
+                <target>Tady „Přesunout do koše“ odebere produkt z obchodu, aniž by se cokoli ztratilo; zaškrtnete-li více produktů, přesunou se společně.</target>
+            </trans-unit>
+            <trans-unit id="H1.2khY">
+                <source>description.guided_step_shop_trash_delete_permanently</source>
+                <target>Jediný krok, který něco zničí: produkt, jeho obrázky a soubory zmizí a žádná objednávka už je nikdy neukáže. Zaškrtněte více produktů a vysypte koš najednou.</target>
+            </trans-unit>
+            <trans-unit id="qsvJO9b">
+                <source>description.guided_step_shop_trash_hidden</source>
+                <target>Už prodaný produkt je lepší nechat v koši než smazat: objednávky, které ho obsahují, dál čtou jeho stránku.</target>
+            </trans-unit>
+            <trans-unit id="8IkkMgb">
+                <source>description.guided_step_shop_trash_open</source>
+                <target>Do koše se dostanete ze seznamu katalogu a odtud se do něj také přesouvá.</target>
+            </trans-unit>
+            <trans-unit id="YFUVmZB">
+                <source>description.guided_step_shop_trash_open_bin</source>
+                <target>Totéž tlačítko v katalogu otevře koš a uvnitř koše ukazuje „Produkty“ a vrátí vás zpět.</target>
+            </trans-unit>
+            <trans-unit id="QE39moN">
+                <source>description.guided_step_shop_trash_restore</source>
+                <target>Produkt se vrátí do katalogu se svými obrázky, položkami a bloky, v obchodu je skrytý.</target>
+            </trans-unit>
+            <trans-unit id="GSsAj1F">
+                <source>description.items_oversold</source>
+                <target>Položky zaplacené nad rámec skladu: %count% (%items%), protože dvě platby dorazily současně. Zákazníci zaplatili: doplňte sklad, nebo vraťte peníze, a poté zvyšte limit položky.</target>
+            </trans-unit>
+            <trans-unit id="ZFRC0kd">
+                <source>flash.product_created_from_template</source>
+                <target>Produkt byl vytvořen ze šablony. Zůstane skrytý, dokud ho nepublikujete.</target>
+            </trans-unit>
+            <trans-unit id="O4ItfqQ">
+                <source>flash.product_deleted_permanently</source>
+                <target>Produkt byl trvale smazán i se svými obrázky a soubory.</target>
+            </trans-unit>
+            <trans-unit id="JDH5ZtI">
+                <source>flash.product_duplicated</source>
+                <target>Produkt byl duplikován: kopie je koncept, publikujte ji, až bude připravená.</target>
+            </trans-unit>
+            <trans-unit id="sX6Y83S">
+                <source>flash.product_restored</source>
+                <target>Produkt byl obnoven: vrací se jako koncept.</target>
+            </trans-unit>
+            <trans-unit id="4q5Xdl5">
+                <source>flash.shop_test_mode_disabled</source>
+                <target>Obchod už není v testovacím režimu: banner z jeho stránek zmizel.</target>
+            </trans-unit>
+            <trans-unit id="KUXhXBZ">
+                <source>flash.shop_test_mode_enabled</source>
+                <target>Obchod je v testovacím režimu: každá stránka návštěvníka upozorňuje, že se nic doopravdy neprodává.</target>
+            </trans-unit>
+            <trans-unit id="3cn7PB1">
+                <source>flash.template_created</source>
+                <target>Šablona byla vytvořena. Zůstává skrytá a zobrazuje se jen v seznamu šablon.</target>
+            </trans-unit>
+            <trans-unit id="icfsMlU">
+                <source>label.add</source>
+                <target>Přidat</target>
+            </trans-unit>
+            <trans-unit id="4jca4DY">
+                <source>label.added</source>
+                <target>přidáno!</target>
+            </trans-unit>
+            <trans-unit id="dnzVgba">
+                <source>label.age</source>
+                <target>Věk</target>
+            </trans-unit>
+            <trans-unit id="z7fVVbq">
+                <source>label.age_help</source>
+                <target>Věk, pro který je produkt určený, jen číslicemi: „3-8“, nebo „15-“ od 15 let. Zveřejňuje se ve strukturovaných datech, kde ho vyhledávače čtou jako dva věky. Od 18 let vyžaduje nákup i stažení ověření věku go.cam.</target>
+            </trans-unit>
+            <trans-unit id="DV7pCcB">
+                <source>label.age_verification_required</source>
+                <target>Tato položka je jen pro plnoleté: před platbou bude anonymně ověřen váš věk.</target>
+            </trans-unit>
+            <trans-unit id="Ie8AVhj">
+                <source>label.age_verification_required_title</source>
+                <target>Ověření věku</target>
+            </trans-unit>
+            <trans-unit id="5bnbli8">
+                <source>label.all_our_items</source>
+                <target>Všechny naše položky</target>
+            </trans-unit>
+            <trans-unit id="nxr_6H5">
+                <source>label.alt</source>
+                <target>Alternativní text</target>
+            </trans-unit>
+            <trans-unit id="UeTGqSs">
+                <source>label.available_at</source>
+                <target>Dostupné od</target>
+            </trans-unit>
+            <trans-unit id="XrZvAsk">
+                <source>label.back_in_stock_buy</source>
+                <target>Zobrazit položku</target>
+            </trans-unit>
+            <trans-unit id="WxB5Tgi">
+                <source>label.back_in_stock_hurry</source>
+                <target>Zásoby jsou omezené a možná na ni nečekáte jen vy.</target>
+            </trans-unit>
+            <trans-unit id="DIPbXuM">
+                <source>label.back_in_stock_intro</source>
+                <target>Dobrá zpráva: %item% je znovu skladem.</target>
+            </trans-unit>
+            <trans-unit id="TLMbvEy">
+                <source>label.back_in_stock_subject</source>
+                <target>Položka, na kterou čekáte, je zpět</target>
+            </trans-unit>
+            <trans-unit id="lkLY3G1">
+                <source>label.back_in_stock_unsubscribe</source>
+                <target>Tuto zprávu dostáváte na základě své žádosti o upozornění. Pokud ho už nechcete dostávat: %url%</target>
+            </trans-unit>
+            <trans-unit id="TljQEOV">
+                <source>label.block_all_categories</source>
+                <target>Všechny kategorie</target>
+            </trans-unit>
+            <trans-unit id="T1dbw2.">
+                <source>label.block_button_type</source>
+                <target>Styl tlačítka</target>
+            </trans-unit>
+            <trans-unit id="8T9Q76Z">
+                <source>label.block_categories</source>
+                <target>Kategorie produktů</target>
+            </trans-unit>
+            <trans-unit id="g7.CWul">
+                <source>label.block_categories_description</source>
+                <target>Odkazy na kategorie obchodu</target>
+            </trans-unit>
+            <trans-unit id="xzaPeIL">
+                <source>label.block_category</source>
+                <target>Kategorie</target>
+            </trans-unit>
+            <trans-unit id="jBqMGEW">
+                <source>label.block_current_product</source>
+                <target>Produkt této stránky</target>
+            </trans-unit>
+            <trans-unit id="M1RweXW">
+                <source>label.block_display_more</source>
+                <target>Zobrazit odkaz na obchod</target>
+            </trans-unit>
+            <trans-unit id="cP2CsoT">
+                <source>label.block_gift_cards</source>
+                <target>Dárkové karty</target>
+            </trans-unit>
+            <trans-unit id="mjalnkx">
+                <source>label.block_gift_cards_description</source>
+                <target>Dárkové karty obchodu: u každé karty jeden obrázek a pod ním částky, za které se dá koupit.</target>
+            </trans-unit>
+            <trans-unit id="AvLaFXa">
+                <source>label.block_max_categories</source>
+                <target>Počet kategorií (prázdné = všechny)</target>
+            </trans-unit>
+            <trans-unit id="wgQu.La">
+                <source>label.block_max_gift_cards</source>
+                <target>Nejvyšší počet karet</target>
+            </trans-unit>
+            <trans-unit id="FFJPcCX">
+                <source>label.block_max_products</source>
+                <target>Počet produktů (prázdné = všechny)</target>
+            </trans-unit>
+            <trans-unit id="U5gqEF2">
+                <source>label.block_product</source>
+                <target>Produkt</target>
+            </trans-unit>
+            <trans-unit id="ZtuPw0_">
+                <source>label.block_product_button</source>
+                <target>Tlačítko produktu</target>
+            </trans-unit>
+            <trans-unit id="buEhDpE">
+                <source>label.block_product_button_description</source>
+                <target>Tlačítko, jehož text a odkaz se řídí produktem</target>
+            </trans-unit>
+            <trans-unit id="3LW4Kah">
+                <source>label.block_product_card</source>
+                <target>Karta produktu</target>
+            </trans-unit>
+            <trans-unit id="1m83wTE">
+                <source>label.block_product_card_description</source>
+                <target>Jeden produkt zobrazený jako karta s odkazem na jeho stránku</target>
+            </trans-unit>
+            <trans-unit id=".ZS668G">
+                <source>label.block_product_items</source>
+                <target>Položky k prodeji</target>
+            </trans-unit>
+            <trans-unit id="qF0bkue">
+                <source>label.block_product_items_description</source>
+                <target>Nákupní tabulka produktu, umístěná na jeho stránce, kam chcete</target>
+            </trans-unit>
+            <trans-unit id="M2HJM9A">
+                <source>label.block_product_placeholder</source>
+                <target>Vybrat produkt</target>
+            </trans-unit>
+            <trans-unit id="wvDp88C">
+                <source>label.block_product_slider</source>
+                <target>Slideshow produktu</target>
+            </trans-unit>
+            <trans-unit id="KP8ygtO">
+                <source>label.block_product_slider_description</source>
+                <target>Média produktu jako slideshow</target>
+            </trans-unit>
+            <trans-unit id="MIGNXDd">
+                <source>label.block_products</source>
+                <target>Produkty</target>
+            </trans-unit>
+            <trans-unit id="R6y5MiJ">
+                <source>label.block_products_description</source>
+                <target>Mřížka produktů obchodu, omezená na jednu kategorii, nebo bez omezení</target>
+            </trans-unit>
+            <trans-unit id="LUKicrM">
+                <source>label.block_random</source>
+                <target>Vybírat náhodně</target>
+            </trans-unit>
+            <trans-unit id="4NOZSN2">
+                <source>label.block_recommendations</source>
+                <target>Doporučení</target>
+            </trans-unit>
+            <trans-unit id="FktY3PT">
+                <source>label.block_recommendations_description</source>
+                <target>Produkty kupované s tímto podle vypočtené příbuznosti</target>
+            </trans-unit>
+            <trans-unit id="GIo47B4">
+                <source>label.block_search</source>
+                <target>Vyhledávání produktů</target>
+            </trans-unit>
+            <trans-unit id="lxoEvbJ">
+                <source>label.block_search_description</source>
+                <target>Okamžité vyhledávání v obchodu, omezené na jednu kategorii, nebo bez omezení</target>
+            </trans-unit>
+            <trans-unit id="SN2n7ci">
+                <source>label.block_slide_duration</source>
+                <target>Doba mezi snímky (ms, 0 = ručně)</target>
+            </trans-unit>
+            <trans-unit id="t9d9.Qz">
+                <source>label.block_title</source>
+                <target>Nadpis (nepovinný)</target>
+            </trans-unit>
+            <trans-unit id="OncQEBy">
+                <source>label.blocks</source>
+                <target>Bloky</target>
+            </trans-unit>
+            <trans-unit id="Ee8zzIz">
+                <source>label.brand</source>
+                <target>Značka</target>
+            </trans-unit>
+            <trans-unit id="8jIsWJl">
+                <source>label.brand_help</source>
+                <target>Výrobce produktu, zveřejněný ve strukturovaných datech. U produktu, který si vyrábíte sami, nechte prázdné: místo něj se uvede název obchodu.</target>
+            </trans-unit>
+            <trans-unit id="eCcX0_G">
+                <source>label.breadcrumb</source>
+                <target>Drobečková navigace</target>
+            </trans-unit>
+            <trans-unit id="7qqvm2o">
+                <source>label.categories</source>
+                <target>Kategorie</target>
+            </trans-unit>
+            <trans-unit id="xS4pB3k">
+                <source>label.category</source>
+                <target>Kategorie</target>
+            </trans-unit>
+            <trans-unit id="pVZ2WV6">
+                <source>label.category_shop</source>
+                <target>Obchod</target>
+            </trans-unit>
+            <trans-unit id="YdNIBMP">
+                <source>label.coming_soon</source>
+                <target>Již brzy</target>
+            </trans-unit>
+            <trans-unit id="eyjXZ2b">
+                <source>label.copy_suffix</source>
+                <target>(kopie)</target>
+            </trans-unit>
+            <trans-unit id="emPIlPf">
+                <source>label.creation</source>
+                <target>Vytvoření</target>
+            </trans-unit>
+            <trans-unit id="N05sbUe">
+                <source>label.danger</source>
+                <target>Nebezpečí</target>
+            </trans-unit>
+            <trans-unit id="Zb4xuOb">
+                <source>label.description</source>
+                <target>Popis</target>
+            </trans-unit>
+            <trans-unit id="1wB4t69">
+                <source>label.digital</source>
+                <target>Digitální</target>
+            </trans-unit>
+            <trans-unit id="SEjSKCY">
+                <source>label.discount</source>
+                <target>-%discount% %</target>
+            </trans-unit>
+            <trans-unit id="tLGn0en">
+                <source>label.download</source>
+                <target>Stáhnout</target>
+            </trans-unit>
+            <trans-unit id="_Z0psnt">
+                <source>label.download_information</source>
+                <target>Informace ke stažení</target>
+            </trans-unit>
+            <trans-unit id="geEr8ry">
+                <source>label.download_link_expired</source>
+                <target>Platnost odkazu ke stažení vypršela</target>
+            </trans-unit>
+            <trans-unit id="J2sBc_e">
+                <source>label.export</source>
+                <target>Exportovat</target>
+            </trans-unit>
+            <trans-unit id="LHpZe.c">
+                <source>label.fieldset_this_language</source>
+                <target>V tomto jazyce (%language%)</target>
+            </trans-unit>
+            <trans-unit id="p8XUdUk">
+                <source>label.fieldset_this_language_help</source>
+                <target>Tyto texty patří jen k tomuto jazyku. Ostatní pole – cena, sklad, slug, kódy – jsou všude stejná a upravují se na obrazovce původního jazyka.</target>
+            </trans-unit>
+            <trans-unit id="DmcAvc0">
+                <source>label.file</source>
+                <target>Soubor</target>
+            </trans-unit>
+            <trans-unit id="1J381v2">
+                <source>label.filter</source>
+                <target>Filtrovat</target>
+            </trans-unit>
+            <trans-unit id="ap5KV_I">
+                <source>label.filter_all</source>
+                <target>Všechny</target>
+            </trans-unit>
+            <trans-unit id="jOstOiY">
+                <source>label.filter_format</source>
+                <target>Formát</target>
+            </trans-unit>
+            <trans-unit id="ufhAi57">
+                <source>label.filter_price</source>
+                <target>Cena</target>
+            </trans-unit>
+            <trans-unit id="fwFmRBN">
+                <source>label.filter_price_from</source>
+                <target>%price% a více</target>
+            </trans-unit>
+            <trans-unit id="KARfNTn">
+                <source>label.filter_reset</source>
+                <target>Zobrazit vše</target>
+            </trans-unit>
+            <trans-unit id="NZdbUrp">
+                <source>label.filter_stock</source>
+                <target>Dostupnost</target>
+            </trans-unit>
+            <trans-unit id="5fKBYyp">
+                <source>label.filter_stock_available</source>
+                <target>Jen skladem</target>
+            </trans-unit>
+            <trans-unit id="LZ7Ha2O">
+                <source>label.free</source>
+                <target>Zdarma</target>
+            </trans-unit>
+            <trans-unit id="7YaoZJJ">
+                <source>label.from_price</source>
+                <target>Od</target>
+            </trans-unit>
+            <trans-unit id="r5welbx">
+                <source>label.gift_card_design</source>
+                <target>Dárková karta</target>
+            </trans-unit>
+            <trans-unit id="EDgPVIX">
+                <source>label.gift_card_design_help</source>
+                <target>Co je vytištěno na kartě, kterou tento produkt prodává: první obrázek slouží jako její vzhled a každá z položek nese částku. U běžného produktu nechte beze změny.</target>
+            </trans-unit>
+            <trans-unit id="EiewWBg">
+                <source>label.gift_card_scratch</source>
+                <target>Stírací pole</target>
+            </trans-unit>
+            <trans-unit id="M0JOyeu">
+                <source>label.gift_card_scratch_help</source>
+                <target>Kód je skrytý pod stíracím polem na zadní straně a server ho vydá až po setření. Bez zaškrtnutí se kód vytiskne přímo na kartu, takže ho uvidí i robot, který v chatu rozbaluje odkaz.</target>
+            </trans-unit>
+            <trans-unit id="tP8Gg41">
+                <source>label.gift_card_text</source>
+                <target>Text na přední straně</target>
+            </trans-unit>
+            <trans-unit id="z7IoaXV">
+                <source>label.gift_card_text_help</source>
+                <target>Několik slov vytištěných na kartě vedle loga a částky – „Dárkový poukaz“, „Všechno nejlepší“…</target>
+            </trans-unit>
+            <trans-unit id="aqFhRmn">
+                <source>label.gift_card_value</source>
+                <target>Hodnota dárkové karty</target>
+            </trans-unit>
+            <trans-unit id="xC2sMYE">
+                <source>label.gift_card_value_help</source>
+                <target>Nechte prázdné, pokud tato položka není dárková karta: karta se pak vytvoří při zaplacení objednávky a dostane vlastní kód. DPH nechte na 0 – víceúčelový poukaz se zdaňuje při uplatnění, ne při prodeji</target>
+            </trans-unit>
+            <trans-unit id="ZW.3SN3">
+                <source>label.gtin</source>
+                <target>Čárový kód (EAN, ISBN)</target>
+            </trans-unit>
+            <trans-unit id="yvlKrPv">
+                <source>label.gtin_help</source>
+                <target>8 až 14 číslic čárového kódu produktu. U knihy její ISBN-13. Pokud produkt žádný nemá, nechte prázdné.</target>
+            </trans-unit>
+            <trans-unit id="bVtG53a">
+                <source>label.guided_project_shop_category</source>
+                <target>Vytvořit kategorii</target>
+            </trans-unit>
+            <trans-unit id="d8GTKJp">
+                <source>label.guided_project_shop_downloadable</source>
+                <target>Prodat soubor</target>
+            </trans-unit>
+            <trans-unit id="bpfsgpt">
+                <source>label.guided_project_shop_export</source>
+                <target>Přesunout katalog</target>
+            </trans-unit>
+            <trans-unit id="P8YzNaU">
+                <source>label.guided_project_shop_gift_card</source>
+                <target>Prodat dárkovou kartu</target>
+            </trans-unit>
+            <trans-unit id="gZ3jzsI">
+                <source>label.guided_project_shop_index</source>
+                <target>Nastavit stránku obchodu</target>
+            </trans-unit>
+            <trans-unit id="rBSB7eg">
+                <source>label.guided_project_shop_merchant_feed</source>
+                <target>Publikovat v Google Shopping</target>
+            </trans-unit>
+            <trans-unit id="2sYUII0">
+                <source>label.guided_project_shop_product</source>
+                <target>Vytvořit produkt</target>
+            </trans-unit>
+            <trans-unit id="2GVEjXl">
+                <source>label.guided_project_shop_template</source>
+                <target>Vytvořit produkty ze šablony</target>
+            </trans-unit>
+            <trans-unit id="WhDofZ9">
+                <source>label.guided_project_shop_test_mode</source>
+                <target>Vyzkoušet obchod nanečisto</target>
+            </trans-unit>
+            <trans-unit id="zdcDI0T">
+                <source>label.guided_project_shop_translate</source>
+                <target>Přeložit produkt</target>
+            </trans-unit>
+            <trans-unit id="f2dRMLi">
+                <source>label.guided_project_shop_trash</source>
+                <target>Přesunout produkt do koše</target>
+            </trans-unit>
+            <trans-unit id="d71lE0c">
+                <source>label.guided_step_shop_category_description</source>
+                <target>Představit kategorii</target>
+            </trans-unit>
+            <trans-unit id="aWe3xga">
+                <source>label.guided_step_shop_category_empty</source>
+                <target>Zatím zůstává skrytá</target>
+            </trans-unit>
+            <trans-unit id="e.hxEVI">
+                <source>label.guided_step_shop_category_name</source>
+                <target>Pojmenovat ji</target>
+            </trans-unit>
+            <trans-unit id="oKer7Gx">
+                <source>label.guided_step_shop_category_new</source>
+                <target>Přidat kategorii</target>
+            </trans-unit>
+            <trans-unit id="OxpTZ9Q">
+                <source>label.guided_step_shop_category_open</source>
+                <target>Otevřít kategorie</target>
+            </trans-unit>
+            <trans-unit id="AOTLOTi">
+                <source>label.guided_step_shop_category_position</source>
+                <target>Určit její pozici</target>
+            </trans-unit>
+            <trans-unit id="thmhdk.">
+                <source>label.guided_step_shop_category_save</source>
+                <target>Uložit</target>
+            </trans-unit>
+            <trans-unit id="afo3Ksr">
+                <source>label.guided_step_shop_category_slug</source>
+                <target>Zkontrolovat adresu</target>
+            </trans-unit>
+            <trans-unit id="7TUdmbB">
+                <source>label.guided_step_shop_downloadable_delivery</source>
+                <target>Co dostane kupující</target>
+            </trans-unit>
+            <trans-unit id="4sbtZMI">
+                <source>label.guided_step_shop_downloadable_edit</source>
+                <target>Upravit produkt</target>
+            </trans-unit>
+            <trans-unit id="P7H0iG3">
+                <source>label.guided_step_shop_downloadable_file</source>
+                <target>Připojit soubor</target>
+            </trans-unit>
+            <trans-unit id="gLtawPH">
+                <source>label.guided_step_shop_downloadable_items</source>
+                <target>Přejít k položkám</target>
+            </trans-unit>
+            <trans-unit id="yvQD0p3">
+                <source>label.guided_step_shop_downloadable_open</source>
+                <target>Otevřít produkty</target>
+            </trans-unit>
+            <trans-unit id="S9Cx7Hm">
+                <source>label.guided_step_shop_downloadable_save</source>
+                <target>Uložit</target>
+            </trans-unit>
+            <trans-unit id="pMdzJwT">
+                <source>label.guided_step_shop_export_import</source>
+                <target>Načíst ho jinde</target>
+            </trans-unit>
+            <trans-unit id="mhHJ4B3">
+                <source>label.guided_step_shop_export_open</source>
+                <target>Otevřít produkty</target>
+            </trans-unit>
+            <trans-unit id="rCJY.BL">
+                <source>label.guided_step_shop_export_run</source>
+                <target>Exportujte výběr</target>
+            </trans-unit>
+            <trans-unit id="XTyOQIo">
+                <source>label.guided_step_shop_export_select</source>
+                <target>Zaškrtnout, co se má exportovat</target>
+            </trans-unit>
+            <trans-unit id="kkwVB_a">
+                <source>label.guided_step_shop_gift_card_edit</source>
+                <target>Upravit produkt</target>
+            </trans-unit>
+            <trans-unit id="ztA9Kf_">
+                <source>label.guided_step_shop_gift_card_issued</source>
+                <target>Kód se vytvoří při prodeji</target>
+            </trans-unit>
+            <trans-unit id="54Y3h4V">
+                <source>label.guided_step_shop_gift_card_open</source>
+                <target>Otevřít produkty</target>
+            </trans-unit>
+            <trans-unit id="p8YtOBM">
+                <source>label.guided_step_shop_gift_card_save</source>
+                <target>Uložit</target>
+            </trans-unit>
+            <trans-unit id="sDysCA4">
+                <source>label.guided_step_shop_gift_card_scratch</source>
+                <target>Skrýt kód</target>
+            </trans-unit>
+            <trans-unit id="uPmDrcm">
+                <source>label.guided_step_shop_gift_card_text</source>
+                <target>Napsat, co na ní bude vytištěno</target>
+            </trans-unit>
+            <trans-unit id="AlQ0guP">
+                <source>label.guided_step_shop_gift_card_value</source>
+                <target>Určit její hodnotu</target>
+            </trans-unit>
+            <trans-unit id="_v.Xu6a">
+                <source>label.guided_step_shop_index_blocks</source>
+                <target>Sestavit obsah nad seznamem</target>
+            </trans-unit>
+            <trans-unit id="OLl8Za1">
+                <source>label.guided_step_shop_index_intro</source>
+                <target>Napsat uvítací větu</target>
+            </trans-unit>
+            <trans-unit id="75vppuM">
+                <source>label.guided_step_shop_index_open</source>
+                <target>Otevřít stránku obchodu</target>
+            </trans-unit>
+            <trans-unit id="Rt97UtT">
+                <source>label.guided_step_shop_index_save</source>
+                <target>Uložit</target>
+            </trans-unit>
+            <trans-unit id="ltMnaKm">
+                <source>label.guided_step_shop_merchant_feed_open</source>
+                <target>Otevřít stránku obchodu</target>
+            </trans-unit>
+            <trans-unit id="2lSNS9P">
+                <source>label.guided_step_shop_merchant_feed_paste</source>
+                <target>Zadat je v Merchant Center</target>
+            </trans-unit>
+            <trans-unit id="u9YjcFD">
+                <source>label.guided_step_shop_merchant_feed_urls</source>
+                <target>Poznamenat si adresy</target>
+            </trans-unit>
+            <trans-unit id="ou2A4o9">
+                <source>label.guided_step_shop_product_age</source>
+                <target>Uvést, pro koho je určený</target>
+            </trans-unit>
+            <trans-unit id="YGYOF33">
+                <source>label.guided_step_shop_product_available_at</source>
+                <target>Uvést, odkdy je dostupný</target>
+            </trans-unit>
+            <trans-unit id="D2tTqXZ">
+                <source>label.guided_step_shop_product_brand</source>
+                <target>Uvést jeho značku</target>
+            </trans-unit>
+            <trans-unit id="yLR4.BL">
+                <source>label.guided_step_shop_product_categories</source>
+                <target>Zařadit ho</target>
+            </trans-unit>
+            <trans-unit id="utAk51k">
+                <source>label.guided_step_shop_product_description</source>
+                <target>Popsat ho</target>
+            </trans-unit>
+            <trans-unit id=".Yx97JL">
+                <source>label.guided_step_shop_product_hidden</source>
+                <target>Zobrazit ho</target>
+            </trans-unit>
+            <trans-unit id="LiJ8rGX">
+                <source>label.guided_step_shop_product_item_add</source>
+                <target>Přidat první položku</target>
+            </trans-unit>
+            <trans-unit id="uyINRLX">
+                <source>label.guided_step_shop_product_items</source>
+                <target>Přejít k položkám</target>
+            </trans-unit>
+            <trans-unit id="hYGUKMW">
+                <source>label.guided_step_shop_product_language</source>
+                <target>Uvést jeho jazyk</target>
+            </trans-unit>
+            <trans-unit id="KkZxe54">
+                <source>label.guided_step_shop_product_medias</source>
+                <target>Přidat jeho obrázky</target>
+            </trans-unit>
+            <trans-unit id="TmM1lIv">
+                <source>label.guided_step_shop_product_new</source>
+                <target>Přidat produkt</target>
+            </trans-unit>
+            <trans-unit id="zV2NlP6">
+                <source>label.guided_step_shop_product_open</source>
+                <target>Otevřít produkty</target>
+            </trans-unit>
+            <trans-unit id="vXhca05">
+                <source>label.guided_step_shop_product_price</source>
+                <target>Vyplnit jeho cenu</target>
+            </trans-unit>
+            <trans-unit id="Xu75FUa">
+                <source>label.guided_step_shop_product_related_products</source>
+                <target>Přiřadit k němu další produkty</target>
+            </trans-unit>
+            <trans-unit id="hoMM4Xh">
+                <source>label.guided_step_shop_product_report</source>
+                <target>Zapnout nebo vypnout nahlášení</target>
+            </trans-unit>
+            <trans-unit id="7ozDsTN">
+                <source>label.guided_step_shop_product_save</source>
+                <target>Uložit</target>
+            </trans-unit>
+            <trans-unit id="Q4vQ_4v">
+                <source>label.guided_step_shop_product_social</source>
+                <target>Sledovat příspěvky</target>
+            </trans-unit>
+            <trans-unit id="XvTng1B">
+                <source>label.guided_step_shop_product_title</source>
+                <target>Dát mu název</target>
+            </trans-unit>
+            <trans-unit id="OTGhWr8">
+                <source>label.guided_step_shop_template_create_product</source>
+                <target>Vytvořit produkt</target>
+            </trans-unit>
+            <trans-unit id="8Fnm3x5">
+                <source>label.guided_step_shop_template_create_template</source>
+                <target>Vytvořit šablonu</target>
+            </trans-unit>
+            <trans-unit id="kPqi1O0">
+                <source>label.guided_step_shop_template_hidden</source>
+                <target>Co ještě zbývá</target>
+            </trans-unit>
+            <trans-unit id="dtvuL0_">
+                <source>label.guided_step_shop_template_open</source>
+                <target>Otevřít produkty</target>
+            </trans-unit>
+            <trans-unit id="arKHINE">
+                <source>label.guided_step_shop_template_save</source>
+                <target>Uložit šablonu</target>
+            </trans-unit>
+            <trans-unit id="VF89UIS">
+                <source>label.guided_step_shop_template_templates</source>
+                <target>Seznam šablon</target>
+            </trans-unit>
+            <trans-unit id="kPFMCJm">
+                <source>label.guided_step_shop_test_mode_banner</source>
+                <target>Co vidí návštěvník</target>
+            </trans-unit>
+            <trans-unit id="rMwDa3p">
+                <source>label.guided_step_shop_test_mode_disable</source>
+                <target>Vypnout ho</target>
+            </trans-unit>
+            <trans-unit id="ncTi9Ee">
+                <source>label.guided_step_shop_test_mode_enable</source>
+                <target>Zapnout testovací režim</target>
+            </trans-unit>
+            <trans-unit id=".HMBUIL">
+                <source>label.guided_step_shop_test_mode_open</source>
+                <target>Vrátit se na řídicí panel</target>
+            </trans-unit>
+            <trans-unit id="ZNCpc6S">
+                <source>label.guided_step_shop_translate_action</source>
+                <target>Otevřít obrazovku jazyka</target>
+            </trans-unit>
+            <trans-unit id="ohM2pqm">
+                <source>label.guided_step_shop_translate_categories</source>
+                <target>Přeložit kategorie</target>
+            </trans-unit>
+            <trans-unit id="f3bDFuK">
+                <source>label.guided_step_shop_translate_description</source>
+                <target>Přeložit popis</target>
+            </trans-unit>
+            <trans-unit id="3x74kY8">
+                <source>label.guided_step_shop_translate_gift_card_text</source>
+                <target>Přeložit text na přední straně</target>
+            </trans-unit>
+            <trans-unit id="8fCzjaA">
+                <source>label.guided_step_shop_translate_items</source>
+                <target>Přeložit varianty</target>
+            </trans-unit>
+            <trans-unit id="x1sfH28">
+                <source>label.guided_step_shop_translate_open</source>
+                <target>Otevřít produkty</target>
+            </trans-unit>
+            <trans-unit id="ZkNXOtY">
+                <source>label.guided_step_shop_translate_save</source>
+                <target>Uložit</target>
+            </trans-unit>
+            <trans-unit id="9IyHkew">
+                <source>label.guided_step_shop_translate_tabs</source>
+                <target>Vybrat jazyk</target>
+            </trans-unit>
+            <trans-unit id="GOW__Q1">
+                <source>label.guided_step_shop_translate_title</source>
+                <target>Přeložit název</target>
+            </trans-unit>
+            <trans-unit id="4SpgxyJ">
+                <source>label.guided_step_shop_trash_delete</source>
+                <target>Přesunout produkt do koše</target>
+            </trans-unit>
+            <trans-unit id="fSnPCms">
+                <source>label.guided_step_shop_trash_delete_permanently</source>
+                <target>Nadobro ho smazat</target>
+            </trans-unit>
+            <trans-unit id="KajQ_4C">
+                <source>label.guided_step_shop_trash_hidden</source>
+                <target>Co po něm zůstane</target>
+            </trans-unit>
+            <trans-unit id="tcZMvCK">
+                <source>label.guided_step_shop_trash_open</source>
+                <target>Otevřít produkty</target>
+            </trans-unit>
+            <trans-unit id=".cJxouw">
+                <source>label.guided_step_shop_trash_open_bin</source>
+                <target>Otevřít koš</target>
+            </trans-unit>
+            <trans-unit id="SpILA5w">
+                <source>label.guided_step_shop_trash_restore</source>
+                <target>Vrátit produkt zpět</target>
+            </trans-unit>
+            <trans-unit id="i0R_Ccz">
+                <source>label.health_check_advice_shop_offender</source>
+                <target>%item% - %info%</target>
+            </trans-unit>
+            <trans-unit id="oRug2g0">
+                <source>label.health_check_advice_shop_offenders</source>
+                <target>Dotčené položky nebo objednávky: %count%</target>
+            </trans-unit>
+            <trans-unit id="szrFxJp">
+                <source>label.health_check_product_json_ld_call_failed</source>
+                <target>Stránku produktu se nepodařilo načíst: %message%</target>
+            </trans-unit>
+            <trans-unit id="Jkjh7Sw">
+                <source>label.health_check_product_json_ld_invalid</source>
+                <target>Nečitelné bloky strukturovaných dat na stránce: %count%</target>
+            </trans-unit>
+            <trans-unit id="noGS144">
+                <source>label.health_check_product_json_ld_missing</source>
+                <target>Stránka neobsahuje žádná strukturovaná data</target>
+            </trans-unit>
+            <trans-unit id="4wrZju5">
+                <source>label.health_check_product_json_ld_no_product</source>
+                <target>Stránka obsahuje strukturovaná data, ale žádná nepopisují Product</target>
+            </trans-unit>
+            <trans-unit id="98zF3XC">
+                <source>label.health_check_product_json_ld_ok</source>
+                <target>Strukturovaná data Product se poskytují a jsou čitelná</target>
+            </trans-unit>
+            <trans-unit id="9GvdsG5">
+                <source>label.health_check_product_not_served</source>
+                <target>Stránka produktu neodpovídá – nebylo na ní možné nic přečíst</target>
+            </trans-unit>
+            <trans-unit id="xRdjOuQ">
+                <source>label.health_check_shop_check_failed</source>
+                <target>Kontrolu se nepodařilo spustit: %message%</target>
+            </trans-unit>
+            <trans-unit id="bNPHxzr">
+                <source>label.health_check_shop_free_items</source>
+                <target>Položky v prodeji s nulovou cenou</target>
+            </trans-unit>
+            <trans-unit id="aSacsVA">
+                <source>label.health_check_shop_free_items_ko</source>
+                <target>Položky v prodeji s nulovou cenou: %count% – záměrně, nebo cenu smazala úprava</target>
+            </trans-unit>
+            <trans-unit id="NStsOv5">
+                <source>label.health_check_shop_free_items_ok</source>
+                <target>Každá položka v prodeji má cenu</target>
+            </trans-unit>
+            <trans-unit id="7IVzSaj">
+                <source>label.health_check_shop_free_items_skipped</source>
+                <target>Tento katalog je zdarma záměrně, ne výjimečně – nic se nehlásí</target>
+            </trans-unit>
+            <trans-unit id="Itd3h6w">
+                <source>label.health_check_shop_oversold_items</source>
+                <target>Položky prodané nad rámec skladu</target>
+            </trans-unit>
+            <trans-unit id="pR8rRwm">
+                <source>label.health_check_shop_oversold_items_ko</source>
+                <target>Položky objednané vícekrát, než kolik je uvedeno na skladě: %count%</target>
+            </trans-unit>
+            <trans-unit id="P6GVvVg">
+                <source>label.health_check_shop_oversold_items_ok</source>
+                <target>Žádná položka se neprodala nad rámec uvedeného skladu</target>
+            </trans-unit>
+            <trans-unit id="ZdGNSXY">
+                <source>label.health_check_shop_undelivered_downloads</source>
+                <target>Zaplacené a nikdy nedodané soubory</target>
+            </trans-unit>
+            <trans-unit id="ubtWEl4">
+                <source>label.health_check_shop_undelivered_downloads_ko</source>
+                <target>Zaplacené objednávky, jejichž soubory nebyly nikdy zkopírovány ani odeslány: %count%</target>
+            </trans-unit>
+            <trans-unit id=".5Y0OQS">
+                <source>label.health_check_shop_undelivered_downloads_ok</source>
+                <target>Každá nedávná objednávka se souborem byla dodána</target>
+            </trans-unit>
+            <trans-unit id="w3xdU2K">
+                <source>label.hidden</source>
+                <target>Skryto</target>
+            </trans-unit>
+            <trans-unit id="cBE2pj8">
+                <source>label.in_stock</source>
+                <target>Skladem</target>
+            </trans-unit>
+            <trans-unit id="8iYpE_k">
+                <source>label.info_merchant_feed</source>
+                <target>Kanál Google Merchant Center: adresa, kterou zadáte v Merchant Center, jedna pro každý jazyk, ve kterém jsou produkty napsané.</target>
+            </trans-unit>
+            <trans-unit id="Z80EvFO">
+                <source>label.info_merchant_feed_no_site_url</source>
+                <target>Nejprve nastavte adresu webu: Merchant Center přijímá jen úplné adresy.</target>
+            </trans-unit>
+            <trans-unit id="Mvnz8pI">
+                <source>label.info_product</source>
+                <target>Produkty se v obchodu zobrazují vzestupně podle pozice, poté podle názvu.</target>
+            </trans-unit>
+            <trans-unit id="P5Cp_XO">
+                <source>label.info_product_category</source>
+                <target>Kategorie sdružuje produkty; v obchodu se objeví, jakmile obsahuje alespoň jeden produkt.</target>
+            </trans-unit>
+            <trans-unit id="rPP0uTJ">
+                <source>label.info_shop_index</source>
+                <target>Úvodní stránka obchodu: co říká nad kategoriemi a produkty, které vypisuje, sestavená ze stejných bloků jako stránka produktu.</target>
+            </trans-unit>
+            <trans-unit id="EkFFPCh">
+                <source>label.info_shop_link</source>
+                <target>Všechny naše položky k objednání online s doručením až k vám domů.</target>
+            </trans-unit>
+            <trans-unit id="OCHL2hS">
+                <source>label.info_templates</source>
+                <target>Šablona se na webu nikdy nezobrazuje. Slouží k vytváření produktů, které převezmou její texty, položky i jejich překlady: použijte „Vytvořit produkt“. Šablonu vytvoříte pomocí „Vytvořit šablonu“ u produktu.</target>
+            </trans-unit>
+            <trans-unit id="Bw6Jk.r">
+                <source>label.item_already_downloaded</source>
+                <target>Položka již byla stažena</target>
+            </trans-unit>
+            <trans-unit id="efI46hE">
+                <source>label.item_condition</source>
+                <target>Stav</target>
+            </trans-unit>
+            <trans-unit id="Azkfjys">
+                <source>label.item_condition_damaged</source>
+                <target>Poškozené</target>
+            </trans-unit>
+            <trans-unit id="eacC..I">
+                <source>label.item_condition_help</source>
+                <target>Zveřejňuje se ve strukturovaných datech pro vyhledávače; pokud nechcete nic uvádět, nechte prázdné</target>
+            </trans-unit>
+            <trans-unit id="ndY2DFJ">
+                <source>label.item_condition_new</source>
+                <target>Nové</target>
+            </trans-unit>
+            <trans-unit id="6L2Rnvd">
+                <source>label.item_condition_refurbished</source>
+                <target>Repasované</target>
+            </trans-unit>
+            <trans-unit id="4lbhnme">
+                <source>label.item_condition_unstated</source>
+                <target>Neuvedeno</target>
+            </trans-unit>
+            <trans-unit id="oc.sz5_">
+                <source>label.item_condition_used</source>
+                <target>Použité</target>
+            </trans-unit>
+            <trans-unit id="HBJI6qv">
+                <source>label.items</source>
+                <target>Položky</target>
+            </trans-unit>
+            <trans-unit id="yPxrlYW">
+                <source>label.items_oversold</source>
+                <target>Položky prodané nad rámec skladu</target>
+            </trans-unit>
+            <trans-unit id="Ogsv.lD">
+                <source>label.language</source>
+                <target>Jazyk</target>
+            </trans-unit>
+            <trans-unit id="metSQ0G">
+                <source>label.language_help</source>
+                <target>Jazyk, ve kterém je produkt napsaný. Prázdné pole znamená jazyk webu; kniha ho přebírá ze svého záznamu. Rozděluje kanál Google Merchant Center podle jazyků.</target>
+            </trans-unit>
+            <trans-unit id="d9tKXhO">
+                <source>label.limited_quantity</source>
+                <target>Omezené množství</target>
+            </trans-unit>
+            <trans-unit id="1Sq15Xv">
+                <source>label.limited_quantity_help</source>
+                <target>Pro neomezený sklad nechte prázdné, hodnotou 0 položku natrvalo stáhnete z prodeje</target>
+            </trans-unit>
+            <trans-unit id="ut_.nR5">
+                <source>label.link</source>
+                <target>Odkaz</target>
+            </trans-unit>
+            <trans-unit id="knMSD8.">
+                <source>label.load_more</source>
+                <target>Zobrazit další produkty</target>
+            </trans-unit>
+            <trans-unit id="hC0xs1.">
+                <source>label.media</source>
+                <target>Média</target>
+            </trans-unit>
+            <trans-unit id="baXk6pr">
+                <source>label.modification</source>
+                <target>Úprava</target>
+            </trans-unit>
+            <trans-unit id="aSiMEIt">
+                <source>label.name</source>
+                <target>Název</target>
+            </trans-unit>
+            <trans-unit id="0Bj82Az">
+                <source>label.new</source>
+                <target>Nové</target>
+            </trans-unit>
+            <trans-unit id="UQZLyZO">
+                <source>label.no_item</source>
+                <target>Žádná položka. Zkuste se vrátit později.</target>
+            </trans-unit>
+            <trans-unit id="nGq_qPJ">
+                <source>label.no_more_items_available</source>
+                <target>Je nám líto, žádné další položky už nejsou k dispozici</target>
+            </trans-unit>
+            <trans-unit id=".Wnwz.q">
+                <source>label.no_search_result</source>
+                <target>Vašemu hledání neodpovídá žádný výsledek.</target>
+            </trans-unit>
+            <trans-unit id="t0os1gp">
+                <source>label.out_of_stock</source>
+                <target>Není skladem</target>
+            </trans-unit>
+            <trans-unit id="Q0MQZrk">
+                <source>label.physical</source>
+                <target>Fyzický</target>
+            </trans-unit>
+            <trans-unit id="Rfi.GLm">
+                <source>label.position</source>
+                <target>Pozice</target>
+            </trans-unit>
+            <trans-unit id="ljaH9fz">
+                <source>label.preview_mode</source>
+                <target>Náhled: tento produkt ještě není publikovaný.</target>
+            </trans-unit>
+            <trans-unit id="xOZNrCi">
+                <source>label.price</source>
+                <target>Cena</target>
+            </trans-unit>
+            <trans-unit id="bXrlSC3">
+                <source>label.price_before</source>
+                <target>Původní cena</target>
+            </trans-unit>
+            <trans-unit id="uLkfCD5">
+                <source>label.price_before_help</source>
+                <target>Přeškrtnutá cena zobrazená vedle aktuální ceny. V Evropské unii to musí být nejnižší cena, za kterou se produkt prodával v posledních 30 dnech.</target>
+            </trans-unit>
+            <trans-unit id="NZ3n3re">
+                <source>label.primary</source>
+                <target>Primární</target>
+            </trans-unit>
+            <trans-unit id="toNOUZZ">
+                <source>label.product</source>
+                <target>Produkt</target>
+            </trans-unit>
+            <trans-unit id="gHiLn7M">
+                <source>label.product_item_file_help</source>
+                <target>Soubor, který bude odeslán ke stažení</target>
+            </trans-unit>
+            <trans-unit id="p2tXQxl">
+                <source>label.product_item_hidden_help</source>
+                <target>Zaškrtnutím tuto položku stáhnete z prodeje, bez smazání a beze ztráty jejího souboru</target>
+            </trans-unit>
+            <trans-unit id="MKGqUz2">
+                <source>label.product_item_service_help</source>
+                <target>Zaškrtněte, pokud nejde o fyzický ani digitální produkt</target>
+            </trans-unit>
+            <trans-unit id="X4Lfwhp">
+                <source>label.product_not_yet_available</source>
+                <target>Tento produkt zatím není dostupný. Bude k dispozici od:</target>
+            </trans-unit>
+            <trans-unit id="mCiqUuZ">
+                <source>label.product_social</source>
+                <target>Sociální sítě</target>
+            </trans-unit>
+            <trans-unit id="vQlxVx2">
+                <source>label.product_social_date_format</source>
+                <target>j. n.</target>
+            </trans-unit>
+            <trans-unit id="YURzf0r">
+                <source>label.product_social_published</source>
+                <target>Publikováno %date%</target>
+            </trans-unit>
+            <trans-unit id="0Li_HD4">
+                <source>label.product_social_reserved</source>
+                <target>Rezervováno %date%</target>
+            </trans-unit>
+            <trans-unit id="6cK4P9v">
+                <source>label.products</source>
+                <target>Produkty</target>
+            </trans-unit>
+            <trans-unit id="AxJkhgD">
+                <source>label.products_in_category</source>
+                <target>Položky v kategorii %category%</target>
+            </trans-unit>
+            <trans-unit id="bPEKjFs">
+                <source>label.refine</source>
+                <target>Filtrovat a řadit</target>
+            </trans-unit>
+            <trans-unit id="gjFq.h0">
+                <source>label.related_products</source>
+                <target>Související produkty</target>
+            </trans-unit>
+            <trans-unit id="tcwHncC">
+                <source>label.related_products_help</source>
+                <target>Produkty, které se mají doporučovat spolu s tímto. Pokud je vyplníte, nahradí doporučení vypočtená z historie prodejů.</target>
+            </trans-unit>
+            <trans-unit id="hWI8aee">
+                <source>label.remaining_quantity</source>
+                <target>Zbývající množství</target>
+            </trans-unit>
+            <trans-unit id="At5Ngm_">
+                <source>label.search_products</source>
+                <target>Hledat v položkách</target>
+            </trans-unit>
+            <trans-unit id="JF6qmx8">
+                <source>label.search_results</source>
+                <target>Výsledky vyhledávání</target>
+            </trans-unit>
+            <trans-unit id="knthYeK">
+                <source>label.secondary</source>
+                <target>Sekundární</target>
+            </trans-unit>
+            <trans-unit id="H9wi_u.">
+                <source>label.service</source>
+                <target>Služba</target>
+            </trans-unit>
+            <trans-unit id="VB8ZpHn">
+                <source>label.shop</source>
+                <target>Obchod</target>
+            </trans-unit>
+            <trans-unit id="6Tn4coc">
+                <source>label.shop_index</source>
+                <target>Stránka obchodu</target>
+            </trans-unit>
+            <trans-unit id="A7Y0lAL">
+                <source>label.shop_intro</source>
+                <target>Úvodní věta</target>
+            </trans-unit>
+            <trans-unit id="8PB.r2w">
+                <source>label.shop_sample_category_decoration</source>
+                <target>Dekorace</target>
+            </trans-unit>
+            <trans-unit id="iPewn9G">
+                <source>label.shop_sample_category_digital</source>
+                <target>Digitální</target>
+            </trans-unit>
+            <trans-unit id="xrWFY_l">
+                <source>label.shop_sample_category_furniture</source>
+                <target>Nábytek</target>
+            </trans-unit>
+            <trans-unit id="7g1sVY8">
+                <source>label.shop_sample_item_download_description</source>
+                <target>Ke stažení ihned po zaplacení</target>
+            </trans-unit>
+            <trans-unit id="gfPFndf">
+                <source>label.shop_sample_item_download_title</source>
+                <target>Digitální vydání</target>
+            </trans-unit>
+            <trans-unit id="8zryaLY">
+                <source>label.shop_sample_item_printed_description</source>
+                <target>Odesíláme do 48 hodin</target>
+            </trans-unit>
+            <trans-unit id="l3iAhdq">
+                <source>label.shop_sample_item_printed_title</source>
+                <target>Tištěné vydání</target>
+            </trans-unit>
+            <trans-unit id="Bystoz5">
+                <source>label.shop_sample_item_session_description</source>
+                <target>Termín se domlouvá po zaplacení</target>
+            </trans-unit>
+            <trans-unit id="21J2sAq">
+                <source>label.shop_sample_item_session_title</source>
+                <target>Dvouhodinové sezení</target>
+            </trans-unit>
+            <trans-unit id="yNZ5AqW">
+                <source>label.shop_sample_item_standard_description</source>
+                <target>Odesíláme do 48 hodin</target>
+            </trans-unit>
+            <trans-unit id="r2UXqMt">
+                <source>label.shop_sample_item_standard_title</source>
+                <target>Standardní model</target>
+            </trans-unit>
+            <trans-unit id="L6HxU2l">
+                <source>label.shop_sample_product_chair_description</source>
+                <target>Model z pařížských teras, ohýbaný v páře. Poslední kusy ukončené série.</target>
+            </trans-unit>
+            <trans-unit id="Io8xwtR">
+                <source>label.shop_sample_product_chair_title</source>
+                <target>Bistro židle</target>
+            </trans-unit>
+            <trans-unit id="ANLveV7">
+                <source>label.shop_sample_product_cushion_description</source>
+                <target>Len utkaný a vypraný v Evropě, snímatelný potah. Každým praním splývá měkčeji.</target>
+            </trans-unit>
+            <trans-unit id="rjNH1I0">
+                <source>label.shop_sample_product_cushion_title</source>
+                <target>Polštář z praného lnu</target>
+            </trans-unit>
+            <trans-unit id="7uVc8rZ">
+                <source>label.shop_sample_product_guide_description</source>
+                <target>Sto stran o tom, jak číst plán, změřit místnost a zvolit správné výšky. V tištěné podobě nebo v PDF.</target>
+            </trans-unit>
+            <trans-unit id="Yc5ejvA">
+                <source>label.shop_sample_product_guide_title</source>
+                <target>Průvodce zařizováním</target>
+            </trans-unit>
+            <trans-unit id="Yjn06Xc">
+                <source>label.shop_sample_product_lamp_description</source>
+                <target>Kloubové rameno a smaltované stínidlo na zatíženém podstavci. Nasměrujete ji jednou rukou.</target>
+            </trans-unit>
+            <trans-unit id="OcPAQzZ">
+                <source>label.shop_sample_product_lamp_title</source>
+                <target>Dílenská lampa</target>
+            </trans-unit>
+            <trans-unit id="uvgj_8N">
+                <source>label.shop_sample_product_table_description</source>
+                <target>Masivní deska na čtyřech zúžených nohách, ručně olejovaná. Každý kus si zachovává kresbu svého prkna.</target>
+            </trans-unit>
+            <trans-unit id="ljUdJwz">
+                <source>label.shop_sample_product_table_title</source>
+                <target>Dubový konferenční stolek</target>
+            </trans-unit>
+            <trans-unit id="WesZMdd">
+                <source>label.shop_sample_product_workshop_description</source>
+                <target>Dvě hodiny s bytovou designérkou, u vás doma nebo přes video, během kterých proměníte místnost od základu.</target>
+            </trans-unit>
+            <trans-unit id="AqnQ1Ux">
+                <source>label.shop_sample_product_workshop_title</source>
+                <target>Dekorační workshop</target>
+            </trans-unit>
+            <trans-unit id="zQekB1O">
+                <source>label.shop_showcase_gift_card_text</source>
+                <target>Dárkový poukaz</target>
+            </trans-unit>
+            <trans-unit id="0XhcaP1">
+                <source>label.shop_test_mode_disable</source>
+                <target>Vypnout testovací režim obchodu</target>
+            </trans-unit>
+            <trans-unit id="42W1kbx">
+                <source>label.shop_test_mode_enable</source>
+                <target>Zapnout testovací režim obchodu</target>
+            </trans-unit>
+            <trans-unit id="vIIp5EB">
+                <source>label.sku</source>
+                <target>Referenční kód</target>
+            </trans-unit>
+            <trans-unit id="k_nzmyJ">
+                <source>label.sku_help</source>
+                <target>Vaše interní označení této položky. Pokud chybí, zveřejní se místo něj její slug.</target>
+            </trans-unit>
+            <trans-unit id="0kGqgMZ">
+                <source>label.slug</source>
+                <target>Slug</target>
+            </trans-unit>
+            <trans-unit id="ymRzlWR">
+                <source>label.sold_out</source>
+                <target>Vyprodáno</target>
+            </trans-unit>
+            <trans-unit id="X2V5fJE">
+                <source>label.sort</source>
+                <target>Řadit</target>
+            </trans-unit>
+            <trans-unit id="VHD23II">
+                <source>label.sort_default</source>
+                <target>Výchozí</target>
+            </trans-unit>
+            <trans-unit id="8zEFNlG">
+                <source>label.sort_newest</source>
+                <target>Novinky</target>
+            </trans-unit>
+            <trans-unit id="ficsWB.">
+                <source>label.sort_price_asc</source>
+                <target>Od nejnižší ceny</target>
+            </trans-unit>
+            <trans-unit id="umi4uUo">
+                <source>label.sort_price_desc</source>
+                <target>Od nejvyšší ceny</target>
+            </trans-unit>
+            <trans-unit id="CmDGk1.">
+                <source>label.stock_alert_email</source>
+                <target>Vaše e-mailová adresa</target>
+            </trans-unit>
+            <trans-unit id="KLRc350">
+                <source>label.stock_alert_email_help</source>
+                <target>Použijeme ji jen k tomu, abychom vám dali vědět o tomto naskladnění.</target>
+            </trans-unit>
+            <trans-unit id="EfsZgg7">
+                <source>label.stock_alert_intro</source>
+                <target>Položka %item% (%product%) je vyprodaná. Zanechte nám svou adresu a dáme vám vědět, jakmile bude zpět.</target>
+            </trans-unit>
+            <trans-unit id="q25UV19">
+                <source>label.stock_alert_notify_me</source>
+                <target>Dejte mi vědět</target>
+            </trans-unit>
+            <trans-unit id="xlH8UDJ">
+                <source>label.stock_alert_submit</source>
+                <target>Upozornit mě</target>
+            </trans-unit>
+            <trans-unit id="JX1r8Fo">
+                <source>label.stock_alert_title</source>
+                <target>Upozornit na opětovné naskladnění: %name%</target>
+            </trans-unit>
+            <trans-unit id="1NlXqOX">
+                <source>label.stock_alert_unsubscribe_button</source>
+                <target>Už neupozorňovat</target>
+            </trans-unit>
+            <trans-unit id="dYYj3OM">
+                <source>label.stock_alert_unsubscribe_confirm</source>
+                <target>Odhlásit se z upozornění</target>
+            </trans-unit>
+            <trans-unit id="Gz0ZGub">
+                <source>label.stock_alert_unsubscribed</source>
+                <target>Odhlášení proběhlo</target>
+            </trans-unit>
+            <trans-unit id="04zDTq_">
+                <source>label.success</source>
+                <target>Úspěch</target>
+            </trans-unit>
+            <trans-unit id="Gwnseqp">
+                <source>label.templates</source>
+                <target>Šablony</target>
+            </trans-unit>
+            <trans-unit id="ua7HEiS">
+                <source>label.terms_of_sales</source>
+                <target>Všeobecné obchodní podmínky</target>
+            </trans-unit>
+            <trans-unit id="1ptVBrP">
+                <source>label.terms_of_sales_pdf</source>
+                <target>Stáhnout všeobecné obchodní podmínky (PDF)</target>
+            </trans-unit>
+            <trans-unit id="2nMDj1i">
+                <source>label.test_mode</source>
+                <target>Tento obchod je v testovacím režimu, objednávky nebudou vyřízeny a položky nebudou odeslány.</target>
+            </trans-unit>
+            <trans-unit id="ZIbme0L">
+                <source>label.title</source>
+                <target>Název</target>
+            </trans-unit>
+            <trans-unit id="zUuBcCL">
+                <source>label.unavailable</source>
+                <target>Nedostupné</target>
+            </trans-unit>
+            <trans-unit id="6ebrco4">
+                <source>label.vat</source>
+                <target>Sazba DPH</target>
+            </trans-unit>
+            <trans-unit id="IUrg75n">
+                <source>label.view</source>
+                <target>Zobrazit</target>
+            </trans-unit>
+            <trans-unit id="vYVfKM4">
+                <source>label.weight</source>
+                <target>Hmotnost (g)</target>
+            </trans-unit>
+            <trans-unit id="Zph0EW.">
+                <source>label.weight_help</source>
+                <target>Hmotnost zabalené položky v gramech, podle které se počítá poštovné. Nechte prázdné u souboru ke stažení, služby nebo položky, kterou obchod neváží.</target>
+            </trans-unit>
+            <trans-unit id="foONWZ2">
+                <source>label.you_might_also_like</source>
+                <target>Mohlo by se vám také líbit</target>
+            </trans-unit>
+            <trans-unit id="VST7yBQ">
+                <source>placeholder.search_products</source>
+                <target>Zadejte hledaný výraz</target>
+            </trans-unit>
+            <trans-unit id="45Ifu_X">
+                <source>text.alt_help</source>
+                <target>Co obrázek ukazuje, pro vyhledávače a čtečky obrazovky: „Zarámovaný plakát A2 stojící na psacím stole“</target>
+            </trans-unit>
+            <trans-unit id="iEllJnD">
+                <source>text.category_description_help</source>
+                <target>Co má tato kategorie sama o sobě říct, 50 až 100 slov: je to jediný obsah stránky a její meta description</target>
+            </trans-unit>
+            <trans-unit id="maHb9dD">
+                <source>text.download_link_expired</source>
+                <target>Platnost tohoto odkazu ke stažení vypršela a odkaz už nefunguje.</target>
+            </trans-unit>
+            <trans-unit id="8y0K8dr">
+                <source>text.hidden</source>
+                <target>Skrytý produkt se nezobrazuje v obchodu, ve vyhledávání, v sitemapě ani v blocích, které na něj odkazují: jeho stránku si prohlédnete akcí Zobrazit náhled.</target>
+            </trans-unit>
+            <trans-unit id="093PkqA">
+                <source>text.item_already_downloaded</source>
+                <target>Tato položka již byla stažena v níže uvedený den. Už není k dispozici.</target>
+            </trans-unit>
+            <trans-unit id="8c.LYZW">
+                <source>text.items_management</source>
+                <target>Přidejte položky BEZ médií/souborů a ty doplňte až potom, jinak to nebude fungovat.</target>
+            </trans-unit>
+            <trans-unit id="HFrOJ4w">
+                <source>text.meta_category</source>
+                <target>%category%: všechny položky této kategorie v obchodu %site%, k objednání online.</target>
+            </trans-unit>
+            <trans-unit id="HUEddWL">
+                <source>text.meta_shop</source>
+                <target>Všechny položky obchodu %site%: prohlédněte si je do detailu a objednejte online na pár kliknutí.</target>
+            </trans-unit>
+            <trans-unit id="B.vPyMX">
+                <source>text.shop_blocks_help</source>
+                <target>Co obchod říká nad svým seznamem položek</target>
+            </trans-unit>
+            <trans-unit id="cjiF4J9">
+                <source>text.shop_intro_help</source>
+                <target>Věta, kterou obchod říká nade vším ostatním; když zůstane prázdná, stránka zobrazí výchozí</target>
+            </trans-unit>
+            <trans-unit id="UjIeEUT">
+                <source>text.stock_alert_not_awaited</source>
+                <target>Tato položka na naskladnění nečeká: je dostupná, nebo se už neprodává.</target>
+            </trans-unit>
+            <trans-unit id="Xi5jntY">
+                <source>text.stock_alert_privacy</source>
+                <target>Vaši adresu uchováváme jen kvůli tomuto naskladnění a každá odeslaná zpráva obsahuje odkaz pro odhlášení.</target>
+            </trans-unit>
+            <trans-unit id="xqpMldX">
+                <source>text.stock_alert_subscribed</source>
+                <target>Jakmile bude tato položka zpět, dáme vám vědět e-mailem.</target>
+            </trans-unit>
+            <trans-unit id="vP4Tc7d">
+                <source>text.stock_alert_unsubscribe_confirm</source>
+                <target>Na opětovné naskladnění této položky vás už nebudeme upozorňovat. Potvrzujete?</target>
+            </trans-unit>
+            <trans-unit id="p_xOkDg">
+                <source>text.stock_alert_unsubscribed</source>
+                <target>Hotovo: u této položky už žádná upozornění nedostanete.</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

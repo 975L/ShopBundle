@@ -1,0 +1,31 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="sk" datatype="plaintext" original="site_config.fr.xlf">
+        <body>
+            <trans-unit id="v7.3IEh">
+                <source>description.shop_favorites</source>
+                <target>Zobrazí na stránke produktu a na každej miniatúre v obchode srdiečko, ktorým si ho možno odložiť. Zoznam je na adrese /favorites a prihláseného zákazníka sprevádza na všetkých zariadeniach</target>
+            </trans-unit>
+            <trans-unit id="L4uaR7U">
+                <source>description.shop_rating</source>
+                <target>Zobrazí na stránke produktu a na každej miniatúre v obchode možnosť ohodnotiť ho. Ikona a stupnica sa nastavujú vo všeobecných nastaveniach</target>
+            </trans-unit>
+            <trans-unit id="kbgSvT0">
+                <source>description.shop_test_mode</source>
+                <target>Nastavte na true, ak má byť každý návštevník upozornený, že obchod sa ešte pripravuje: v skutočnosti sa nič nepredáva ani neodosiela</target>
+            </trans-unit>
+            <trans-unit id="qCudWQK">
+                <source>label.shop_favorites</source>
+                <target>Zoznam želaní</target>
+            </trans-unit>
+            <trans-unit id="gGpasr_">
+                <source>label.shop_rating</source>
+                <target>Hodnotenia zákazníkov</target>
+            </trans-unit>
+            <trans-unit id="uGkJUfp">
+                <source>label.shop_test_mode</source>
+                <target>Testovací režim obchodu</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

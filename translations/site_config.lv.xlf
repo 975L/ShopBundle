@@ -1,0 +1,31 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="lv" datatype="plaintext" original="site_config.fr.xlf">
+        <body>
+            <trans-unit id="v7.3IEh">
+                <source>description.shop_favorites</source>
+                <target>Produkta lapā un katrā veikala sīktēlā rāda sirsniņu, ar ko produktu atlikt vēlākam laikam. Saraksts atrodams adresē /favorites un ir pieejams visās klienta ierīcēs, ja klients ir pierakstījies</target>
+            </trans-unit>
+            <trans-unit id="L4uaR7U">
+                <source>description.shop_rating</source>
+                <target>Produkta lapā un katrā veikala sīktēlā ļauj to novērtēt. Ikonu un skalu nosaka vispārīgajos iestatījumos</target>
+            </trans-unit>
+            <trans-unit id="kbgSvT0">
+                <source>description.shop_test_mode</source>
+                <target>Iestatiet true, lai katru apmeklētāju brīdinātu, ka veikals tiek iekārtots: patiesībā nekas netiek ne pārdots, ne nosūtīts</target>
+            </trans-unit>
+            <trans-unit id="qCudWQK">
+                <source>label.shop_favorites</source>
+                <target>Vēlmju saraksts</target>
+            </trans-unit>
+            <trans-unit id="gGpasr_">
+                <source>label.shop_rating</source>
+                <target>Klientu vērtējumi</target>
+            </trans-unit>
+            <trans-unit id="uGkJUfp">
+                <source>label.shop_test_mode</source>
+                <target>Veikala testa režīms</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

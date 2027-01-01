@@ -1,0 +1,31 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="el" datatype="plaintext" original="site_config.fr.xlf">
+        <body>
+            <trans-unit id="v7.3IEh">
+                <source>description.shop_favorites</source>
+                <target>Εμφανίζει στη σελίδα ενός προϊόντος και σε κάθε μικρογραφία του καταστήματος μια καρδιά για να το κρατήσετε για αργότερα. Η λίστα βρίσκεται στο /favorites και ακολουθεί τον πελάτη από τη μία συσκευή στην άλλη, αν έχει συνδεθεί</target>
+            </trans-unit>
+            <trans-unit id="L4uaR7U">
+                <source>description.shop_rating</source>
+                <target>Εμφανίζει στη σελίδα ενός προϊόντος και σε κάθε μικρογραφία του καταστήματος τη δυνατότητα βαθμολόγησής του. Το εικονίδιο και η κλίμακα ορίζονται στις γενικές ρυθμίσεις</target>
+            </trans-unit>
+            <trans-unit id="kbgSvT0">
+                <source>description.shop_test_mode</source>
+                <target>Ορίστε το σε true για να προειδοποιείται κάθε επισκέπτης ότι το κατάστημα βρίσκεται υπό κατασκευή: τίποτα δεν πωλείται ούτε αποστέλλεται πραγματικά</target>
+            </trans-unit>
+            <trans-unit id="qCudWQK">
+                <source>label.shop_favorites</source>
+                <target>Λίστα επιθυμιών</target>
+            </trans-unit>
+            <trans-unit id="gGpasr_">
+                <source>label.shop_rating</source>
+                <target>Βαθμολογίες πελατών</target>
+            </trans-unit>
+            <trans-unit id="uGkJUfp">
+                <source>label.shop_test_mode</source>
+                <target>Δοκιμαστική λειτουργία του καταστήματος</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

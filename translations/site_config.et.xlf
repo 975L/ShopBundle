@@ -1,0 +1,31 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="et" datatype="plaintext" original="site_config.fr.xlf">
+        <body>
+            <trans-unit id="v7.3IEh">
+                <source>description.shop_favorites</source>
+                <target>Kuvab tootelehel ja poe igal pisipildil südame, millega toode hilisemaks alles jätta. Loend asub aadressil /favorites ja sisse logitud klient näeb seda kõigis oma seadmetes</target>
+            </trans-unit>
+            <trans-unit id="L4uaR7U">
+                <source>description.shop_rating</source>
+                <target>Kuvab tootelehel ja poe igal pisipildil võimaluse toodet hinnata. Ikoon ja skaala määratakse üldistes seadetes</target>
+            </trans-unit>
+            <trans-unit id="kbgSvT0">
+                <source>description.shop_test_mode</source>
+                <target>Määrake väärtuseks true, et hoiatada iga külastajat, et poodi alles seatakse üles: midagi päriselt ei müüda ega saadeta välja</target>
+            </trans-unit>
+            <trans-unit id="qCudWQK">
+                <source>label.shop_favorites</source>
+                <target>Soovinimekiri</target>
+            </trans-unit>
+            <trans-unit id="gGpasr_">
+                <source>label.shop_rating</source>
+                <target>Klientide hinnangud</target>
+            </trans-unit>
+            <trans-unit id="uGkJUfp">
+                <source>label.shop_test_mode</source>
+                <target>Poe testrežiim</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

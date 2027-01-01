@@ -1,0 +1,31 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="lt" datatype="plaintext" original="site_config.fr.xlf">
+        <body>
+            <trans-unit id="v7.3IEh">
+                <source>description.shop_favorites</source>
+                <target>Produkto puslapyje ir prie kiekvienos parduotuvės miniatiūros rodo širdelę, kuria produktą galima atsidėti. Sąrašas pasiekiamas adresu /favorites ir matomas visuose kliento įrenginiuose, jei prisijungta prie paskyros</target>
+            </trans-unit>
+            <trans-unit id="L4uaR7U">
+                <source>description.shop_rating</source>
+                <target>Leidžia įvertinti produktą jo puslapyje ir prie kiekvienos parduotuvės miniatiūros. Piktograma ir skalė nustatomos bendruosiuose nustatymuose</target>
+            </trans-unit>
+            <trans-unit id="kbgSvT0">
+                <source>description.shop_test_mode</source>
+                <target>Nustatykite „true“, kad kiekvienas lankytojas būtų įspėtas, jog parduotuvė dar rengiama: iš tikrųjų niekas neparduodama ir nesiunčiama</target>
+            </trans-unit>
+            <trans-unit id="qCudWQK">
+                <source>label.shop_favorites</source>
+                <target>Norų sąrašas</target>
+            </trans-unit>
+            <trans-unit id="gGpasr_">
+                <source>label.shop_rating</source>
+                <target>Klientų įvertinimai</target>
+            </trans-unit>
+            <trans-unit id="uGkJUfp">
+                <source>label.shop_test_mode</source>
+                <target>Parduotuvės bandomasis režimas</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

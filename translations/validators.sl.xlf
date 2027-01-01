@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="sl" datatype="plaintext" original="validators.en.xlf">
+        <body>
+            <trans-unit id="zyiGivt">
+                <source>label.age_invalid</source>
+                <target>Starost zapišite kot razpon števk, „3-8“ ali „15-“ za 15 let in več</target>
+            </trans-unit>
+            <trans-unit id="3L1S05t">
+                <source>label.age_range_reversed</source>
+                <target>Nižja starost je prva: napišite „3-8“ in ne „8-3“</target>
+            </trans-unit>
+            <trans-unit id="_AT6Ggl">
+                <source>label.item_slug_taken</source>
+                <target>Drug artikel tega izdelka že ima ta naslov: dajte mu drugačnega</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

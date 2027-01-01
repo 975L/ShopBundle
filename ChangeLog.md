@@ -1,5 +1,11 @@
 # Changelog
 
+## v2.37.0
+
+Interface in twelve more languages
+
+- Interface in Greek, Romanian, Czech, Slovak, Hungarian, Bulgarian, Croatian, Slovenian, Estonian, Latvian, Lithuanian and Icelandic, the spoken narrations staying in English, French and Spanish (01/01/2027)
+
 ## v2.36.1
 
 CI actions up to date

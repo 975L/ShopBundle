@@ -1,0 +1,31 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="hr" datatype="plaintext" original="site_config.fr.xlf">
+        <body>
+            <trans-unit id="v7.3IEh">
+                <source>description.shop_favorites</source>
+                <target>Na stranici proizvoda i na svakoj minijaturi u trgovini prikazuje srce za spremanje proizvoda za poslije. Popis se nalazi na /favorites i prati kupca s jednog uređaja na drugi ako je prijavljen</target>
+            </trans-unit>
+            <trans-unit id="L4uaR7U">
+                <source>description.shop_rating</source>
+                <target>Na stranici proizvoda i na svakoj minijaturi u trgovini prikazuje mogućnost ocjenjivanja. Ikona i ljestvica podešavaju se u općim postavkama</target>
+            </trans-unit>
+            <trans-unit id="kbgSvT0">
+                <source>description.shop_test_mode</source>
+                <target>Postavite na true da biste svakog posjetitelja upozorili da se trgovina još postavlja: ništa se stvarno ne prodaje ni ne šalje</target>
+            </trans-unit>
+            <trans-unit id="qCudWQK">
+                <source>label.shop_favorites</source>
+                <target>Popis želja</target>
+            </trans-unit>
+            <trans-unit id="gGpasr_">
+                <source>label.shop_rating</source>
+                <target>Ocjene kupaca</target>
+            </trans-unit>
+            <trans-unit id="uGkJUfp">
+                <source>label.shop_test_mode</source>
+                <target>Testni način rada trgovine</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

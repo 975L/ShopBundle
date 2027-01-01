@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="el" datatype="plaintext" original="validators.en.xlf">
+        <body>
+            <trans-unit id="zyiGivt">
+                <source>label.age_invalid</source>
+                <target>Γράψτε την ηλικία ως εύρος αριθμών, «3-8» ή «15-» από 15 ετών και άνω</target>
+            </trans-unit>
+            <trans-unit id="3L1S05t">
+                <source>label.age_range_reversed</source>
+                <target>Η μικρότερη ηλικία μπαίνει πρώτη: γράψτε «3-8» και όχι «8-3»</target>
+            </trans-unit>
+            <trans-unit id="_AT6Ggl">
+                <source>label.item_slug_taken</source>
+                <target>Ένα άλλο είδος αυτού του προϊόντος έχει ήδη αυτόν τον τίτλο: δώστε του διαφορετικό τίτλο</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

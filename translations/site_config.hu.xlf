@@ -1,0 +1,31 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="hu" datatype="plaintext" original="site_config.fr.xlf">
+        <body>
+            <trans-unit id="v7.3IEh">
+                <source>description.shop_favorites</source>
+                <target>Szívet jelenít meg a termékek adatlapján és a bolt minden bélyegképén, amellyel a termék félretehető. A lista a /favorites címen érhető el, és bejelentkezés után az ügyfél minden eszközén megjelenik</target>
+            </trans-unit>
+            <trans-unit id="L4uaR7U">
+                <source>description.shop_rating</source>
+                <target>Értékelési lehetőséget jelenít meg a termékek adatlapján és a bolt minden bélyegképén. Az ikon és a skála az általános beállításokban adható meg</target>
+            </trans-unit>
+            <trans-unit id="kbgSvT0">
+                <source>description.shop_test_mode</source>
+                <target>Állítsa true értékre, hogy minden látogató lássa: a bolt még készül, valójában semmi sem eladó, és semmit sem adnak fel</target>
+            </trans-unit>
+            <trans-unit id="qCudWQK">
+                <source>label.shop_favorites</source>
+                <target>Kívánságlista</target>
+            </trans-unit>
+            <trans-unit id="gGpasr_">
+                <source>label.shop_rating</source>
+                <target>Vásárlói értékelések</target>
+            </trans-unit>
+            <trans-unit id="uGkJUfp">
+                <source>label.shop_test_mode</source>
+                <target>A bolt tesztüzemmódja</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

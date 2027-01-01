@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="hu" datatype="plaintext" original="validators.en.xlf">
+        <body>
+            <trans-unit id="zyiGivt">
+                <source>label.age_invalid</source>
+                <target>Az életkort számtartományként adja meg: „3-8”, vagy „15-” 15 éves kortól</target>
+            </trans-unit>
+            <trans-unit id="3L1S05t">
+                <source>label.age_range_reversed</source>
+                <target>A legalacsonyabb életkor áll elöl: „3-8”, ne „8-3”</target>
+            </trans-unit>
+            <trans-unit id="_AT6Ggl">
+                <source>label.item_slug_taken</source>
+                <target>A termék egy másik tételének már ez a címe: adjon meg másik címet</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

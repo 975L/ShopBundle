@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="bg" datatype="plaintext" original="validators.en.xlf">
+        <body>
+            <trans-unit id="zyiGivt">
+                <source>label.age_invalid</source>
+                <target>Напишете възрастта като интервал от цифри, „3-8“ или „15-“ за 15 и повече години</target>
+            </trans-unit>
+            <trans-unit id="3L1S05t">
+                <source>label.age_range_reversed</source>
+                <target>По-малката възраст е на първо място: напишете „3-8“, а не „8-3“</target>
+            </trans-unit>
+            <trans-unit id="_AT6Ggl">
+                <source>label.item_slug_taken</source>
+                <target>Друг артикул от този продукт вече има това заглавие: дайте му различно заглавие</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

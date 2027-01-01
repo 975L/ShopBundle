@@ -1,0 +1,31 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="bg" datatype="plaintext" original="site_config.fr.xlf">
+        <body>
+            <trans-unit id="v7.3IEh">
+                <source>description.shop_favorites</source>
+                <target>Показва на страницата на продукта и върху всяка миниатюра в магазина сърце за добавяне в списъка с желания. Списъкът е на /favorites и следва клиента от едно устройство на друго, ако е влязъл в акаунта си</target>
+            </trans-unit>
+            <trans-unit id="L4uaR7U">
+                <source>description.shop_rating</source>
+                <target>Показва на страницата на продукта и върху всяка миниатюра в магазина възможност за оценка. Иконата и скалата се задават в общите настройки</target>
+            </trans-unit>
+            <trans-unit id="kbgSvT0">
+                <source>description.shop_test_mode</source>
+                <target>Задайте true, за да предупредите всеки посетител, че магазинът още се подготвя: нищо не се продава и не се изпраща наистина</target>
+            </trans-unit>
+            <trans-unit id="qCudWQK">
+                <source>label.shop_favorites</source>
+                <target>Списък с желания</target>
+            </trans-unit>
+            <trans-unit id="gGpasr_">
+                <source>label.shop_rating</source>
+                <target>Оценки от клиентите</target>
+            </trans-unit>
+            <trans-unit id="uGkJUfp">
+                <source>label.shop_test_mode</source>
+                <target>Тестов режим на магазина</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

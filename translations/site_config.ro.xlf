@@ -1,0 +1,31 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="ro" datatype="plaintext" original="site_config.fr.xlf">
+        <body>
+            <trans-unit id="v7.3IEh">
+                <source>description.shop_favorites</source>
+                <target>Afișează în fișa unui produs și pe fiecare miniatură a magazinului o inimă pentru a-l pune deoparte. Lista se regăsește la /favorites și urmează clientul de pe un dispozitiv pe altul, dacă este conectat</target>
+            </trans-unit>
+            <trans-unit id="L4uaR7U">
+                <source>description.shop_rating</source>
+                <target>Afișează în fișa unui produs și pe fiecare miniatură a magazinului o modalitate de a-i acorda o notă. Pictograma și scala se stabilesc în setările generale</target>
+            </trans-unit>
+            <trans-unit id="kbgSvT0">
+                <source>description.shop_test_mode</source>
+                <target>Setați la true pentru a avertiza fiecare vizitator că magazinul este în curs de pregătire: nimic nu este vândut sau expediat cu adevărat</target>
+            </trans-unit>
+            <trans-unit id="qCudWQK">
+                <source>label.shop_favorites</source>
+                <target>Listă de dorințe</target>
+            </trans-unit>
+            <trans-unit id="gGpasr_">
+                <source>label.shop_rating</source>
+                <target>Notele clienților</target>
+            </trans-unit>
+            <trans-unit id="uGkJUfp">
+                <source>label.shop_test_mode</source>
+                <target>Modul de testare al magazinului</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

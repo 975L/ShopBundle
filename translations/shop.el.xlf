@@ -1,0 +1,1747 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="el" datatype="plaintext" original="shop.en.xlf">
+        <body>
+            <trans-unit id="SKPq7WJ">
+                <source>Product</source>
+                <target>Προϊόν</target>
+            </trans-unit>
+            <trans-unit id="wuRP6Yk">
+                <source>Slug</source>
+                <target>Slug</target>
+            </trans-unit>
+            <trans-unit id="S0BL_.r">
+                <source>action.create_product</source>
+                <target>Δημιουργία προϊόντος</target>
+            </trans-unit>
+            <trans-unit id="CQ7wnMr">
+                <source>action.create_template</source>
+                <target>Δημιουργία προτύπου</target>
+            </trans-unit>
+            <trans-unit id="IzBoXOt">
+                <source>action.duplicate</source>
+                <target>Δημιουργία αντιγράφου</target>
+            </trans-unit>
+            <trans-unit id="DYrEVzQ">
+                <source>action.export_selection</source>
+                <target>Εξαγωγή επιλεγμένων</target>
+            </trans-unit>
+            <trans-unit id="OVrqPFV">
+                <source>action.preview</source>
+                <target>Προεπισκόπηση</target>
+            </trans-unit>
+            <trans-unit id="KrzhzB_">
+                <source>action.restore</source>
+                <target>Επαναφορά</target>
+            </trans-unit>
+            <trans-unit id="VOwL1H0">
+                <source>action.translate</source>
+                <target>Μετάφραση</target>
+            </trans-unit>
+            <trans-unit id="8w7xgsI">
+                <source>action.trash</source>
+                <target>Κάδος</target>
+            </trans-unit>
+            <trans-unit id="CTyRVpC">
+                <source>action.view_on_site</source>
+                <target>Προβολή στον ιστότοπο</target>
+            </trans-unit>
+            <trans-unit id="nm4g0K4">
+                <source>confirm.create_product</source>
+                <target>Δημιουργία νέου, κρυφού προϊόντος από αυτό το πρότυπο;</target>
+            </trans-unit>
+            <trans-unit id="P4qZjTI">
+                <source>confirm.create_template</source>
+                <target>Δημιουργία προτύπου από αυτό το προϊόν; Το προϊόν μένει αμετάβλητο.</target>
+            </trans-unit>
+            <trans-unit id="X4j.TeG">
+                <source>confirm.delete_permanently</source>
+                <target>Οριστική διαγραφή του προϊόντος «%title%», των εικόνων και των αρχείων του; Αυτή η ενέργεια είναι μη αναστρέψιμη.</target>
+            </trans-unit>
+            <trans-unit id="gtzKxeG">
+                <source>confirm.duplicate</source>
+                <target>Δημιουργία αντιγράφου του προϊόντος «%title%» με τις εικόνες, τα είδη και τη σελίδα του; Το αντίγραφο θα είναι πρόχειρο.</target>
+            </trans-unit>
+            <trans-unit id="dm8sVDz">
+                <source>confirm.move_to_trash</source>
+                <target>Μετακίνηση του προϊόντος «%title%» στον κάδο; Αφαιρείται από το κατάστημα και μπορεί να επαναφερθεί.</target>
+            </trans-unit>
+            <trans-unit id="tAE83vH">
+                <source>description.guided_project_shop_category</source>
+                <target>Οργανώστε τον κατάλογο πριν τον γεμίσετε: σε ένα προϊόν χωρίς κατηγορία φτάνει κανείς μόνο από την αρχική σελίδα του καταστήματος.</target>
+            </trans-unit>
+            <trans-unit id="3DTuJNN">
+                <source>description.guided_project_shop_downloadable</source>
+                <target>Η μόνη πώληση χωρίς τίποτα προς αποστολή: το αρχείο παραδίδεται με email, μέσω συνδέσμων που λήγουν.</target>
+            </trans-unit>
+            <trans-unit id="gg0lCtF">
+                <source>description.guided_project_shop_export</source>
+                <target>Μεταφορά προϊόντων από έναν ιστότοπο σε άλλον, με τις εικόνες τους, τα είδη τους και τις κατηγορίες στις οποίες ταξινομούνται.</target>
+            </trans-unit>
+            <trans-unit id="9xp.A.m">
+                <source>description.guided_project_shop_gift_card</source>
+                <target>Μια κάρτα είναι προϊόν όπως όλα τα άλλα, μόνο που η αξία της συμπληρώνεται στο είδος της και η εμφάνισή της ορίζεται στη σελίδα της.</target>
+            </trans-unit>
+            <trans-unit id="..R2bSj">
+                <source>description.guided_project_shop_index</source>
+                <target>Η σελίδα με την οποία ανοίγει το κατάστημα: η φράση που υποδέχεται τον επισκέπτη και τα μπλοκ που συνθέτονται πάνω από τη λίστα.</target>
+            </trans-unit>
+            <trans-unit id="DrD_ZgP">
+                <source>description.guided_project_shop_merchant_feed</source>
+                <target>Παραχώρηση του καταλόγου στο Google Merchant Center, που τον ξαναδιαβάζει κάθε μέρα για να τον εμφανίζει στο Google Shopping.</target>
+            </trans-unit>
+            <trans-unit id="ucGRCvp">
+                <source>description.guided_project_shop_product</source>
+                <target>Η σελίδα που διαβάζει ο επισκέπτης και το είδος που φέρει όσα πληρώνει: το ένα χωρίς το άλλο δεν πουλάει τίποτα.</target>
+            </trans-unit>
+            <trans-unit id="T4sG0.j">
+                <source>description.guided_project_shop_template</source>
+                <target>Διατήρηση ενός προϊόντος ως προτύπου και δημιουργία νέων σελίδων που παίρνουν από αυτό τα κείμενα, τα είδη και τις μεταφράσεις τους.</target>
+            </trans-unit>
+            <trans-unit id="gC63sPJ">
+                <source>description.guided_project_shop_test_mode</source>
+                <target>Σαφής ένδειξη ότι ο κατάλογος βρίσκεται υπό κατασκευή, ώστε ένας επισκέπτης που έρχεται νωρίς να μην περάσει μια δοκιμή για πραγματική παραγγελία.</target>
+            </trans-unit>
+            <trans-unit id="u9i7llf">
+                <source>description.guided_project_shop_translate</source>
+                <target>Η ίδια σελίδα σε άλλη γλώσσα: μόνο τα κείμενα είναι δικά της, αφού η τιμή, το απόθεμα και οι κωδικοί είναι παντού ίδια.</target>
+            </trans-unit>
+            <trans-unit id="KJxz0V3">
+                <source>description.guided_project_shop_trash</source>
+                <target>Απόσυρση ενός προϊόντος από τον κατάλογο χωρίς να χαθεί, και έπειτα είτε επαναφορά του είτε οριστική διαγραφή του.</target>
+            </trans-unit>
+            <trans-unit id="TvAfPjx">
+                <source>description.guided_step_shop_category_description</source>
+                <target>Λίγες γραμμές που εμφανίζονται πάνω από τα προϊόντα και διαβάζονται από τις μηχανές αναζήτησης.</target>
+            </trans-unit>
+            <trans-unit id="mreiHyk">
+                <source>description.guided_step_shop_category_empty</source>
+                <target>Μια κενή κατηγορία δεν εμφανίζεται στο κατάστημα: εμφανίζεται μόλις αποκτήσει ένα προϊόν.</target>
+            </trans-unit>
+            <trans-unit id="oHqBKmI">
+                <source>description.guided_step_shop_category_name</source>
+                <target>Αυτό που διαβάζει ο επισκέπτης στο μενού του καταστήματος και στην κορυφή της σελίδας της κατηγορίας.</target>
+            </trans-unit>
+            <trans-unit id="NUOrSkp">
+                <source>description.guided_step_shop_category_new</source>
+                <target>Το κουμπί ανοίγει μια κενή φόρμα. Τίποτα δεν αποθηκεύεται πριν από το τέλος.</target>
+            </trans-unit>
+            <trans-unit id="G0ahB0a">
+                <source>description.guided_step_shop_category_open</source>
+                <target>Η λίστα όλων των κατηγοριών, με τη σειρά που τις εμφανίζει το κατάστημα.</target>
+            </trans-unit>
+            <trans-unit id="xFyBYdu">
+                <source>description.guided_step_shop_category_position</source>
+                <target>Οι κατηγορίες ταξινομούνται κατά αύξουσα θέση και έπειτα κατά όνομα.</target>
+            </trans-unit>
+            <trans-unit id="3Rh9fgL">
+                <source>description.guided_step_shop_category_save</source>
+                <target>Η αποθήκευση σας επιστρέφει στη λίστα, όπου η νέα κατηγορία περιμένει το πρώτο της προϊόν.</target>
+            </trans-unit>
+            <trans-unit id="q3NKX97">
+                <source>description.guided_step_shop_category_slug</source>
+                <target>Συμπληρώνεται από το όνομα και αποτελεί μέρος της δημόσιας διεύθυνσης URL: αν το αλλάξετε αργότερα, οι σύνδεσμοι που έχουν ήδη κοινοποιηθεί θα πάψουν να λειτουργούν.</target>
+            </trans-unit>
+            <trans-unit id="cHZSXTT">
+                <source>description.guided_step_shop_downloadable_delivery</source>
+                <target>Ένα email στη γλώσσα στην οποία έγινε η παραγγελία, με συνδέσμους που λήγουν. Ο χώρος πελάτη δίνει ξανά αυτά τα ίδια αντίτυπα, ποτέ ένα καινούριο.</target>
+            </trans-unit>
+            <trans-unit id="ufBWUGN">
+                <source>description.guided_step_shop_downloadable_edit</source>
+                <target>Οποιοδήποτε προϊόν μπορεί να πουλά ένα αρχείο, ακόμη και ένα που αποστέλλει και δέμα.</target>
+            </trans-unit>
+            <trans-unit id="8BXVMnX">
+                <source>description.guided_step_shop_downloadable_file</source>
+                <target>Το αρχείο μεταφορτώνεται στο πεδίο «Αρχείο» του είδους. Τίποτα από αυτό δεν διατίθεται ποτέ απευθείας από δημόσια διεύθυνση URL. Ένα είδος που προέρχεται από τον κατάλογο βιβλίων παίρνει από εκεί την τιμή και το αρχείο του.</target>
+            </trans-unit>
+            <trans-unit id="DFruAGa">
+                <source>description.guided_step_shop_downloadable_items</source>
+                <target>Το αρχείο ανήκει σε ένα είδος, όχι στο προϊόν: δύο είδη μπορούν να πουλούν δύο διαφορετικά αρχεία.</target>
+            </trans-unit>
+            <trans-unit id="MFDyu4k">
+                <source>description.guided_step_shop_downloadable_open</source>
+                <target>Το αρχείο είναι συνδεδεμένο με ένα είδος, οπότε ξεκινάμε από το προϊόν που το περιέχει.</target>
+            </trans-unit>
+            <trans-unit id="T3dWISH">
+                <source>description.guided_step_shop_downloadable_save</source>
+                <target>Η αποθήκευση τοποθετεί το αρχείο εκεί όπου δεν φτάνει ο διακομιστής ιστού και όπου μόνο μια πληρωμένη παραγγελία μπορεί να το διαβάσει.</target>
+            </trans-unit>
+            <trans-unit id="VQoP6oE">
+                <source>description.guided_step_shop_export_import</source>
+                <target>Η οθόνη εισαγωγής του άλλου ιστότοπου δέχεται το συμπιεσμένο αρχείο ως έχει. Αντίθετα, η διπλανή ομάδα «Εξαγωγή» εξάγει τον ακατέργαστο πίνακα, που καμία εισαγωγή δεν ξαναδιαβάζει.</target>
+            </trans-unit>
+            <trans-unit id="aPv8FXq">
+                <source>description.guided_step_shop_export_open</source>
+                <target>Η εξαγωγή γίνεται σε μια επιλογή, οπότε ξεκινάμε από τη λίστα.</target>
+            </trans-unit>
+            <trans-unit id="JD021RJ">
+                <source>description.guided_step_shop_export_run</source>
+                <target>Ένα συμπιεσμένο αρχείο προς λήψη, με τα προϊόντα, τις εικόνες τους, τα είδη τους και τα αρχεία για τα οποία αγοράζονται.</target>
+            </trans-unit>
+            <trans-unit id="XFs.It4">
+                <source>description.guided_step_shop_export_select</source>
+                <target>Το πλαίσιο επιλογής της κεφαλίδας επιλέγει όλη τη σελίδα. Για πιο περιορισμένη επιλογή, επιλέξτε μία μία τις γραμμές.</target>
+            </trans-unit>
+            <trans-unit id="XQuxpv1">
+                <source>description.guided_step_shop_gift_card_edit</source>
+                <target>Το προϊόν που πουλά την κάρτα, είτε μόλις δημιουργήθηκε είτε βρίσκεται ήδη στον κατάλογο.</target>
+            </trans-unit>
+            <trans-unit id="dh1UxTh">
+                <source>description.guided_step_shop_gift_card_issued</source>
+                <target>Δεν χρειάζεται τίποτε άλλο εδώ: η κάρτα εκδίδεται μόλις πληρωθεί η παραγγελία, και έπειτα θα τη βρείτε στο PaymentBundle.</target>
+            </trans-unit>
+            <trans-unit id="6.CjYdD">
+                <source>description.guided_step_shop_gift_card_open</source>
+                <target>Μια δωροκάρτα δημιουργείται όπως κάθε προϊόν, από την ίδια λίστα.</target>
+            </trans-unit>
+            <trans-unit id="REIWTm6">
+                <source>description.guided_step_shop_gift_card_save</source>
+                <target>Η σελίδα πουλά πλέον μια κάρτα και όχι ένα δέμα.</target>
+            </trans-unit>
+            <trans-unit id="TttLLhF">
+                <source>description.guided_step_shop_gift_card_scratch</source>
+                <target>Η επίστρωση ξυσίματος καλύπτει τον κωδικό μέχρι να την ξύσει όποιος λάβει την κάρτα.</target>
+            </trans-unit>
+            <trans-unit id="yfgxWWS">
+                <source>description.guided_step_shop_gift_card_text</source>
+                <target>Η γραμμή που φέρει η κάρτα δίπλα στο ποσό της: μια ευχή, το όνομα ενός καταστήματος, μια εποχή.</target>
+            </trans-unit>
+            <trans-unit id="cWQ11sb">
+                <source>description.guided_step_shop_gift_card_value</source>
+                <target>Το ποσό βρίσκεται στο είδος, δίπλα στην τιμή του: μια κάρτα μπορεί να πωλείται φθηνότερα από την αξία της.</target>
+            </trans-unit>
+            <trans-unit id="n4TpbWF">
+                <source>description.guided_step_shop_index_blocks</source>
+                <target>Παράδοση, επιχειρήματα, μήνυμα υποδοχής: οι ίδιοι τύποι με εκείνους μιας σελίδας του ιστότοπου.</target>
+            </trans-unit>
+            <trans-unit id="4eggnV7">
+                <source>description.guided_step_shop_index_intro</source>
+                <target>Η φράση του ίδιου του καταστήματος, που εμφανίζεται πάνω από όλα τα άλλα. Αν μείνει κενή, η σελίδα παίρνει εκείνη που περιγράφει το κατάστημα στο μενού.</target>
+            </trans-unit>
+            <trans-unit id="4NBCPKA">
+                <source>description.guided_step_shop_index_open</source>
+                <target>Μια οθόνη για μία μόνο γραμμή, που ανοίγει απευθείας στη φόρμα της: εδώ δεν υπάρχει τίποτα για να εμφανιστεί σε λίστα.</target>
+            </trans-unit>
+            <trans-unit id="0i8wul1">
+                <source>description.guided_step_shop_index_save</source>
+                <target>Η αρχική σελίδα του καταστήματος εμφανίζει τη φράση και τα μπλοκ μόλις αποθηκευτεί η γραμμή.</target>
+            </trans-unit>
+            <trans-unit id="M7X8rir">
+                <source>description.guided_step_shop_merchant_feed_open</source>
+                <target>Οι διευθύνσεις της ροής εμφανίζονται στην οθόνη της αρχικής σελίδας του καταστήματος.</target>
+            </trans-unit>
+            <trans-unit id="4iQmh5b">
+                <source>description.guided_step_shop_merchant_feed_paste</source>
+                <target>Στο Merchant Center, μία πηγή προϊόντων με προγραμματισμένη ανάκτηση για κάθε διεύθυνση, με τη γλώσσα της. Όσο το κατάστημα είναι σε δοκιμαστική λειτουργία, η ροή δεν διατίθεται. Κάθε είδος αποστέλλεται με όλες τις εικόνες του προϊόντος του, σε υψηλή ανάλυση όταν μεταφορτώθηκαν σε αρκετά μεγάλο μέγεθος, και η πρώτη πρέπει να είναι τουλάχιστον 500 x 500 pixel.</target>
+            </trans-unit>
+            <trans-unit id="NnPK4u.">
+                <source>description.guided_step_shop_merchant_feed_urls</source>
+                <target>Μία διεύθυνση για κάθε γλώσσα στην οποία είναι γραμμένα προϊόντα, με τα προϊόντα της γλώσσας αυτής. Τίποτα δεν εμφανίζεται όσο δεν έχει οριστεί η διεύθυνση του ιστότοπου.</target>
+            </trans-unit>
+            <trans-unit id="inThwdu">
+                <source>description.guided_step_shop_product_age</source>
+                <target>Μια ηλικία γραμμένη ως εύρος αριθμών, «3-8» ή «15-» από 15 ετών και άνω: από αυτήν η σελίδα αντλεί την προειδοποίησή της και οι μηχανές αναζήτησης το κοινό της. Από 18 ετών και άνω, το προϊόν απαιτεί την επαλήθευση ηλικίας go.cam μόλις συμπληρωθούν τα κλειδιά της.</target>
+            </trans-unit>
+            <trans-unit id="U6WlC77">
+                <source>description.guided_step_shop_product_available_at</source>
+                <target>Η ημερομηνία που ανακοινώνει το κατάστημα. Μέχρι τότε, η σελίδα του προϊόντος δείχνει μόνο τον τίτλο του και την ημέρα αυτή, χωρίς κείμενα ούτε εικόνες, και μένει εκτός μηχανών αναζήτησης. Η προεπισκόπηση σας δείχνει ολόκληρη τη σελίδα.</target>
+            </trans-unit>
+            <trans-unit id="ydurPgw">
+                <source>description.guided_step_shop_product_brand</source>
+                <target>Προαιρετικό: η μάρκα ή ο εκδότης που εμφανίζουν οι μηχανές αναζήτησης δίπλα στο προϊόν.</target>
+            </trans-unit>
+            <trans-unit id="j00fYqU">
+                <source>description.guided_step_shop_product_categories</source>
+                <target>Ένα προϊόν μπορεί να ανήκει σε πολλές κατηγορίες και εμφανίζεται σε καθεμία από αυτές.</target>
+            </trans-unit>
+            <trans-unit id="rBwASX8">
+                <source>description.guided_step_shop_product_description</source>
+                <target>Το κείμενο της σελίδας, κάτω από τον τίτλο: είναι υποχρεωτικό, και αυτό διαβάζουν οι μηχανές αναζήτησης.</target>
+            </trans-unit>
+            <trans-unit id="hvGjmhN">
+                <source>description.guided_step_shop_product_hidden</source>
+                <target>Ένα κρυφό προϊόν μένει ορατό εδώ και πουθενά αλλού.</target>
+            </trans-unit>
+            <trans-unit id="vJ_8wza">
+                <source>description.guided_step_shop_product_item_add</source>
+                <target>Ένα προϊόν χωρίς είδος δεν έχει τιμή, ούτε τρόπο να μπει στο καλάθι.</target>
+            </trans-unit>
+            <trans-unit id="ZPjQILJ">
+                <source>description.guided_step_shop_product_items</source>
+                <target>Το προϊόν λέει τι είναι. Τα είδη του λένε τι αγοράζεται, σε ποια τιμή και σε ποια κατάσταση. Με βάση το βάρος κάθε είδους υπολογίζονται τα έξοδα αποστολής: ένα είδος με μηδενικό βάρος αποστέλλεται δωρεάν.</target>
+            </trans-unit>
+            <trans-unit id="7J2LAac">
+                <source>description.guided_step_shop_product_language</source>
+                <target>Προαιρετικό: η γλώσσα στην οποία είναι γραμμένο το προϊόν, κενό για εκείνη του ιστότοπου. Αυτή κατατάσσει το προϊόν στη ροή Google Merchant Center της γλώσσας του.</target>
+            </trans-unit>
+            <trans-unit id=".QC10dg">
+                <source>description.guided_step_shop_product_medias</source>
+                <target>Οι εικόνες της σελίδας, με την πρώτη να χρησιμεύει ως μικρογραφία στον κατάλογο.</target>
+            </trans-unit>
+            <trans-unit id="rAyhDoU">
+                <source>description.guided_step_shop_product_new</source>
+                <target>Μία μόνο φόρμα για τη σελίδα, τα πολυμέσα της, τις τιμές της και τα μπλοκ που τα πλαισιώνουν.</target>
+            </trans-unit>
+            <trans-unit id="s3JavaW">
+                <source>description.guided_step_shop_product_open</source>
+                <target>Ο κατάλογος όπως τον διαβάζει το κατάστημα, χωρίς τα προϊόντα που βρίσκονται στον κάδο.</target>
+            </trans-unit>
+            <trans-unit id="pZNb0_8">
+                <source>description.guided_step_shop_product_price</source>
+                <target>Η τιμή, στο νόμισμα του καταστήματος, ο συντελεστής ΦΠΑ, το βάρος που καθορίζει το κόστος του δέματος, και η διαγραμμένη τιμή μόνο αν πράγματι ίσχυσε τις τελευταίες τριάντα ημέρες. Ένα είδος που προέρχεται από τον κατάλογο βιβλίων παίρνει από εκεί την τιμή και το αρχείο του.</target>
+            </trans-unit>
+            <trans-unit id="nYg2UQS">
+                <source>description.guided_step_shop_product_related_products</source>
+                <target>Προαιρετικό: τα προϊόντα που προτείνονται μαζί με αυτό, επιλεγμένα με το χέρι όσο οι πωλήσεις δεν υποδεικνύουν από μόνες τους κάποια.</target>
+            </trans-unit>
+            <trans-unit id=".f2bl.0">
+                <source>description.guided_step_shop_product_report</source>
+                <target>Οι επισκέπτες μπορούν να αναφέρουν ένα πρόβλημα στη σελίδα του προϊόντος, αν οι αναφορές είναι ανοιχτές. Αν μείνει στη γενική ρύθμιση, το προϊόν ακολουθεί τις «Ρυθμίσεις αναφορών», που είναι κλειστές για τα προϊόντα όσο δεν τις ανοίγετε.</target>
+            </trans-unit>
+            <trans-unit id="rBwfZj2">
+                <source>description.guided_step_shop_product_save</source>
+                <target>Η σελίδα δημοσιεύεται μόλις αποθηκευτεί χωρίς να είναι κρυφή.</target>
+            </trans-unit>
+            <trans-unit id="S_Dijee">
+                <source>description.guided_step_shop_product_social</source>
+                <target>Η στήλη «Κοινωνικά δίκτυα» δείχνει, για κάθε προϊόν, αν το δεσμεύει ένα πρόχειρο ανάρτησης ή ποια ημερομηνία αναρτήθηκε.</target>
+            </trans-unit>
+            <trans-unit id="TL1nzmE">
+                <source>description.guided_step_shop_product_title</source>
+                <target>Αυτό που διαβάζει πρώτα ο επισκέπτης και από το οποίο σχηματίζεται η διεύθυνση.</target>
+            </trans-unit>
+            <trans-unit id="uwottfS">
+                <source>description.guided_step_shop_template_create_product</source>
+                <target>Ένα νέο προϊόν, αντιγραμμένο από το πρότυπο με τα κείμενά του, τα είδη του και τις μεταφράσεις τους.</target>
+            </trans-unit>
+            <trans-unit id="XLUKR4d">
+                <source>description.guided_step_shop_template_create_template</source>
+                <target>Το προϊόν μένει ως έχει: πρότυπο γίνεται ένα αντίγραφό του, κρυφό και ποτέ ορατό στον ιστότοπο.</target>
+            </trans-unit>
+            <trans-unit id="jtzc1P2">
+                <source>description.guided_step_shop_template_hidden</source>
+                <target>Το προϊόν που δημιουργήθηκε είναι κρυφό: δώστε του το όνομα και τις τιμές του και έπειτα δημοσιεύστε το.</target>
+            </trans-unit>
+            <trans-unit id="0YJ3gDM">
+                <source>description.guided_step_shop_template_open</source>
+                <target>Ένα πρότυπο δημιουργείται από υπάρχον προϊόν, ποτέ από κενή φόρμα.</target>
+            </trans-unit>
+            <trans-unit id="IwyRZoZ">
+                <source>description.guided_step_shop_template_save</source>
+                <target>Το πρότυπο ανοίγει αμέσως μετά τη δημιουργία του: αποθηκεύστε το και θα βρεθείτε στη λίστα των προτύπων.</target>
+            </trans-unit>
+            <trans-unit id="aYdC96C">
+                <source>description.guided_step_shop_template_templates</source>
+                <target>Τα πρότυπα έχουν τη δική τους λίστα. Το ίδιο κουμπί, που στον κατάλογο γράφει «Πρότυπα», εδώ γράφει «Προϊόντα» για να σας φέρει πίσω.</target>
+            </trans-unit>
+            <trans-unit id="2_nEywQ">
+                <source>description.guided_step_shop_test_mode_banner</source>
+                <target>Ένα μπάνερ σε κάθε σελίδα του καταστήματος, που λέει ότι βρίσκεται υπό κατασκευή, και οι μηχανές αναζήτησης μένουν απέξω μέχρι το τέλος. Οι πληρωμές έχουν τη δική τους δοκιμαστική λειτουργία, και οι δύο είναι ανεξάρτητες.</target>
+            </trans-unit>
+            <trans-unit id="gMRdMfy">
+                <source>description.guided_step_shop_test_mode_disable</source>
+                <target>Το ίδιο κουμπί, την ημέρα που ο κατάλογος είναι έτοιμος να διαβαστεί ως έχει: οι μηχανές αναζήτησης μπορούν ξανά να διαβάσουν το κατάστημα.</target>
+            </trans-unit>
+            <trans-unit id="JvkgUAk">
+                <source>description.guided_step_shop_test_mode_enable</source>
+                <target>Ένα κλικ, χωρίς επιβεβαίωση: το κατάστημα βρίσκεται σε δοκιμαστική λειτουργία από την επόμενη φόρτωση σελίδας.</target>
+            </trans-unit>
+            <trans-unit id="C3SshWm">
+                <source>description.guided_step_shop_test_mode_open</source>
+                <target>Η συντόμευση βρίσκεται ανάμεσα στις άλλες, πάνω από τις ενότητες.</target>
+            </trans-unit>
+            <trans-unit id="5ftpjF_">
+                <source>description.guided_step_shop_translate_action</source>
+                <target>Το κουμπί ανοίγει τη σελίδα του προϊόντος απευθείας στην πρώτη γλώσσα προς μετάφραση. Εμφανίζεται μόνο αν ο ιστότοπος δηλώνει περισσότερες από μία γλώσσες.</target>
+            </trans-unit>
+            <trans-unit id="TuGVnPb">
+                <source>description.guided_step_shop_translate_categories</source>
+                <target>Οι κατηγορίες μεταφράζονται με το ίδιο κουμπί, από τη δική τους οθόνη: το όνομα και η περιγραφή. Η φράση υποδοχής της σελίδας του καταστήματος μεταφράζεται από τη δική της οθόνη, με τις καρτέλες γλωσσών.</target>
+            </trans-unit>
+            <trans-unit id="Ufjm5Cj">
+                <source>description.guided_step_shop_translate_description</source>
+                <target>Ο ίδιος επεξεργαστής κειμένου με εκείνον της οθόνης συγγραφής: οι παράγραφοι και οι σύνδεσμοι διατηρούνται.</target>
+            </trans-unit>
+            <trans-unit id="U.6BPK7">
+                <source>description.guided_step_shop_translate_gift_card_text</source>
+                <target>Η φράση που τυπώνεται στη δωροκάρτα, όταν το προϊόν πουλά μία: σε ένα συνηθισμένο προϊόν είναι κενή και δεν υπάρχει τίποτα προς μετάφραση.</target>
+            </trans-unit>
+            <trans-unit id="m99s1WP">
+                <source>description.guided_step_shop_translate_items</source>
+                <target>Όταν το προϊόν έχει παραλλαγές, καθεμία έχει τον τίτλο και την περιγραφή της κάτω από τα πεδία της σελίδας: ένα προϊόν χωρίς παραλλαγές δεν εμφανίζει καμία.</target>
+            </trans-unit>
+            <trans-unit id="aaEQErZ">
+                <source>description.guided_step_shop_translate_open</source>
+                <target>Ο κατάλογος όπως τον διαβάζει το κατάστημα, χωρίς τα προϊόντα που βρίσκονται στον κάδο.</target>
+            </trans-unit>
+            <trans-unit id="PKr0.Yx">
+                <source>description.guided_step_shop_translate_save</source>
+                <target>Η μετάφραση δημοσιεύεται μόλις αποθηκευτεί, στη διεύθυνση αυτής της γλώσσας.</target>
+            </trans-unit>
+            <trans-unit id="jvGtokx">
+                <source>description.guided_step_shop_translate_tabs</source>
+                <target>Με τις καρτέλες περνάτε από τη μία γλώσσα στην άλλη, με πρώτη εκείνη στην οποία γράφτηκε η σελίδα.</target>
+            </trans-unit>
+            <trans-unit id="eYMlYQ0">
+                <source>description.guided_step_shop_translate_title</source>
+                <target>Ο τίτλος μέσα σε αγκύλες είναι εκείνος της γλώσσας συγγραφής: εμφανίζεται όσο δεν έχει συμπληρωθεί τίποτα.</target>
+            </trans-unit>
+            <trans-unit id="9inURXg">
+                <source>description.guided_step_shop_trash_delete</source>
+                <target>Εδώ η «Μετακίνηση στον κάδο» αποσύρει το προϊόν από το κατάστημα χωρίς να χαθεί τίποτα. Επιλέξτε πολλά προϊόντα για να τα μετακινήσετε μαζί.</target>
+            </trans-unit>
+            <trans-unit id="H1.2khY">
+                <source>description.guided_step_shop_trash_delete_permanently</source>
+                <target>Η μόνη ενέργεια που καταστρέφει κάτι: το προϊόν, οι εικόνες του και τα αρχεία του χάνονται, και καμία παραγγελία δεν τα δείχνει ποτέ ξανά. Επιλέξτε πολλά προϊόντα για να αδειάσετε τον κάδο με μία κίνηση.</target>
+            </trans-unit>
+            <trans-unit id="qsvJO9b">
+                <source>description.guided_step_shop_trash_hidden</source>
+                <target>Ένα προϊόν που έχει ήδη πουληθεί είναι καλύτερα να μείνει στον κάδο παρά να διαγραφεί: οι παραγγελίες που το περιέχουν συνεχίζουν να διαβάζουν τη σελίδα του.</target>
+            </trans-unit>
+            <trans-unit id="8IkkMgb">
+                <source>description.guided_step_shop_trash_open</source>
+                <target>Στον κάδο φτάνετε από τη λίστα του καταλόγου, όπως και στην ενέργεια που τον γεμίζει.</target>
+            </trans-unit>
+            <trans-unit id="YFUVmZB">
+                <source>description.guided_step_shop_trash_open_bin</source>
+                <target>Το ίδιο κουμπί δείχνει τον κάδο όταν είστε στον κατάλογο, και μέσα στον κάδο γράφει «Προϊόντα» για να σας φέρει πίσω.</target>
+            </trans-unit>
+            <trans-unit id="QE39moN">
+                <source>description.guided_step_shop_trash_restore</source>
+                <target>Το προϊόν επιστρέφει στον κατάλογο με τις εικόνες του, τα είδη του και τα μπλοκ του, κρυφό από το κατάστημα.</target>
+            </trans-unit>
+            <trans-unit id="GSsAj1F">
+                <source>description.items_oversold</source>
+                <target>Πληρώθηκαν είδη πέρα από το απόθεμά τους, πλήθος: %count% (%items%), επειδή δύο πληρωμές έφτασαν ταυτόχρονα. Οι πελάτες έχουν πληρώσει: ανανεώστε το απόθεμα ή επιστρέψτε τα χρήματα, και έπειτα αυξήστε το όριο του είδους.</target>
+            </trans-unit>
+            <trans-unit id="ZFRC0kd">
+                <source>flash.product_created_from_template</source>
+                <target>Το προϊόν δημιουργήθηκε από το πρότυπο. Μένει κρυφό μέχρι να το δημοσιεύσετε.</target>
+            </trans-unit>
+            <trans-unit id="O4ItfqQ">
+                <source>flash.product_deleted_permanently</source>
+                <target>Το προϊόν διαγράφηκε οριστικά, μαζί με τις εικόνες και τα αρχεία του.</target>
+            </trans-unit>
+            <trans-unit id="JDH5ZtI">
+                <source>flash.product_duplicated</source>
+                <target>Δημιουργήθηκε αντίγραφο του προϊόντος: είναι πρόχειρο, προς δημοσίευση μόλις είναι έτοιμο.</target>
+            </trans-unit>
+            <trans-unit id="sX6Y83S">
+                <source>flash.product_restored</source>
+                <target>Έγινε επαναφορά του προϊόντος: επιστρέφει ως πρόχειρο.</target>
+            </trans-unit>
+            <trans-unit id="4q5Xdl5">
+                <source>flash.shop_test_mode_disabled</source>
+                <target>Το κατάστημα βγήκε από τη δοκιμαστική λειτουργία: το μπάνερ έφυγε από τις σελίδες του.</target>
+            </trans-unit>
+            <trans-unit id="KUXhXBZ">
+                <source>flash.shop_test_mode_enabled</source>
+                <target>Το κατάστημα είναι σε δοκιμαστική λειτουργία: κάθε σελίδα προειδοποιεί τον επισκέπτη ότι τίποτα δεν πωλείται πραγματικά.</target>
+            </trans-unit>
+            <trans-unit id="3cn7PB1">
+                <source>flash.template_created</source>
+                <target>Το πρότυπο δημιουργήθηκε. Μένει κρυφό και εμφανίζεται μόνο στη λίστα των προτύπων.</target>
+            </trans-unit>
+            <trans-unit id="icfsMlU">
+                <source>label.add</source>
+                <target>Προσθήκη</target>
+            </trans-unit>
+            <trans-unit id="4jca4DY">
+                <source>label.added</source>
+                <target>προστέθηκε!</target>
+            </trans-unit>
+            <trans-unit id="dnzVgba">
+                <source>label.age</source>
+                <target>Ηλικία</target>
+            </trans-unit>
+            <trans-unit id="z7fVVbq">
+                <source>label.age_help</source>
+                <target>Η ηλικία στην οποία απευθύνεται το προϊόν, μόνο με αριθμούς: «3-8» ή «15-» από 15 ετών και άνω. Δημοσιεύεται στα δομημένα δεδομένα, όπου οι μηχανές αναζήτησης τη διαβάζουν ως δύο ηλικίες. Από 18 ετών και άνω, η αγορά και η λήψη απαιτούν την επαλήθευση ηλικίας go.cam.</target>
+            </trans-unit>
+            <trans-unit id="DV7pCcB">
+                <source>label.age_verification_required</source>
+                <target>Αυτό το είδος προορίζεται μόνο για ενηλίκους: η ηλικία σας θα επαληθευτεί ανώνυμα πριν από την πληρωμή.</target>
+            </trans-unit>
+            <trans-unit id="Ie8AVhj">
+                <source>label.age_verification_required_title</source>
+                <target>Επαλήθευση ηλικίας</target>
+            </trans-unit>
+            <trans-unit id="5bnbli8">
+                <source>label.all_our_items</source>
+                <target>Όλα τα είδη μας</target>
+            </trans-unit>
+            <trans-unit id="nxr_6H5">
+                <source>label.alt</source>
+                <target>Εναλλακτικό κείμενο</target>
+            </trans-unit>
+            <trans-unit id="UeTGqSs">
+                <source>label.available_at</source>
+                <target>Διαθέσιμο στις</target>
+            </trans-unit>
+            <trans-unit id="XrZvAsk">
+                <source>label.back_in_stock_buy</source>
+                <target>Προβολή του είδους</target>
+            </trans-unit>
+            <trans-unit id="WxB5Tgi">
+                <source>label.back_in_stock_hurry</source>
+                <target>Το απόθεμα είναι περιορισμένο, και ίσως δεν το περιμένετε μόνο εσείς.</target>
+            </trans-unit>
+            <trans-unit id="DIPbXuM">
+                <source>label.back_in_stock_intro</source>
+                <target>Καλά νέα, διαθέσιμο ξανά: %item%.</target>
+            </trans-unit>
+            <trans-unit id="TLMbvEy">
+                <source>label.back_in_stock_subject</source>
+                <target>Το είδος που περιμένατε είναι ξανά διαθέσιμο</target>
+            </trans-unit>
+            <trans-unit id="lkLY3G1">
+                <source>label.back_in_stock_unsubscribe</source>
+                <target>Λαμβάνετε αυτό το μήνυμα επειδή ζητήσατε να ειδοποιηθείτε. Για να μη λαμβάνετε άλλες ειδοποιήσεις: %url%</target>
+            </trans-unit>
+            <trans-unit id="TljQEOV">
+                <source>label.block_all_categories</source>
+                <target>Όλες οι κατηγορίες</target>
+            </trans-unit>
+            <trans-unit id="T1dbw2.">
+                <source>label.block_button_type</source>
+                <target>Στιλ κουμπιού</target>
+            </trans-unit>
+            <trans-unit id="8T9Q76Z">
+                <source>label.block_categories</source>
+                <target>Κατηγορίες προϊόντων</target>
+            </trans-unit>
+            <trans-unit id="g7.CWul">
+                <source>label.block_categories_description</source>
+                <target>Οι σύνδεσμοι προς τις κατηγορίες του καταστήματος</target>
+            </trans-unit>
+            <trans-unit id="xzaPeIL">
+                <source>label.block_category</source>
+                <target>Κατηγορία</target>
+            </trans-unit>
+            <trans-unit id="jBqMGEW">
+                <source>label.block_current_product</source>
+                <target>Το προϊόν της σελίδας</target>
+            </trans-unit>
+            <trans-unit id="M1RweXW">
+                <source>label.block_display_more</source>
+                <target>Εμφάνιση του συνδέσμου προς το κατάστημα</target>
+            </trans-unit>
+            <trans-unit id="cP2CsoT">
+                <source>label.block_gift_cards</source>
+                <target>Δωροκάρτες</target>
+            </trans-unit>
+            <trans-unit id="mjalnkx">
+                <source>label.block_gift_cards_description</source>
+                <target>Οι δωροκάρτες του καταστήματος: μία εικόνα για κάθε κάρτα και κάτω από καθεμία τα ποσά στα οποία αγοράζεται.</target>
+            </trans-unit>
+            <trans-unit id="AvLaFXa">
+                <source>label.block_max_categories</source>
+                <target>Πλήθος κατηγοριών (κενό = όλες)</target>
+            </trans-unit>
+            <trans-unit id="wgQu.La">
+                <source>label.block_max_gift_cards</source>
+                <target>Μέγιστο πλήθος καρτών</target>
+            </trans-unit>
+            <trans-unit id="FFJPcCX">
+                <source>label.block_max_products</source>
+                <target>Πλήθος προϊόντων (κενό = όλα)</target>
+            </trans-unit>
+            <trans-unit id="U5gqEF2">
+                <source>label.block_product</source>
+                <target>Προϊόν</target>
+            </trans-unit>
+            <trans-unit id="ZtuPw0_">
+                <source>label.block_product_button</source>
+                <target>Κουμπί προϊόντος</target>
+            </trans-unit>
+            <trans-unit id="buEhDpE">
+                <source>label.block_product_button_description</source>
+                <target>Ένα κουμπί με ετικέτα και σύνδεσμο που ακολουθούν το προϊόν</target>
+            </trans-unit>
+            <trans-unit id="3LW4Kah">
+                <source>label.block_product_card</source>
+                <target>Κάρτα προϊόντος</target>
+            </trans-unit>
+            <trans-unit id="1m83wTE">
+                <source>label.block_product_card_description</source>
+                <target>Ένα προϊόν, σε μορφή κάρτας με σύνδεσμο προς τη σελίδα του</target>
+            </trans-unit>
+            <trans-unit id=".ZS668G">
+                <source>label.block_product_items</source>
+                <target>Είδη προς πώληση</target>
+            </trans-unit>
+            <trans-unit id="qF0bkue">
+                <source>label.block_product_items_description</source>
+                <target>Ο πίνακας αγοράς ενός προϊόντος, τοποθετημένος όπου θέλετε στη σελίδα του</target>
+            </trans-unit>
+            <trans-unit id="M2HJM9A">
+                <source>label.block_product_placeholder</source>
+                <target>Επιλογή προϊόντος</target>
+            </trans-unit>
+            <trans-unit id="wvDp88C">
+                <source>label.block_product_slider</source>
+                <target>Παρουσίαση διαφανειών προϊόντος</target>
+            </trans-unit>
+            <trans-unit id="KP8ygtO">
+                <source>label.block_product_slider_description</source>
+                <target>Τα πολυμέσα ενός προϊόντος, σε παρουσίαση διαφανειών</target>
+            </trans-unit>
+            <trans-unit id="MIGNXDd">
+                <source>label.block_products</source>
+                <target>Προϊόντα</target>
+            </trans-unit>
+            <trans-unit id="R6y5MiJ">
+                <source>label.block_products_description</source>
+                <target>Ένα πλέγμα με τα προϊόντα του καταστήματος, με ή χωρίς περιορισμό σε μία κατηγορία</target>
+            </trans-unit>
+            <trans-unit id="LUKicrM">
+                <source>label.block_random</source>
+                <target>Τυχαία επιλογή</target>
+            </trans-unit>
+            <trans-unit id="4NOZSN2">
+                <source>label.block_recommendations</source>
+                <target>Συστάσεις</target>
+            </trans-unit>
+            <trans-unit id="FktY3PT">
+                <source>label.block_recommendations_description</source>
+                <target>Τα προϊόντα που αγοράζονται μαζί με αυτό, σύμφωνα με τις υπολογισμένες συσχετίσεις</target>
+            </trans-unit>
+            <trans-unit id="GIo47B4">
+                <source>label.block_search</source>
+                <target>Αναζήτηση προϊόντων</target>
+            </trans-unit>
+            <trans-unit id="lxoEvbJ">
+                <source>label.block_search_description</source>
+                <target>Η άμεση αναζήτηση του καταστήματος, με ή χωρίς περιορισμό σε μία κατηγορία</target>
+            </trans-unit>
+            <trans-unit id="SN2n7ci">
+                <source>label.block_slide_duration</source>
+                <target>Διάρκεια μεταξύ των διαφανειών (ms, 0 = χειροκίνητα)</target>
+            </trans-unit>
+            <trans-unit id="t9d9.Qz">
+                <source>label.block_title</source>
+                <target>Τίτλος (προαιρετικά)</target>
+            </trans-unit>
+            <trans-unit id="OncQEBy">
+                <source>label.blocks</source>
+                <target>Μπλοκ</target>
+            </trans-unit>
+            <trans-unit id="Ee8zzIz">
+                <source>label.brand</source>
+                <target>Μάρκα</target>
+            </trans-unit>
+            <trans-unit id="8jIsWJl">
+                <source>label.brand_help</source>
+                <target>Ο κατασκευαστής του προϊόντος, που δημοσιεύεται στα δομημένα δεδομένα. Αφήστε το κενό για ένα προϊόν που κατασκευάζετε εσείς: στη θέση του δημοσιεύεται το όνομα του καταστήματος.</target>
+            </trans-unit>
+            <trans-unit id="eCcX0_G">
+                <source>label.breadcrumb</source>
+                <target>Διαδρομή πλοήγησης</target>
+            </trans-unit>
+            <trans-unit id="7qqvm2o">
+                <source>label.categories</source>
+                <target>Κατηγορίες</target>
+            </trans-unit>
+            <trans-unit id="xS4pB3k">
+                <source>label.category</source>
+                <target>Κατηγορία</target>
+            </trans-unit>
+            <trans-unit id="pVZ2WV6">
+                <source>label.category_shop</source>
+                <target>Κατάστημα</target>
+            </trans-unit>
+            <trans-unit id="YdNIBMP">
+                <source>label.coming_soon</source>
+                <target>Προσεχώς</target>
+            </trans-unit>
+            <trans-unit id="eyjXZ2b">
+                <source>label.copy_suffix</source>
+                <target>(αντίγραφο)</target>
+            </trans-unit>
+            <trans-unit id="emPIlPf">
+                <source>label.creation</source>
+                <target>Δημιουργία</target>
+            </trans-unit>
+            <trans-unit id="N05sbUe">
+                <source>label.danger</source>
+                <target>Κίνδυνος</target>
+            </trans-unit>
+            <trans-unit id="Zb4xuOb">
+                <source>label.description</source>
+                <target>Περιγραφή</target>
+            </trans-unit>
+            <trans-unit id="1wB4t69">
+                <source>label.digital</source>
+                <target>Ψηφιακό</target>
+            </trans-unit>
+            <trans-unit id="SEjSKCY">
+                <source>label.discount</source>
+                <target>-%discount%%</target>
+            </trans-unit>
+            <trans-unit id="tLGn0en">
+                <source>label.download</source>
+                <target>Λήψη</target>
+            </trans-unit>
+            <trans-unit id="_Z0psnt">
+                <source>label.download_information</source>
+                <target>Πληροφορίες λήψης</target>
+            </trans-unit>
+            <trans-unit id="geEr8ry">
+                <source>label.download_link_expired</source>
+                <target>Ο σύνδεσμος λήψης έληξε</target>
+            </trans-unit>
+            <trans-unit id="J2sBc_e">
+                <source>label.export</source>
+                <target>Εξαγωγή</target>
+            </trans-unit>
+            <trans-unit id="LHpZe.c">
+                <source>label.fieldset_this_language</source>
+                <target>Σε αυτή τη γλώσσα (%language%)</target>
+            </trans-unit>
+            <trans-unit id="p8XUdUk">
+                <source>label.fieldset_this_language_help</source>
+                <target>Αυτά τα κείμενα ανήκουν μόνο σε αυτή τη γλώσσα. Τα άλλα πεδία (τιμή, απόθεμα, slug, κωδικοί) είναι παντού ίδια και τροποποιούνται στην οθόνη της γλώσσας συγγραφής.</target>
+            </trans-unit>
+            <trans-unit id="DmcAvc0">
+                <source>label.file</source>
+                <target>Αρχείο</target>
+            </trans-unit>
+            <trans-unit id="1J381v2">
+                <source>label.filter</source>
+                <target>Φιλτράρισμα</target>
+            </trans-unit>
+            <trans-unit id="ap5KV_I">
+                <source>label.filter_all</source>
+                <target>Όλα</target>
+            </trans-unit>
+            <trans-unit id="jOstOiY">
+                <source>label.filter_format</source>
+                <target>Μορφή</target>
+            </trans-unit>
+            <trans-unit id="ufhAi57">
+                <source>label.filter_price</source>
+                <target>Τιμή πώλησης</target>
+            </trans-unit>
+            <trans-unit id="fwFmRBN">
+                <source>label.filter_price_from</source>
+                <target>%price% και άνω</target>
+            </trans-unit>
+            <trans-unit id="KARfNTn">
+                <source>label.filter_reset</source>
+                <target>Εμφάνιση όλων</target>
+            </trans-unit>
+            <trans-unit id="NZdbUrp">
+                <source>label.filter_stock</source>
+                <target>Διαθεσιμότητα</target>
+            </trans-unit>
+            <trans-unit id="5fKBYyp">
+                <source>label.filter_stock_available</source>
+                <target>Μόνο διαθέσιμα</target>
+            </trans-unit>
+            <trans-unit id="LZ7Ha2O">
+                <source>label.free</source>
+                <target>Δωρεάν</target>
+            </trans-unit>
+            <trans-unit id="7YaoZJJ">
+                <source>label.from_price</source>
+                <target>Από</target>
+            </trans-unit>
+            <trans-unit id="r5welbx">
+                <source>label.gift_card_design</source>
+                <target>Δωροκάρτα</target>
+            </trans-unit>
+            <trans-unit id="EDgPVIX">
+                <source>label.gift_card_design_help</source>
+                <target>Ό,τι τυπώνεται στην κάρτα που πουλά αυτό το προϊόν: η πρώτη του εικόνα αποτελεί την όψη της και κάθε είδος του έχει ένα ποσό. Αφήστε το ως έχει σε ένα συνηθισμένο προϊόν.</target>
+            </trans-unit>
+            <trans-unit id="EiewWBg">
+                <source>label.gift_card_scratch</source>
+                <target>Πεδίο ξυσίματος</target>
+            </trans-unit>
+            <trans-unit id="M0JOyeu">
+                <source>label.gift_card_scratch_help</source>
+                <target>Ο κωδικός κρύβεται κάτω από ένα πεδίο ξυσίματος στην πίσω όψη και ζητείται από τον διακομιστή μόνο αφού ξυστεί. Αν το αποεπιλέξετε, ο κωδικός τυπώνεται απευθείας στην κάρτα και τον βλέπει ακόμη και ένα ρομπότ που δημιουργεί προεπισκόπηση του συνδέσμου σε μια εφαρμογή μηνυμάτων.</target>
+            </trans-unit>
+            <trans-unit id="tP8Gg41">
+                <source>label.gift_card_text</source>
+                <target>Κείμενο μπροστινής όψης</target>
+            </trans-unit>
+            <trans-unit id="z7IoaXV">
+                <source>label.gift_card_text_help</source>
+                <target>Λίγες λέξεις τυπωμένες στην κάρτα, δίπλα στο λογότυπο και στο ποσό: «Δωροεπιταγή», «Χρόνια πολλά»…</target>
+            </trans-unit>
+            <trans-unit id="aqFhRmn">
+                <source>label.gift_card_value</source>
+                <target>Αξία της δωροκάρτας</target>
+            </trans-unit>
+            <trans-unit id="xC2sMYE">
+                <source>label.gift_card_value_help</source>
+                <target>Αφήστε το κενό, εκτός αν αυτό το είδος είναι δωροκάρτα: τότε η κάρτα δημιουργείται με την πληρωμή της παραγγελίας, με τον δικό της κωδικό. Αφήστε τον ΦΠΑ στο 0: ένα κουπόνι πολλαπλών σκοπών φορολογείται κατά τη χρήση, όχι κατά την πώληση</target>
+            </trans-unit>
+            <trans-unit id="ZW.3SN3">
+                <source>label.gtin</source>
+                <target>Γραμμωτός κώδικας (EAN, ISBN)</target>
+            </trans-unit>
+            <trans-unit id="yvlKrPv">
+                <source>label.gtin_help</source>
+                <target>Τα 8 έως 14 ψηφία του γραμμωτού κώδικα του προϊόντος. Για ένα βιβλίο, το ISBN-13 του. Αφήστε το κενό αν το προϊόν δεν έχει.</target>
+            </trans-unit>
+            <trans-unit id="bVtG53a">
+                <source>label.guided_project_shop_category</source>
+                <target>Δημιουργία κατηγορίας</target>
+            </trans-unit>
+            <trans-unit id="d8GTKJp">
+                <source>label.guided_project_shop_downloadable</source>
+                <target>Πώληση αρχείου</target>
+            </trans-unit>
+            <trans-unit id="bpfsgpt">
+                <source>label.guided_project_shop_export</source>
+                <target>Μεταφορά καταλόγου</target>
+            </trans-unit>
+            <trans-unit id="P8YzNaU">
+                <source>label.guided_project_shop_gift_card</source>
+                <target>Πώληση δωροκάρτας</target>
+            </trans-unit>
+            <trans-unit id="gZ3jzsI">
+                <source>label.guided_project_shop_index</source>
+                <target>Ρύθμιση της σελίδας του καταστήματος</target>
+            </trans-unit>
+            <trans-unit id="rBSB7eg">
+                <source>label.guided_project_shop_merchant_feed</source>
+                <target>Δημοσίευση στο Google Shopping</target>
+            </trans-unit>
+            <trans-unit id="2sYUII0">
+                <source>label.guided_project_shop_product</source>
+                <target>Δημιουργία προϊόντος</target>
+            </trans-unit>
+            <trans-unit id="2GVEjXl">
+                <source>label.guided_project_shop_template</source>
+                <target>Δημιουργία προϊόντων από πρότυπο</target>
+            </trans-unit>
+            <trans-unit id="WhDofZ9">
+                <source>label.guided_project_shop_test_mode</source>
+                <target>Πρόβα του καταστήματος</target>
+            </trans-unit>
+            <trans-unit id="zdcDI0T">
+                <source>label.guided_project_shop_translate</source>
+                <target>Μετάφραση προϊόντος</target>
+            </trans-unit>
+            <trans-unit id="f2dRMLi">
+                <source>label.guided_project_shop_trash</source>
+                <target>Μετακίνηση προϊόντος στον κάδο</target>
+            </trans-unit>
+            <trans-unit id="d71lE0c">
+                <source>label.guided_step_shop_category_description</source>
+                <target>Παρουσιάστε την κατηγορία</target>
+            </trans-unit>
+            <trans-unit id="aWe3xga">
+                <source>label.guided_step_shop_category_empty</source>
+                <target>Προς το παρόν δεν φαίνεται</target>
+            </trans-unit>
+            <trans-unit id="e.hxEVI">
+                <source>label.guided_step_shop_category_name</source>
+                <target>Δώστε της όνομα</target>
+            </trans-unit>
+            <trans-unit id="oKer7Gx">
+                <source>label.guided_step_shop_category_new</source>
+                <target>Προσθέστε μια κατηγορία</target>
+            </trans-unit>
+            <trans-unit id="OxpTZ9Q">
+                <source>label.guided_step_shop_category_open</source>
+                <target>Ανοίξτε τις κατηγορίες</target>
+            </trans-unit>
+            <trans-unit id="AOTLOTi">
+                <source>label.guided_step_shop_category_position</source>
+                <target>Αποφασίστε τη θέση της</target>
+            </trans-unit>
+            <trans-unit id="thmhdk.">
+                <source>label.guided_step_shop_category_save</source>
+                <target>Αποθηκεύστε</target>
+            </trans-unit>
+            <trans-unit id="afo3Ksr">
+                <source>label.guided_step_shop_category_slug</source>
+                <target>Ελέγξτε τη διεύθυνση</target>
+            </trans-unit>
+            <trans-unit id="7TUdmbB">
+                <source>label.guided_step_shop_downloadable_delivery</source>
+                <target>Τι λαμβάνει ο αγοραστής</target>
+            </trans-unit>
+            <trans-unit id="4sbtZMI">
+                <source>label.guided_step_shop_downloadable_edit</source>
+                <target>Επεξεργαστείτε το προϊόν</target>
+            </trans-unit>
+            <trans-unit id="P7H0iG3">
+                <source>label.guided_step_shop_downloadable_file</source>
+                <target>Επισυνάψτε το αρχείο</target>
+            </trans-unit>
+            <trans-unit id="gLtawPH">
+                <source>label.guided_step_shop_downloadable_items</source>
+                <target>Κατεβείτε στα είδη</target>
+            </trans-unit>
+            <trans-unit id="yvQD0p3">
+                <source>label.guided_step_shop_downloadable_open</source>
+                <target>Ανοίξτε τα προϊόντα</target>
+            </trans-unit>
+            <trans-unit id="S9Cx7Hm">
+                <source>label.guided_step_shop_downloadable_save</source>
+                <target>Αποθηκεύστε</target>
+            </trans-unit>
+            <trans-unit id="pMdzJwT">
+                <source>label.guided_step_shop_export_import</source>
+                <target>Διαβάστε το αρχείο αλλού</target>
+            </trans-unit>
+            <trans-unit id="mhHJ4B3">
+                <source>label.guided_step_shop_export_open</source>
+                <target>Ανοίξτε τα προϊόντα</target>
+            </trans-unit>
+            <trans-unit id="rCJY.BL">
+                <source>label.guided_step_shop_export_run</source>
+                <target>Εξαγάγετε την επιλογή</target>
+            </trans-unit>
+            <trans-unit id="XTyOQIo">
+                <source>label.guided_step_shop_export_select</source>
+                <target>Επιλέξτε ό,τι θα φύγει</target>
+            </trans-unit>
+            <trans-unit id="kkwVB_a">
+                <source>label.guided_step_shop_gift_card_edit</source>
+                <target>Επεξεργαστείτε το προϊόν</target>
+            </trans-unit>
+            <trans-unit id="ztA9Kf_">
+                <source>label.guided_step_shop_gift_card_issued</source>
+                <target>Ο κωδικός δημιουργείται με την πώληση</target>
+            </trans-unit>
+            <trans-unit id="54Y3h4V">
+                <source>label.guided_step_shop_gift_card_open</source>
+                <target>Ανοίξτε τα προϊόντα</target>
+            </trans-unit>
+            <trans-unit id="p8YtOBM">
+                <source>label.guided_step_shop_gift_card_save</source>
+                <target>Αποθηκεύστε</target>
+            </trans-unit>
+            <trans-unit id="sDysCA4">
+                <source>label.guided_step_shop_gift_card_scratch</source>
+                <target>Κρύψτε τον κωδικό</target>
+            </trans-unit>
+            <trans-unit id="uPmDrcm">
+                <source>label.guided_step_shop_gift_card_text</source>
+                <target>Γράψτε τι τυπώνεται πάνω της</target>
+            </trans-unit>
+            <trans-unit id="AlQ0guP">
+                <source>label.guided_step_shop_gift_card_value</source>
+                <target>Ορίστε την αξία της</target>
+            </trans-unit>
+            <trans-unit id="_v.Xu6a">
+                <source>label.guided_step_shop_index_blocks</source>
+                <target>Συνθέστε ό,τι βρίσκεται πάνω από τη λίστα</target>
+            </trans-unit>
+            <trans-unit id="OLl8Za1">
+                <source>label.guided_step_shop_index_intro</source>
+                <target>Γράψτε τη φράση υποδοχής</target>
+            </trans-unit>
+            <trans-unit id="75vppuM">
+                <source>label.guided_step_shop_index_open</source>
+                <target>Ανοίξτε τη σελίδα του καταστήματος</target>
+            </trans-unit>
+            <trans-unit id="Rt97UtT">
+                <source>label.guided_step_shop_index_save</source>
+                <target>Αποθηκεύστε</target>
+            </trans-unit>
+            <trans-unit id="ltMnaKm">
+                <source>label.guided_step_shop_merchant_feed_open</source>
+                <target>Ανοίξτε τη σελίδα του καταστήματος</target>
+            </trans-unit>
+            <trans-unit id="2lSNS9P">
+                <source>label.guided_step_shop_merchant_feed_paste</source>
+                <target>Δώστε τις στο Merchant Center</target>
+            </trans-unit>
+            <trans-unit id="u9YjcFD">
+                <source>label.guided_step_shop_merchant_feed_urls</source>
+                <target>Σημειώστε τις διευθύνσεις</target>
+            </trans-unit>
+            <trans-unit id="ou2A4o9">
+                <source>label.guided_step_shop_product_age</source>
+                <target>Δηλώστε σε ποιους απευθύνεται</target>
+            </trans-unit>
+            <trans-unit id="YGYOF33">
+                <source>label.guided_step_shop_product_available_at</source>
+                <target>Πείτε από πότε διατίθεται</target>
+            </trans-unit>
+            <trans-unit id="D2tTqXZ">
+                <source>label.guided_step_shop_product_brand</source>
+                <target>Δηλώστε τη μάρκα του</target>
+            </trans-unit>
+            <trans-unit id="yLR4.BL">
+                <source>label.guided_step_shop_product_categories</source>
+                <target>Κατατάξτε το</target>
+            </trans-unit>
+            <trans-unit id="utAk51k">
+                <source>label.guided_step_shop_product_description</source>
+                <target>Περιγράψτε το</target>
+            </trans-unit>
+            <trans-unit id=".Yx97JL">
+                <source>label.guided_step_shop_product_hidden</source>
+                <target>Εμφανίστε το</target>
+            </trans-unit>
+            <trans-unit id="LiJ8rGX">
+                <source>label.guided_step_shop_product_item_add</source>
+                <target>Προσθέστε το πρώτο είδος</target>
+            </trans-unit>
+            <trans-unit id="uyINRLX">
+                <source>label.guided_step_shop_product_items</source>
+                <target>Κατεβείτε στα είδη</target>
+            </trans-unit>
+            <trans-unit id="hYGUKMW">
+                <source>label.guided_step_shop_product_language</source>
+                <target>Δηλώστε τη γλώσσα του</target>
+            </trans-unit>
+            <trans-unit id="KkZxe54">
+                <source>label.guided_step_shop_product_medias</source>
+                <target>Προσθέστε τις εικόνες του</target>
+            </trans-unit>
+            <trans-unit id="TmM1lIv">
+                <source>label.guided_step_shop_product_new</source>
+                <target>Προσθέστε ένα προϊόν</target>
+            </trans-unit>
+            <trans-unit id="zV2NlP6">
+                <source>label.guided_step_shop_product_open</source>
+                <target>Ανοίξτε τα προϊόντα</target>
+            </trans-unit>
+            <trans-unit id="vXhca05">
+                <source>label.guided_step_shop_product_price</source>
+                <target>Συμπληρώστε την τιμή του</target>
+            </trans-unit>
+            <trans-unit id="Xu75FUa">
+                <source>label.guided_step_shop_product_related_products</source>
+                <target>Συσχετίστε το με άλλα προϊόντα</target>
+            </trans-unit>
+            <trans-unit id="hoMM4Xh">
+                <source>label.guided_step_shop_product_report</source>
+                <target>Ανοίξτε ή κλείστε τις αναφορές</target>
+            </trans-unit>
+            <trans-unit id="7ozDsTN">
+                <source>label.guided_step_shop_product_save</source>
+                <target>Αποθηκεύστε</target>
+            </trans-unit>
+            <trans-unit id="Q4vQ_4v">
+                <source>label.guided_step_shop_product_social</source>
+                <target>Παρακολουθήστε τις αναρτήσεις</target>
+            </trans-unit>
+            <trans-unit id="XvTng1B">
+                <source>label.guided_step_shop_product_title</source>
+                <target>Δώστε του τίτλο</target>
+            </trans-unit>
+            <trans-unit id="OTGhWr8">
+                <source>label.guided_step_shop_template_create_product</source>
+                <target>Δημιουργία προϊόντος</target>
+            </trans-unit>
+            <trans-unit id="8Fnm3x5">
+                <source>label.guided_step_shop_template_create_template</source>
+                <target>Δημιουργία προτύπου</target>
+            </trans-unit>
+            <trans-unit id="kPqi1O0">
+                <source>label.guided_step_shop_template_hidden</source>
+                <target>Τι μένει να γίνει</target>
+            </trans-unit>
+            <trans-unit id="dtvuL0_">
+                <source>label.guided_step_shop_template_open</source>
+                <target>Ανοίξτε τα προϊόντα</target>
+            </trans-unit>
+            <trans-unit id="arKHINE">
+                <source>label.guided_step_shop_template_save</source>
+                <target>Αποθηκεύστε το πρότυπο</target>
+            </trans-unit>
+            <trans-unit id="VF89UIS">
+                <source>label.guided_step_shop_template_templates</source>
+                <target>Η λίστα των προτύπων</target>
+            </trans-unit>
+            <trans-unit id="kPFMCJm">
+                <source>label.guided_step_shop_test_mode_banner</source>
+                <target>Τι βλέπει ο επισκέπτης</target>
+            </trans-unit>
+            <trans-unit id="rMwDa3p">
+                <source>label.guided_step_shop_test_mode_disable</source>
+                <target>Απενεργοποιήστε την</target>
+            </trans-unit>
+            <trans-unit id="ncTi9Ee">
+                <source>label.guided_step_shop_test_mode_enable</source>
+                <target>Ενεργοποιήστε τη δοκιμαστική λειτουργία</target>
+            </trans-unit>
+            <trans-unit id=".HMBUIL">
+                <source>label.guided_step_shop_test_mode_open</source>
+                <target>Επιστρέψτε στον πίνακα ελέγχου</target>
+            </trans-unit>
+            <trans-unit id="ZNCpc6S">
+                <source>label.guided_step_shop_translate_action</source>
+                <target>Ανοίξτε την οθόνη γλώσσας</target>
+            </trans-unit>
+            <trans-unit id="ohM2pqm">
+                <source>label.guided_step_shop_translate_categories</source>
+                <target>Μεταφράστε τις κατηγορίες</target>
+            </trans-unit>
+            <trans-unit id="f3bDFuK">
+                <source>label.guided_step_shop_translate_description</source>
+                <target>Μεταφράστε την περιγραφή</target>
+            </trans-unit>
+            <trans-unit id="3x74kY8">
+                <source>label.guided_step_shop_translate_gift_card_text</source>
+                <target>Μεταφράστε το κείμενο της μπροστινής όψης</target>
+            </trans-unit>
+            <trans-unit id="8fCzjaA">
+                <source>label.guided_step_shop_translate_items</source>
+                <target>Μεταφράστε τις παραλλαγές</target>
+            </trans-unit>
+            <trans-unit id="x1sfH28">
+                <source>label.guided_step_shop_translate_open</source>
+                <target>Ανοίξτε τα προϊόντα</target>
+            </trans-unit>
+            <trans-unit id="ZkNXOtY">
+                <source>label.guided_step_shop_translate_save</source>
+                <target>Αποθηκεύστε</target>
+            </trans-unit>
+            <trans-unit id="9IyHkew">
+                <source>label.guided_step_shop_translate_tabs</source>
+                <target>Επιλέξτε τη γλώσσα</target>
+            </trans-unit>
+            <trans-unit id="GOW__Q1">
+                <source>label.guided_step_shop_translate_title</source>
+                <target>Μεταφράστε τον τίτλο</target>
+            </trans-unit>
+            <trans-unit id="4SpgxyJ">
+                <source>label.guided_step_shop_trash_delete</source>
+                <target>Μετακινήστε ένα προϊόν στον κάδο</target>
+            </trans-unit>
+            <trans-unit id="fSnPCms">
+                <source>label.guided_step_shop_trash_delete_permanently</source>
+                <target>Διαγράψτε το οριστικά</target>
+            </trans-unit>
+            <trans-unit id="KajQ_4C">
+                <source>label.guided_step_shop_trash_hidden</source>
+                <target>Τι μένει πίσω</target>
+            </trans-unit>
+            <trans-unit id="tcZMvCK">
+                <source>label.guided_step_shop_trash_open</source>
+                <target>Ανοίξτε τα προϊόντα</target>
+            </trans-unit>
+            <trans-unit id=".cJxouw">
+                <source>label.guided_step_shop_trash_open_bin</source>
+                <target>Ανοίξτε τον κάδο</target>
+            </trans-unit>
+            <trans-unit id="SpILA5w">
+                <source>label.guided_step_shop_trash_restore</source>
+                <target>Επαναφέρετε ένα προϊόν</target>
+            </trans-unit>
+            <trans-unit id="i0R_Ccz">
+                <source>label.health_check_advice_shop_offender</source>
+                <target>%item% - %info%</target>
+            </trans-unit>
+            <trans-unit id="oRug2g0">
+                <source>label.health_check_advice_shop_offenders</source>
+                <target>Είδη ή παραγγελίες που αφορά: %count%</target>
+            </trans-unit>
+            <trans-unit id="szrFxJp">
+                <source>label.health_check_product_json_ld_call_failed</source>
+                <target>Δεν ήταν δυνατή η ανάγνωση της σελίδας του προϊόντος: %message%</target>
+            </trans-unit>
+            <trans-unit id="Jkjh7Sw">
+                <source>label.health_check_product_json_ld_invalid</source>
+                <target>Μπλοκ δομημένων δεδομένων της σελίδας που δεν διαβάζονται: %count%</target>
+            </trans-unit>
+            <trans-unit id="noGS144">
+                <source>label.health_check_product_json_ld_missing</source>
+                <target>Η σελίδα δεν περιέχει δομημένα δεδομένα</target>
+            </trans-unit>
+            <trans-unit id="4wrZju5">
+                <source>label.health_check_product_json_ld_no_product</source>
+                <target>Η σελίδα περιέχει δομημένα δεδομένα, αλλά κανένα δεν περιγράφει ένα Product</target>
+            </trans-unit>
+            <trans-unit id="98zF3XC">
+                <source>label.health_check_product_json_ld_ok</source>
+                <target>Τα δομημένα δεδομένα Product διατίθενται και διαβάζονται</target>
+            </trans-unit>
+            <trans-unit id="9GvdsG5">
+                <source>label.health_check_product_not_served</source>
+                <target>Η σελίδα του προϊόντος δεν αποκρίνεται: δεν ήταν δυνατή η ανάγνωσή της</target>
+            </trans-unit>
+            <trans-unit id="xRdjOuQ">
+                <source>label.health_check_shop_check_failed</source>
+                <target>Δεν ήταν δυνατή η εκτέλεση του ελέγχου: %message%</target>
+            </trans-unit>
+            <trans-unit id="bNPHxzr">
+                <source>label.health_check_shop_free_items</source>
+                <target>Είδη προς πώληση με μηδενική τιμή</target>
+            </trans-unit>
+            <trans-unit id="aSacsVA">
+                <source>label.health_check_shop_free_items_ko</source>
+                <target>Είδη προς πώληση με μηδενική τιμή: %count%. Είναι σκόπιμο ή η τιμή σβήστηκε από μια τροποποίηση</target>
+            </trans-unit>
+            <trans-unit id="NStsOv5">
+                <source>label.health_check_shop_free_items_ok</source>
+                <target>Κάθε είδος προς πώληση έχει τιμή</target>
+            </trans-unit>
+            <trans-unit id="7IVzSaj">
+                <source>label.health_check_shop_free_items_skipped</source>
+                <target>Η δωρεάν διάθεση είναι το μοντέλο αυτού του καταλόγου, όχι η εξαίρεση: δεν αναφέρεται τίποτα</target>
+            </trans-unit>
+            <trans-unit id="Itd3h6w">
+                <source>label.health_check_shop_oversold_items</source>
+                <target>Είδη που πουλήθηκαν πέρα από το απόθεμά τους</target>
+            </trans-unit>
+            <trans-unit id="pR8rRwm">
+                <source>label.health_check_shop_oversold_items_ko</source>
+                <target>Είδη που παραγγέλθηκαν περισσότερες φορές από το δηλωμένο απόθεμα: %count%</target>
+            </trans-unit>
+            <trans-unit id="P6GVvVg">
+                <source>label.health_check_shop_oversold_items_ok</source>
+                <target>Κανένα είδος δεν πουλήθηκε πέρα από το δηλωμένο απόθεμα</target>
+            </trans-unit>
+            <trans-unit id="ZdGNSXY">
+                <source>label.health_check_shop_undelivered_downloads</source>
+                <target>Αρχεία που πληρώθηκαν και δεν παραδόθηκαν ποτέ</target>
+            </trans-unit>
+            <trans-unit id="ubtWEl4">
+                <source>label.health_check_shop_undelivered_downloads_ko</source>
+                <target>Πληρωμένες παραγγελίες με αρχεία που δεν αντιγράφηκαν ούτε στάλθηκαν ποτέ: %count%</target>
+            </trans-unit>
+            <trans-unit id=".5Y0OQS">
+                <source>label.health_check_shop_undelivered_downloads_ok</source>
+                <target>Κάθε πρόσφατη παραγγελία με αρχείο παραδόθηκε κανονικά</target>
+            </trans-unit>
+            <trans-unit id="w3xdU2K">
+                <source>label.hidden</source>
+                <target>Κρυφό</target>
+            </trans-unit>
+            <trans-unit id="cBE2pj8">
+                <source>label.in_stock</source>
+                <target>Σε απόθεμα</target>
+            </trans-unit>
+            <trans-unit id="8iYpE_k">
+                <source>label.info_merchant_feed</source>
+                <target>Η ροή Google Merchant Center: η διεύθυνση που θα δώσετε στο Merchant Center, μία για κάθε γλώσσα στην οποία είναι γραμμένα προϊόντα.</target>
+            </trans-unit>
+            <trans-unit id="Z80EvFO">
+                <source>label.info_merchant_feed_no_site_url</source>
+                <target>Ορίστε πρώτα τη διεύθυνση του ιστότοπου: το Merchant Center δέχεται μόνο πλήρεις διευθύνσεις.</target>
+            </trans-unit>
+            <trans-unit id="Mvnz8pI">
+                <source>label.info_product</source>
+                <target>Τα προϊόντα εμφανίζονται στο κατάστημα κατά αύξουσα θέση και έπειτα κατά τίτλο.</target>
+            </trans-unit>
+            <trans-unit id="P5Cp_XO">
+                <source>label.info_product_category</source>
+                <target>Μια κατηγορία συγκεντρώνει προϊόντα. Εμφανίζεται στο κατάστημα μόλις αποκτήσει τουλάχιστον ένα προϊόν.</target>
+            </trans-unit>
+            <trans-unit id="rPP0uTJ">
+                <source>label.info_shop_index</source>
+                <target>Η αρχική σελίδα του καταστήματος: όσα λέει πάνω από τις κατηγορίες και τα προϊόντα που παραθέτει, με σύνθεση από τα ίδια μπλοκ με μια σελίδα προϊόντος.</target>
+            </trans-unit>
+            <trans-unit id="EkFFPCh">
+                <source>label.info_shop_link</source>
+                <target>Όλα τα είδη μας, για να τα παραγγείλετε online και να τα λάβετε στο σπίτι σας.</target>
+            </trans-unit>
+            <trans-unit id="OCHL2hS">
+                <source>label.info_templates</source>
+                <target>Ένα πρότυπο δεν εμφανίζεται ποτέ στον ιστότοπο. Χρησιμεύει για τη δημιουργία προϊόντων που παίρνουν τα κείμενα, τα είδη και τις μεταφράσεις τους: χρησιμοποιήστε τη «Δημιουργία προϊόντος». Για να δημιουργήσετε ένα πρότυπο, χρησιμοποιήστε τη «Δημιουργία προτύπου» σε ένα προϊόν.</target>
+            </trans-unit>
+            <trans-unit id="Bw6Jk.r">
+                <source>label.item_already_downloaded</source>
+                <target>Το είδος έχει ήδη ληφθεί</target>
+            </trans-unit>
+            <trans-unit id="efI46hE">
+                <source>label.item_condition</source>
+                <target>Κατάσταση</target>
+            </trans-unit>
+            <trans-unit id="Azkfjys">
+                <source>label.item_condition_damaged</source>
+                <target>Με φθορές</target>
+            </trans-unit>
+            <trans-unit id="eacC..I">
+                <source>label.item_condition_help</source>
+                <target>Δημοσιεύεται στα δομημένα δεδομένα για τις μηχανές αναζήτησης. Αφήστε το κενό για να μη δηλωθεί τίποτα</target>
+            </trans-unit>
+            <trans-unit id="ndY2DFJ">
+                <source>label.item_condition_new</source>
+                <target>Καινούριο</target>
+            </trans-unit>
+            <trans-unit id="6L2Rnvd">
+                <source>label.item_condition_refurbished</source>
+                <target>Ανακατασκευασμένο</target>
+            </trans-unit>
+            <trans-unit id="4lbhnme">
+                <source>label.item_condition_unstated</source>
+                <target>Δεν έχει δηλωθεί</target>
+            </trans-unit>
+            <trans-unit id="oc.sz5_">
+                <source>label.item_condition_used</source>
+                <target>Μεταχειρισμένο</target>
+            </trans-unit>
+            <trans-unit id="HBJI6qv">
+                <source>label.items</source>
+                <target>Είδη</target>
+            </trans-unit>
+            <trans-unit id="yPxrlYW">
+                <source>label.items_oversold</source>
+                <target>Είδη που πουλήθηκαν πέρα από το απόθεμά τους</target>
+            </trans-unit>
+            <trans-unit id="Ogsv.lD">
+                <source>label.language</source>
+                <target>Γλώσσα</target>
+            </trans-unit>
+            <trans-unit id="metSQ0G">
+                <source>label.language_help</source>
+                <target>Η γλώσσα στην οποία είναι γραμμένο το προϊόν. Κενό για τη γλώσσα του ιστότοπου. Ένα βιβλίο την παίρνει από τη φόρμα του. Χωρίζει τη ροή Google Merchant Center ανά γλώσσα.</target>
+            </trans-unit>
+            <trans-unit id="d9tKXhO">
+                <source>label.limited_quantity</source>
+                <target>Περιορισμένη ποσότητα</target>
+            </trans-unit>
+            <trans-unit id="1Sq15Xv">
+                <source>label.limited_quantity_help</source>
+                <target>Αφήστε το κενό για απεριόριστο απόθεμα, βάλτε 0 για να αποσύρετε οριστικά το είδος από την πώληση</target>
+            </trans-unit>
+            <trans-unit id="ut_.nR5">
+                <source>label.link</source>
+                <target>Σύνδεσμος</target>
+            </trans-unit>
+            <trans-unit id="knMSD8.">
+                <source>label.load_more</source>
+                <target>Προβολή περισσότερων προϊόντων</target>
+            </trans-unit>
+            <trans-unit id="hC0xs1.">
+                <source>label.media</source>
+                <target>Πολυμέσα</target>
+            </trans-unit>
+            <trans-unit id="baXk6pr">
+                <source>label.modification</source>
+                <target>Τροποποίηση</target>
+            </trans-unit>
+            <trans-unit id="aSiMEIt">
+                <source>label.name</source>
+                <target>Όνομα</target>
+            </trans-unit>
+            <trans-unit id="0Bj82Az">
+                <source>label.new</source>
+                <target>Νέο</target>
+            </trans-unit>
+            <trans-unit id="UQZLyZO">
+                <source>label.no_item</source>
+                <target>Δεν υπάρχουν είδη. Δοκιμάστε ξανά αργότερα.</target>
+            </trans-unit>
+            <trans-unit id="nGq_qPJ">
+                <source>label.no_more_items_available</source>
+                <target>Λυπούμαστε, δεν υπάρχουν άλλα διαθέσιμα είδη</target>
+            </trans-unit>
+            <trans-unit id=".Wnwz.q">
+                <source>label.no_search_result</source>
+                <target>Δεν βρέθηκαν αποτελέσματα για την αναζήτησή σας.</target>
+            </trans-unit>
+            <trans-unit id="t0os1gp">
+                <source>label.out_of_stock</source>
+                <target>Εκτός αποθέματος</target>
+            </trans-unit>
+            <trans-unit id="Q0MQZrk">
+                <source>label.physical</source>
+                <target>Φυσικό</target>
+            </trans-unit>
+            <trans-unit id="Rfi.GLm">
+                <source>label.position</source>
+                <target>Θέση</target>
+            </trans-unit>
+            <trans-unit id="ljaH9fz">
+                <source>label.preview_mode</source>
+                <target>Προεπισκόπηση: αυτό το προϊόν δεν έχει δημοσιευτεί ακόμη.</target>
+            </trans-unit>
+            <trans-unit id="xOZNrCi">
+                <source>label.price</source>
+                <target>Τιμή πώλησης</target>
+            </trans-unit>
+            <trans-unit id="bXrlSC3">
+                <source>label.price_before</source>
+                <target>Παλιά τιμή</target>
+            </trans-unit>
+            <trans-unit id="uLkfCD5">
+                <source>label.price_before_help</source>
+                <target>Η διαγραμμένη τιμή που εμφανίζεται δίπλα στην τρέχουσα. Στην Ευρωπαϊκή Ένωση, πρέπει να είναι η χαμηλότερη τιμή που ίσχυσε τις τελευταίες 30 ημέρες.</target>
+            </trans-unit>
+            <trans-unit id="NZ3n3re">
+                <source>label.primary</source>
+                <target>Κύριο</target>
+            </trans-unit>
+            <trans-unit id="toNOUZZ">
+                <source>label.product</source>
+                <target>Προϊόν</target>
+            </trans-unit>
+            <trans-unit id="gHiLn7M">
+                <source>label.product_item_file_help</source>
+                <target>Το αρχείο που θα σταλεί για λήψη</target>
+            </trans-unit>
+            <trans-unit id="p2tXQxl">
+                <source>label.product_item_hidden_help</source>
+                <target>Επιλέξτε το για να αποσύρετε αυτό το είδος από την πώληση, χωρίς να το διαγράψετε ούτε να χαθεί το αρχείο του</target>
+            </trans-unit>
+            <trans-unit id="MKGqUz2">
+                <source>label.product_item_service_help</source>
+                <target>Επιλέξτε το αν δεν υπάρχει ούτε φυσικό ούτε ψηφιακό προϊόν</target>
+            </trans-unit>
+            <trans-unit id="X4Lfwhp">
+                <source>label.product_not_yet_available</source>
+                <target>Αυτό το προϊόν δεν είναι ακόμη διαθέσιμο. Θα είναι διαθέσιμο στις:</target>
+            </trans-unit>
+            <trans-unit id="mCiqUuZ">
+                <source>label.product_social</source>
+                <target>Κοινωνικά δίκτυα</target>
+            </trans-unit>
+            <trans-unit id="vQlxVx2">
+                <source>label.product_social_date_format</source>
+                <target>d/m</target>
+            </trans-unit>
+            <trans-unit id="YURzf0r">
+                <source>label.product_social_published</source>
+                <target>Δημοσίευση: %date%</target>
+            </trans-unit>
+            <trans-unit id="0Li_HD4">
+                <source>label.product_social_reserved</source>
+                <target>Δέσμευση: %date%</target>
+            </trans-unit>
+            <trans-unit id="6cK4P9v">
+                <source>label.products</source>
+                <target>Προϊόντα</target>
+            </trans-unit>
+            <trans-unit id="AxJkhgD">
+                <source>label.products_in_category</source>
+                <target>Τα είδη της κατηγορίας «%category%»</target>
+            </trans-unit>
+            <trans-unit id="bPEKjFs">
+                <source>label.refine</source>
+                <target>Φιλτράρισμα και ταξινόμηση</target>
+            </trans-unit>
+            <trans-unit id="gjFq.h0">
+                <source>label.related_products</source>
+                <target>Σχετικά προϊόντα</target>
+            </trans-unit>
+            <trans-unit id="tcwHncC">
+                <source>label.related_products_help</source>
+                <target>Τα προϊόντα που θα προτείνονται μαζί με αυτό. Αν συμπληρωθούν, αντικαθιστούν τις συστάσεις που υπολογίζονται από το ιστορικό των πωλήσεων.</target>
+            </trans-unit>
+            <trans-unit id="hWI8aee">
+                <source>label.remaining_quantity</source>
+                <target>Υπόλοιπη ποσότητα</target>
+            </trans-unit>
+            <trans-unit id="At5Ngm_">
+                <source>label.search_products</source>
+                <target>Αναζήτηση στα είδη</target>
+            </trans-unit>
+            <trans-unit id="JF6qmx8">
+                <source>label.search_results</source>
+                <target>Αποτελέσματα αναζήτησης</target>
+            </trans-unit>
+            <trans-unit id="knthYeK">
+                <source>label.secondary</source>
+                <target>Δευτερεύον</target>
+            </trans-unit>
+            <trans-unit id="H9wi_u.">
+                <source>label.service</source>
+                <target>Υπηρεσία</target>
+            </trans-unit>
+            <trans-unit id="VB8ZpHn">
+                <source>label.shop</source>
+                <target>Κατάστημα</target>
+            </trans-unit>
+            <trans-unit id="6Tn4coc">
+                <source>label.shop_index</source>
+                <target>Σελίδα του καταστήματος</target>
+            </trans-unit>
+            <trans-unit id="A7Y0lAL">
+                <source>label.shop_intro</source>
+                <target>Εισαγωγική φράση</target>
+            </trans-unit>
+            <trans-unit id="8PB.r2w">
+                <source>label.shop_sample_category_decoration</source>
+                <target>Διακόσμηση</target>
+            </trans-unit>
+            <trans-unit id="iPewn9G">
+                <source>label.shop_sample_category_digital</source>
+                <target>Ψηφιακό</target>
+            </trans-unit>
+            <trans-unit id="xrWFY_l">
+                <source>label.shop_sample_category_furniture</source>
+                <target>Έπιπλα</target>
+            </trans-unit>
+            <trans-unit id="7g1sVY8">
+                <source>label.shop_sample_item_download_description</source>
+                <target>Διαθέσιμο για λήψη αμέσως μετά την πληρωμή</target>
+            </trans-unit>
+            <trans-unit id="gfPFndf">
+                <source>label.shop_sample_item_download_title</source>
+                <target>Ψηφιακή έκδοση</target>
+            </trans-unit>
+            <trans-unit id="8zryaLY">
+                <source>label.shop_sample_item_printed_description</source>
+                <target>Αποστολή εντός 48 ωρών</target>
+            </trans-unit>
+            <trans-unit id="l3iAhdq">
+                <source>label.shop_sample_item_printed_title</source>
+                <target>Έντυπη έκδοση</target>
+            </trans-unit>
+            <trans-unit id="Bystoz5">
+                <source>label.shop_sample_item_session_description</source>
+                <target>Το ραντεβού κλείνεται μετά την πληρωμή</target>
+            </trans-unit>
+            <trans-unit id="21J2sAq">
+                <source>label.shop_sample_item_session_title</source>
+                <target>Συνεδρία δύο ωρών</target>
+            </trans-unit>
+            <trans-unit id="yNZ5AqW">
+                <source>label.shop_sample_item_standard_description</source>
+                <target>Αποστολή εντός 48 ωρών</target>
+            </trans-unit>
+            <trans-unit id="r2UXqMt">
+                <source>label.shop_sample_item_standard_title</source>
+                <target>Βασικό μοντέλο</target>
+            </trans-unit>
+            <trans-unit id="L6HxU2l">
+                <source>label.shop_sample_product_chair_description</source>
+                <target>Το μοντέλο από τα παρισινά καφέ, λυγισμένο στον ατμό. Τα τελευταία κομμάτια μιας σειράς που καταργήθηκε.</target>
+            </trans-unit>
+            <trans-unit id="Io8xwtR">
+                <source>label.shop_sample_product_chair_title</source>
+                <target>Καρέκλα μπιστρό</target>
+            </trans-unit>
+            <trans-unit id="ANLveV7">
+                <source>label.shop_sample_product_cushion_description</source>
+                <target>Λινό υφασμένο και πλυμένο στην Ευρώπη, με αφαιρούμενο κάλυμμα. Μαλακώνει και πέφτει όμορφα με τα πλυσίματα.</target>
+            </trans-unit>
+            <trans-unit id="rjNH1I0">
+                <source>label.shop_sample_product_cushion_title</source>
+                <target>Μαξιλάρι από πλυμένο λινό</target>
+            </trans-unit>
+            <trans-unit id="7uVc8rZ">
+                <source>label.shop_sample_product_guide_description</source>
+                <target>Εκατό σελίδες για να διαβάζετε μια κάτοψη, να μετράτε ένα δωμάτιο και να επιλέγετε τα ύψη. Σε χαρτί ή σε PDF.</target>
+            </trans-unit>
+            <trans-unit id="Yc5ejvA">
+                <source>label.shop_sample_product_guide_title</source>
+                <target>Οδηγός διαρρύθμισης</target>
+            </trans-unit>
+            <trans-unit id="Yjn06Xc">
+                <source>label.shop_sample_product_lamp_description</source>
+                <target>Αρθρωτός βραχίονας και εμαγιέ καπέλο, πάνω σε βαριά βάση. Στρέφεται με το ένα χέρι.</target>
+            </trans-unit>
+            <trans-unit id="OcPAQzZ">
+                <source>label.shop_sample_product_lamp_title</source>
+                <target>Φωτιστικό εργαστηρίου</target>
+            </trans-unit>
+            <trans-unit id="uvgj_8N">
+                <source>label.shop_sample_product_table_description</source>
+                <target>Μασίφ επιφάνεια πάνω σε τέσσερα λεπτά, κωνικά πόδια, λαδωμένη στο χέρι. Κάθε κομμάτι κρατά τα νερά της δικής του σανίδας.</target>
+            </trans-unit>
+            <trans-unit id="ljUdJwz">
+                <source>label.shop_sample_product_table_title</source>
+                <target>Χαμηλό τραπέζι από δρυ</target>
+            </trans-unit>
+            <trans-unit id="WesZMdd">
+                <source>label.shop_sample_product_workshop_description</source>
+                <target>Δύο ώρες με μια διακοσμήτρια, στον χώρο σας ή με βιντεοκλήση, για να ξανασκεφτείτε ένα δωμάτιο από την αρχή ως το τέλος.</target>
+            </trans-unit>
+            <trans-unit id="AqnQ1Ux">
+                <source>label.shop_sample_product_workshop_title</source>
+                <target>Εργαστήρι διακόσμησης</target>
+            </trans-unit>
+            <trans-unit id="zQekB1O">
+                <source>label.shop_showcase_gift_card_text</source>
+                <target>Δωροεπιταγή</target>
+            </trans-unit>
+            <trans-unit id="0XhcaP1">
+                <source>label.shop_test_mode_disable</source>
+                <target>Απενεργοποίηση της δοκιμαστικής λειτουργίας του καταστήματος</target>
+            </trans-unit>
+            <trans-unit id="42W1kbx">
+                <source>label.shop_test_mode_enable</source>
+                <target>Ενεργοποίηση της δοκιμαστικής λειτουργίας του καταστήματος</target>
+            </trans-unit>
+            <trans-unit id="vIIp5EB">
+                <source>label.sku</source>
+                <target>Κωδικός</target>
+            </trans-unit>
+            <trans-unit id="k_nzmyJ">
+                <source>label.sku_help</source>
+                <target>Ο δικός σας εσωτερικός κωδικός για αυτό το είδος. Αν λείπει, στη θέση του δημοσιεύεται το slug του.</target>
+            </trans-unit>
+            <trans-unit id="0kGqgMZ">
+                <source>label.slug</source>
+                <target>Slug</target>
+            </trans-unit>
+            <trans-unit id="ymRzlWR">
+                <source>label.sold_out</source>
+                <target>Εξαντλήθηκε</target>
+            </trans-unit>
+            <trans-unit id="X2V5fJE">
+                <source>label.sort</source>
+                <target>Ταξινόμηση</target>
+            </trans-unit>
+            <trans-unit id="VHD23II">
+                <source>label.sort_default</source>
+                <target>Προεπιλογή</target>
+            </trans-unit>
+            <trans-unit id="8zEFNlG">
+                <source>label.sort_newest</source>
+                <target>Νέες αφίξεις</target>
+            </trans-unit>
+            <trans-unit id="ficsWB.">
+                <source>label.sort_price_asc</source>
+                <target>Αύξουσα τιμή</target>
+            </trans-unit>
+            <trans-unit id="umi4uUo">
+                <source>label.sort_price_desc</source>
+                <target>Φθίνουσα τιμή</target>
+            </trans-unit>
+            <trans-unit id="CmDGk1.">
+                <source>label.stock_alert_email</source>
+                <target>Η διεύθυνση email σας</target>
+            </trans-unit>
+            <trans-unit id="KLRc350">
+                <source>label.stock_alert_email_help</source>
+                <target>Χρησιμεύει μόνο για να σας ειδοποιήσουμε για αυτή την ανανέωση αποθέματος.</target>
+            </trans-unit>
+            <trans-unit id="EfsZgg7">
+                <source>label.stock_alert_intro</source>
+                <target>Εξαντλήθηκε: %item% (%product%). Αφήστε τη διεύθυνσή σας και θα ειδοποιηθείτε μόλις είναι ξανά διαθέσιμο.</target>
+            </trans-unit>
+            <trans-unit id="q25UV19">
+                <source>label.stock_alert_notify_me</source>
+                <target>Ειδοποιήστε με</target>
+            </trans-unit>
+            <trans-unit id="xlH8UDJ">
+                <source>label.stock_alert_submit</source>
+                <target>Ειδοποίηση</target>
+            </trans-unit>
+            <trans-unit id="JX1r8Fo">
+                <source>label.stock_alert_title</source>
+                <target>Ειδοποίηση επαναδιαθεσιμότητας: %name%</target>
+            </trans-unit>
+            <trans-unit id="1NlXqOX">
+                <source>label.stock_alert_unsubscribe_button</source>
+                <target>Διακοπή ειδοποιήσεων</target>
+            </trans-unit>
+            <trans-unit id="dYYj3OM">
+                <source>label.stock_alert_unsubscribe_confirm</source>
+                <target>Διαγραφή από την ειδοποίηση</target>
+            </trans-unit>
+            <trans-unit id="Gz0ZGub">
+                <source>label.stock_alert_unsubscribed</source>
+                <target>Η διαγραφή ολοκληρώθηκε</target>
+            </trans-unit>
+            <trans-unit id="04zDTq_">
+                <source>label.success</source>
+                <target>Επιτυχία</target>
+            </trans-unit>
+            <trans-unit id="Gwnseqp">
+                <source>label.templates</source>
+                <target>Πρότυπα</target>
+            </trans-unit>
+            <trans-unit id="ua7HEiS">
+                <source>label.terms_of_sales</source>
+                <target>Γενικοί όροι πώλησης</target>
+            </trans-unit>
+            <trans-unit id="1ptVBrP">
+                <source>label.terms_of_sales_pdf</source>
+                <target>Λήψη των γενικών όρων πώλησης (PDF)</target>
+            </trans-unit>
+            <trans-unit id="2nMDj1i">
+                <source>label.test_mode</source>
+                <target>Αυτό το κατάστημα είναι σε δοκιμαστική λειτουργία: οι παραγγελίες δεν θα εκτελεστούν και τα είδη δεν θα αποσταλούν.</target>
+            </trans-unit>
+            <trans-unit id="ZIbme0L">
+                <source>label.title</source>
+                <target>Τίτλος</target>
+            </trans-unit>
+            <trans-unit id="zUuBcCL">
+                <source>label.unavailable</source>
+                <target>Μη διαθέσιμο</target>
+            </trans-unit>
+            <trans-unit id="6ebrco4">
+                <source>label.vat</source>
+                <target>Συντελεστής ΦΠΑ</target>
+            </trans-unit>
+            <trans-unit id="IUrg75n">
+                <source>label.view</source>
+                <target>Προβολή</target>
+            </trans-unit>
+            <trans-unit id="vYVfKM4">
+                <source>label.weight</source>
+                <target>Βάρος (g)</target>
+            </trans-unit>
+            <trans-unit id="Zph0EW.">
+                <source>label.weight_help</source>
+                <target>Το βάρος του συσκευασμένου είδους, σε γραμμάρια, για τον υπολογισμό των εξόδων αποστολής. Αφήστε το κενό για μια λήψη, μια υπηρεσία ή ένα είδος που το κατάστημα δεν ζυγίζει.</target>
+            </trans-unit>
+            <trans-unit id="foONWZ2">
+                <source>label.you_might_also_like</source>
+                <target>Ίσως σας αρέσουν επίσης</target>
+            </trans-unit>
+            <trans-unit id="VST7yBQ">
+                <source>placeholder.search_products</source>
+                <target>Πληκτρολογήστε τους χαρακτήρες αναζήτησης</target>
+            </trans-unit>
+            <trans-unit id="45Ifu_X">
+                <source>text.alt_help</source>
+                <target>Τι δείχνει η εικόνα, για τις μηχανές αναζήτησης και τους αναγνώστες οθόνης: «Αφίσα A2 σε κορνίζα, πάνω σε ένα γραφείο»</target>
+            </trans-unit>
+            <trans-unit id="iEllJnD">
+                <source>text.category_description_help</source>
+                <target>Ό,τι έχει να πει αυτή η κατηγορία για τον εαυτό της, 50 έως 100 λέξεις: είναι το μόνο περιεχόμενο της σελίδας και η meta description της</target>
+            </trans-unit>
+            <trans-unit id="maHb9dD">
+                <source>text.download_link_expired</source>
+                <target>Αυτός ο σύνδεσμος λήψης έληξε και δεν ισχύει πλέον.</target>
+            </trans-unit>
+            <trans-unit id="8y0K8dr">
+                <source>text.hidden</source>
+                <target>Ένα κρυφό προϊόν δεν εμφανίζεται ούτε στο κατάστημα, ούτε στην αναζήτηση, ούτε στο sitemap, ούτε στα μπλοκ που το αναφέρουν: η σελίδα του διαβάζεται με την ενέργεια «Προεπισκόπηση».</target>
+            </trans-unit>
+            <trans-unit id="093PkqA">
+                <source>text.item_already_downloaded</source>
+                <target>Η λήψη αυτού του είδους έχει ήδη γίνει, την ημερομηνία που αναγράφεται παρακάτω. Δεν είναι πλέον διαθέσιμο.</target>
+            </trans-unit>
+            <trans-unit id="8c.LYZW">
+                <source>text.items_management</source>
+                <target>Προσθέστε στοιχεία ΧΩΡΙΣ πολυμέσα/αρχεία και προσθέστε τα έπειτα, αλλιώς δεν λειτουργεί.</target>
+            </trans-unit>
+            <trans-unit id="HFrOJ4w">
+                <source>text.meta_category</source>
+                <target>%category%: όλα τα είδη αυτής της κατηγορίας στο κατάστημα του ιστότοπου %site%, για online παραγγελία.</target>
+            </trans-unit>
+            <trans-unit id="HUEddWL">
+                <source>text.meta_shop</source>
+                <target>Όλα τα είδη του καταστήματος του ιστότοπου %site%, για να τα δείτε αναλυτικά και να τα παραγγείλετε online με λίγα κλικ.</target>
+            </trans-unit>
+            <trans-unit id="B.vPyMX">
+                <source>text.shop_blocks_help</source>
+                <target>Όσα λέει το κατάστημα πάνω από τη λίστα των ειδών του</target>
+            </trans-unit>
+            <trans-unit id="cjiF4J9">
+                <source>text.shop_intro_help</source>
+                <target>Η φράση που λέει το κατάστημα πάνω από όλα τα άλλα. Αν μείνει κενή, η σελίδα εμφανίζει την προεπιλεγμένη</target>
+            </trans-unit>
+            <trans-unit id="UjIeEUT">
+                <source>text.stock_alert_not_awaited</source>
+                <target>Για αυτό το είδος δεν αναμένεται ανανέωση αποθέματος: είναι διαθέσιμο ή δεν πωλείται πλέον.</target>
+            </trans-unit>
+            <trans-unit id="Xi5jntY">
+                <source>text.stock_alert_privacy</source>
+                <target>Η διεύθυνσή σας διατηρείται μόνο για αυτή την ανανέωση αποθέματος, και κάθε μήνυμα που στέλνεται περιέχει σύνδεσμο διαγραφής.</target>
+            </trans-unit>
+            <trans-unit id="xqpMldX">
+                <source>text.stock_alert_subscribed</source>
+                <target>Θα ειδοποιηθείτε με email μόλις αυτό το είδος είναι ξανά διαθέσιμο.</target>
+            </trans-unit>
+            <trans-unit id="vP4Tc7d">
+                <source>text.stock_alert_unsubscribe_confirm</source>
+                <target>Δεν θα ειδοποιηθείτε πλέον όταν αυτό το είδος είναι ξανά διαθέσιμο. Επιβεβαιώνετε;</target>
+            </trans-unit>
+            <trans-unit id="p_xOkDg">
+                <source>text.stock_alert_unsubscribed</source>
+                <target>Έγινε: δεν θα λαμβάνετε πλέον ειδοποιήσεις για αυτό το είδος.</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>
